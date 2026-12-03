@@ -16,6 +16,10 @@ func (e *Engine) demonstrate(r Request) (any, error) {
 	a := r.Args
 	s := &e.state
 	switch r.Operation {
+	case "X05":
+		s.Expanded = true
+	case "X06":
+		return map[string]string{"event": "В оригинальном пункте Настройки обработчик отсутствует", "result": "Новая модель использует отдельные параметры частоты дисплея A09 и интервала кадров A15"}, nil
 	case "F04":
 		if a.Enabled != nil {
 			s.Viewing = *a.Enabled

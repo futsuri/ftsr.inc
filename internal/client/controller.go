@@ -3,10 +3,12 @@ package client
 import (
 	"bufio"
 	"complex/internal/model"
+	"complex/internal/sandbox"
 	"complex/internal/transport"
 	"context"
 	"encoding/json"
 	"errors"
+	"io"
 	"net"
 	"net/netip"
 	"os"
@@ -18,13 +20,15 @@ import (
 
 // Node — зарегистрированный узел; токен в настройках отсутствует.
 type Node struct {
-	Name      string
-	Address   string
-	TokenFile string
-	Online    bool
-	LatencyMS float64
-	Updated   time.Time
-	State     *model.State
+	LastError  string
+	Laboratory *transport.Laboratory
+	Name       string
+	Address    string
+	TokenFile  string
+	Online     bool
+	LatencyMS  float64
+	Updated    time.Time
+	State      *model.State
 }
 
 // Event содержит только метаданные действия без секретов и содержимого сообщений.
@@ -37,6 +41,7 @@ type Event struct {
 
 // Controller владеет реестром и журналом администратора.
 type Controller struct {
+	box        *sandbox.Box
 	mu         sync.Mutex
 	nodes      []Node
 	events     []Event
@@ -51,7 +56,15 @@ func New(directory string) (*Controller, error) {
 		return nil, err
 	}
 	c := &Controller{directory: directory, IntervalMS: 1000}
-	b, err := os.ReadFile(filepath.Join(directory, "settings.json"))
+	settings, err := os.Open(filepath.Join(directory, "settings.json"))
+	var b []byte
+	if err == nil {
+		b, err = io.ReadAll(io.LimitReader(settings, 65537))
+		closeErr := settings.Close()
+		if err == nil {
+			err = closeErr
+		}
+	}
 	if err == nil {
 		var conf struct {
 			Nodes      []Node
@@ -96,13 +109,24 @@ func New(directory string) (*Controller, error) {
 	} else if !os.IsNotExist(err) {
 		return nil, err
 	}
+	box, err := sandbox.New(directory)
+	if err != nil {
+		return nil, err
+	}
+	c.box = box
 	return c, nil
 }
 
 // Register добавляет только явный локальный endpoint, не выполняя сетевой поиск.
 func (c *Controller) Register(n Node) error {
-	if err := model.ValidateAddress(n.Address); err != nil {
-		return err
+	if n.Laboratory == nil {
+		if err := model.ValidateAddress(n.Address); err != nil {
+			return err
+		}
+	} else {
+		if err := transport.ValidateLaboratoryAddress(n.Address); err != nil {
+			return err
+		}
 	}
 	if len(n.Name) < 1 || len(n.Name) > 80 || len(n.TokenFile) > 1024 {
 		return errors.New("неправильный профиль")
@@ -177,7 +201,7 @@ func (c *Controller) Save() error {
 	defer c.mu.Unlock()
 	nodes := make([]Node, len(c.nodes))
 	for i, n := range c.nodes {
-		nodes[i] = Node{Name: n.Name, Address: n.Address, TokenFile: n.TokenFile}
+		nodes[i] = Node{Name: n.Name, Address: n.Address, TokenFile: n.TokenFile, Laboratory: n.Laboratory}
 	}
 	b, err := json.MarshalIndent(struct {
 		Nodes      []Node
@@ -220,18 +244,47 @@ func (c *Controller) Action(ctx context.Context, address, op string, args model.
 	start := time.Now()
 	var out model.Response
 	if err == nil {
-		out, err = transport.Call(ctx, address, token, op, args)
+		if target.Laboratory == nil {
+			out, err = transport.Call(ctx, address, token, op, args)
+		} else {
+			out, err = transport.CallLaboratory(ctx, address, token, op, args, *target.Laboratory)
+		}
 	}
 	c.mu.Lock()
 	defer c.mu.Unlock()
+	if err == nil && out.OK && op == "F20" {
+		content, ok := out.Data.(string)
+		if !ok || content != sandbox.Content {
+			out.OK = false
+			out.Error = "отклонены не синтетические данные"
+		} else {
+			destination := args.To
+			if destination == "" {
+				destination = "empty/получен.txt"
+			}
+			if e := c.box.Upload(destination); e != nil {
+				out.OK = false
+				out.Error = "учебная копия не сохранена: " + e.Error()
+			} else {
+				out.Data = map[string]string{"path": destination, "source": "Собственная учебная область Client", "result": "Содержимое проверено и сохранено"}
+			}
+		}
+	}
+
 	for i := range c.nodes {
 		if c.nodes[i].Address == address {
 			n := &c.nodes[i]
 			was := n.Online
-			n.Online = err == nil && out.OK
+			n.Online = err == nil && out.Error != "недоверенный экземпляр"
+			n.LastError = ""
+			if err != nil {
+				n.LastError = err.Error()
+			} else if !out.OK {
+				n.LastError = out.Error
+			}
 			n.Updated = time.Now().UTC()
 			n.LatencyMS = float64(time.Since(start).Microseconds()) / 1000
-			if out.State != nil {
+			if out.State != nil && (n.State == nil || !out.State.Updated.Before(n.State.Updated)) {
 				n.State = out.State
 			}
 			if was != n.Online {
@@ -312,4 +365,31 @@ func (c *Controller) Poll(ctx context.Context, interval time.Duration, update fu
 		case <-ticker.C:
 		}
 	}
+}
+
+// SetPreferences сериализует изменения настроек вместе с сохранением.
+func (c *Controller) SetPreferences(sound bool, interval int) {
+	c.mu.Lock()
+	defer c.mu.Unlock()
+	c.Sound = sound
+	if interval >= 100 && interval <= 60000 {
+		c.IntervalMS = interval
+	}
+}
+
+// Preferences возвращает копию настроек для GUI-потока.
+func (c *Controller) Preferences() (bool, int) {
+	c.mu.Lock()
+	defer c.mu.Unlock()
+	return c.Sound, c.IntervalMS
+}
+
+// Close освобождает только собственную учебную область Client после завершения его работ.
+func (c *Controller) Close() error {
+	c.mu.Lock()
+	defer c.mu.Unlock()
+	if c.box != nil {
+		return c.box.Close()
+	}
+	return nil
 }

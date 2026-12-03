@@ -1,0 +1,24 @@
+{
+  "build_id": "6d6c0a8a7c0f0d0c",
+  "requirements": 72,
+  "modes": {
+    "R": 9,
+    "L": 21,
+    "R/L": 6,
+    "D": 34,
+    "U/D": 2
+  },
+  "overall_status": {
+    "implemented": 72
+  },
+  "backend_status": {
+    "verified_local": 72
+  },
+  "interactive_ui_verified": false,
+  "skipped_tests": [
+    {
+      "package": "complex/internal/sandbox",
+      "test": "TestSymlinkBoundary"
+    }
+  ]
+}

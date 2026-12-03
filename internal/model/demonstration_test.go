@@ -129,3 +129,23 @@ func TestTimersAndNegativeValues(t *testing.T) {
 		t.Fatal("mutable state escaped")
 	}
 }
+
+func TestLegacyAdditionalViewItems(t *testing.T) {
+	e := New("TEST")
+	t.Run("X05", func(t *testing.T) {
+		r := action(t, e, "X05", Args{})
+		if !r.State.Expanded {
+			t.Fatal("not expanded")
+		}
+		r = action(t, e, "X04", Args{})
+		if r.State.Expanded {
+			t.Fatal("not reset")
+		}
+	})
+	t.Run("X06", func(t *testing.T) {
+		r := action(t, e, "X06", Args{})
+		if !strings.Contains(r.Notice, "Учебная имитация") || r.Data.(map[string]string)["event"] == "" {
+			t.Fatal("unknown legacy semantics hidden")
+		}
+	})
+}

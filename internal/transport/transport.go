@@ -144,9 +144,17 @@ func (s *Server) serveConn(ctx context.Context, c net.Conn) {
 
 // ReadToken не создаёт доверие автоматически и требует 32 случайных байта.
 func ReadToken(file string) (string, error) {
-	b, err := os.ReadFile(file)
+	f, err := os.Open(file)
 	if err != nil {
 		return "", err
+	}
+	defer f.Close()
+	b, err := io.ReadAll(io.LimitReader(f, 67))
+	if err != nil {
+		return "", err
+	}
+	if len(b) > 66 {
+		return "", errors.New("неправильный файл токена")
 	}
 	token := strings.TrimSpace(string(b))
 	raw, err := hex.DecodeString(token)
@@ -180,12 +188,19 @@ func Call(ctx context.Context, address, token, operation string, args model.Args
 	if err := model.ValidateAddress(address); err != nil {
 		return model.Response{}, err
 	}
-	id := make([]byte, 16)
-	if _, err := rand.Read(id); err != nil {
+	r, err := newRequest(token, operation, args)
+	if err != nil {
 		return model.Response{}, err
 	}
-	r := model.Request{Version: 1, ID: hex.EncodeToString(id), Token: token, Operation: operation, Args: args}
 	return Send(ctx, address, r)
+}
+func newRequest(token, operation string, args model.Args) (model.Request, error) {
+	id := make([]byte, 16)
+	if _, err := rand.Read(id); err != nil {
+		return model.Request{}, err
+	}
+	r := model.Request{Version: 1, ID: hex.EncodeToString(id), Token: token, Operation: operation, Args: args}
+	return r, nil
 }
 
 // Send используется также отрицательными интеграционными тестами.
@@ -193,6 +208,11 @@ func Send(ctx context.Context, address string, r model.Request) (model.Response,
 	if err := model.ValidateAddress(address); err != nil {
 		return model.Response{}, err
 	}
+	return sendWith(ctx, address, r, func(ctx context.Context, address string) (net.Conn, error) {
+		return (&net.Dialer{}).DialContext(ctx, "tcp4", address)
+	})
+}
+func sendWith(ctx context.Context, address string, r model.Request, dial func(context.Context, string) (net.Conn, error)) (model.Response, error) {
 	b, err := json.Marshal(r)
 	if err != nil {
 		return model.Response{}, err
@@ -202,7 +222,7 @@ func Send(ctx context.Context, address string, r model.Request) (model.Response,
 	}
 	ctx, cancel := context.WithTimeout(ctx, 3*time.Second)
 	defer cancel()
-	c, err := (&net.Dialer{}).DialContext(ctx, "tcp4", address)
+	c, err := dial(ctx, address)
 	if err != nil {
 		return model.Response{}, errors.New("узел недоступен")
 	}

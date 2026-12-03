@@ -63,11 +63,18 @@ func (e *Engine) resources(r Request) (any, error) {
 		e.state.Message = a.Text
 		return map[string]string{"delivery": "доставлено в модель видимого агента"}, nil
 	case "F16":
-		if e.helper != nil && !e.helper.Running() {
+		if !e.laboratory && e.helper != nil && !e.helper.Running() {
 			delete(e.state.Processes, "owned-helper")
 		}
 		return maps.Clone(e.state.Processes), nil
 	case "F17":
+		if e.laboratory {
+			if a.Name != "owned-helper" {
+				return nil, errors.New("чужой процесс недоступен")
+			}
+			delete(e.state.Processes, "owned-helper")
+			return nil, nil
+		}
 		if a.Name != "owned-helper" {
 			return nil, errors.New("чужой процесс недоступен")
 		}
@@ -81,6 +88,10 @@ func (e *Engine) resources(r Request) (any, error) {
 	case "F18":
 		if a != (Args{}) {
 			return nil, errors.New("пути, команды и аргументы не принимаются")
+		}
+		if e.laboratory {
+			e.state.Processes["owned-helper"] = "Виртуальный помощник · сетевой режим"
+			return nil, nil
 		}
 		if e.helper == nil {
 			return nil, errors.New("помощник недоступен")

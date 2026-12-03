@@ -2,6 +2,7 @@ package client
 
 import (
 	"complex/internal/model"
+	"complex/internal/sandbox"
 	"complex/internal/transport"
 	"context"
 	"net"
@@ -18,6 +19,7 @@ func TestRegistryPersistenceDiscovery(t *testing.T) {
 	if err != nil {
 		t.Fatal(err)
 	}
+	defer c.Close()
 	tokenPath := filepath.Join(directory, "token")
 	token, err := transport.CreateToken(tokenPath)
 	if err != nil {
@@ -29,7 +31,14 @@ func TestRegistryPersistenceDiscovery(t *testing.T) {
 	}
 	ctx, cancel := context.WithCancel(context.Background())
 	done := make(chan error, 1)
-	go func() { done <- transport.New(l, token, model.New("Узел Юникод").Execute).Serve(ctx) }()
+	remote := model.New("Узел Юникод")
+	remoteBox, err := sandbox.New(directory)
+	if err != nil {
+		t.Fatal(err)
+	}
+	remote.Attach(remoteBox, nil)
+	defer remote.Close()
+	go func() { done <- transport.New(l, token, remote.Execute).Serve(ctx) }()
 	defer func() { cancel(); <-done }()
 	n := Node{Name: "Узел Юникод", Address: l.Addr().String(), TokenFile: tokenPath}
 	if err = c.Register(n); err != nil {
@@ -59,8 +68,24 @@ func TestRegistryPersistenceDiscovery(t *testing.T) {
 		t.Fatal(err)
 	}
 	c2, err := New(directory)
+	if err == nil {
+		defer c2.Close()
+	}
 	if err != nil || !c2.Sound || len(c2.Nodes()) != 1 || len(c2.Events("доступен")) != 1 {
 		t.Fatalf("reload %v", err)
+	}
+
+	out, err := c.Action(ctx, n.Address, "F20", model.Args{Path: "samples/пример.txt", To: "empty/copy.txt"})
+	if err != nil || !out.OK {
+		t.Fatal("download", out.Error, err)
+	}
+	content, err := c.box.Read("empty/copy.txt")
+	if err != nil || !strings.Contains(content, "Синтетический") && !strings.Contains(content, "синтетический") {
+		t.Fatal("copied bytes", err)
+	}
+	out, err = c.Action(ctx, n.Address, "F20", model.Args{Path: "samples/пример.txt", To: "empty/copy.txt"})
+	if err != nil || out.OK {
+		t.Fatal("download conflict", err)
 	}
 	b, err := os.ReadFile(filepath.Join(directory, "settings.json"))
 	if err != nil {

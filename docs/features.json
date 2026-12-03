@@ -11,15 +11,24 @@
     "original_evidence": "client_source",
     "implementation": "internal/model/model.go",
     "tests": [
-      "internal/client/controller_test.go",
-      "internal/transport/transport_test.go",
-      "tests/integration/process_test.go"
+      "internal/ui/presentation_test.go",
+      "internal/model/resources_test.go"
     ],
     "status": "implemented",
-    "evidence": "docs/m2_validation.md",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. GUI ещё не связан.",
+    "evidence": "docs/evidence/validation.json",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены.",
     "differs_from_original": true,
-    "two_vm": false
+    "two_vm": false,
+    "proof_tests": [
+      "complex/internal/model/TestResourceFeatures/N01",
+      "complex/internal/ui/TestEveryFeatureHasPresentation"
+    ],
+    "backend_status": "verified_local",
+    "verified_scope": "Контроллер/данные состояния и модель представления, без управления окнами",
+    "ui_status": "not_verified_interactive",
+    "test_report": "docs/evidence/tests.jsonl",
+    "build_id": "6d6c0a8a7c0f0d0c",
+    "two_vm_status": "not_run"
   },
   {
     "id": "N02",
@@ -33,15 +42,24 @@
     "original_evidence": "client_source",
     "implementation": "internal/client/controller.go",
     "tests": [
-      "internal/client/controller_test.go",
-      "internal/transport/transport_test.go",
-      "tests/integration/process_test.go"
+      "internal/ui/presentation_test.go",
+      "internal/client/controller_test.go"
     ],
     "status": "implemented",
-    "evidence": "docs/m2_validation.md",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. GUI ещё не связан.",
+    "evidence": "docs/evidence/validation.json",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены.",
     "differs_from_original": true,
-    "two_vm": false
+    "two_vm": false,
+    "proof_tests": [
+      "complex/internal/client/TestRegistryPersistenceDiscovery",
+      "complex/internal/ui/TestEveryFeatureHasPresentation"
+    ],
+    "backend_status": "verified_local",
+    "verified_scope": "Контроллер/данные состояния и модель представления, без управления окнами",
+    "ui_status": "not_verified_interactive",
+    "test_report": "docs/evidence/tests.jsonl",
+    "build_id": "6d6c0a8a7c0f0d0c",
+    "two_vm_status": "not_run"
   },
   {
     "id": "N03",
@@ -55,15 +73,24 @@
     "original_evidence": "client_source",
     "implementation": "internal/client/controller.go",
     "tests": [
-      "internal/client/controller_test.go",
-      "internal/transport/transport_test.go",
-      "tests/integration/process_test.go"
+      "internal/ui/presentation_test.go",
+      "internal/client/controller_test.go"
     ],
     "status": "implemented",
-    "evidence": "docs/m2_validation.md",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. GUI ещё не связан.",
+    "evidence": "docs/evidence/validation.json",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены.",
     "differs_from_original": true,
-    "two_vm": false
+    "two_vm": false,
+    "proof_tests": [
+      "complex/internal/client/TestRegistryPersistenceDiscovery",
+      "complex/internal/ui/TestEveryFeatureHasPresentation"
+    ],
+    "backend_status": "verified_local",
+    "verified_scope": "Контроллер/данные состояния и модель представления, без управления окнами",
+    "ui_status": "not_verified_interactive",
+    "test_report": "docs/evidence/tests.jsonl",
+    "build_id": "6d6c0a8a7c0f0d0c",
+    "two_vm_status": "not_run"
   },
   {
     "id": "N04",
@@ -77,15 +104,24 @@
     "original_evidence": "client_source",
     "implementation": "internal/client/controller.go",
     "tests": [
-      "internal/client/controller_test.go",
-      "internal/transport/transport_test.go",
-      "tests/integration/process_test.go"
+      "internal/ui/presentation_test.go",
+      "internal/client/controller_test.go"
     ],
     "status": "implemented",
-    "evidence": "docs/m2_validation.md",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. GUI ещё не связан.",
+    "evidence": "docs/evidence/validation.json",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены.",
     "differs_from_original": true,
-    "two_vm": false
+    "two_vm": false,
+    "proof_tests": [
+      "complex/internal/client/TestRegistryPersistenceDiscovery",
+      "complex/internal/ui/TestEveryFeatureHasPresentation"
+    ],
+    "backend_status": "verified_local",
+    "verified_scope": "Контроллер/данные состояния и модель представления, без управления окнами",
+    "ui_status": "not_verified_interactive",
+    "test_report": "docs/evidence/tests.jsonl",
+    "build_id": "6d6c0a8a7c0f0d0c",
+    "two_vm_status": "not_run"
   },
   {
     "id": "N05",
@@ -99,15 +135,24 @@
     "original_evidence": "client_source",
     "implementation": "internal/client/controller.go",
     "tests": [
-      "internal/client/controller_test.go",
-      "internal/transport/transport_test.go",
-      "tests/integration/process_test.go"
+      "internal/ui/presentation_test.go",
+      "internal/client/controller_test.go"
     ],
     "status": "implemented",
-    "evidence": "docs/m2_validation.md",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. GUI ещё не связан.",
+    "evidence": "docs/evidence/validation.json",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены.",
     "differs_from_original": true,
-    "two_vm": false
+    "two_vm": false,
+    "proof_tests": [
+      "complex/internal/client/TestRegistryPersistenceDiscovery",
+      "complex/internal/ui/TestEveryFeatureHasPresentation"
+    ],
+    "backend_status": "verified_local",
+    "verified_scope": "Контроллер/данные состояния и модель представления, без управления окнами",
+    "ui_status": "not_verified_interactive",
+    "test_report": "docs/evidence/tests.jsonl",
+    "build_id": "6d6c0a8a7c0f0d0c",
+    "two_vm_status": "not_run"
   },
   {
     "id": "N06",
@@ -121,15 +166,24 @@
     "original_evidence": "client_source",
     "implementation": "internal/client/controller.go",
     "tests": [
-      "internal/client/controller_test.go",
-      "internal/transport/transport_test.go",
-      "tests/integration/process_test.go"
+      "internal/ui/presentation_test.go",
+      "internal/client/controller_test.go"
     ],
     "status": "implemented",
-    "evidence": "docs/m2_validation.md",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. GUI ещё не связан.",
+    "evidence": "docs/evidence/validation.json",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены.",
     "differs_from_original": true,
-    "two_vm": false
+    "two_vm": true,
+    "proof_tests": [
+      "complex/internal/client/TestRegistryPersistenceDiscovery",
+      "complex/internal/ui/TestEveryFeatureHasPresentation"
+    ],
+    "backend_status": "verified_local",
+    "verified_scope": "Контроллер/данные состояния и модель представления, без управления окнами",
+    "ui_status": "not_verified_interactive",
+    "test_report": "docs/evidence/tests.jsonl",
+    "build_id": "6d6c0a8a7c0f0d0c",
+    "two_vm_status": "not_run"
   },
   {
     "id": "N07",
@@ -143,15 +197,24 @@
     "original_evidence": "client_source",
     "implementation": "internal/client/controller.go",
     "tests": [
-      "internal/client/controller_test.go",
-      "internal/transport/transport_test.go",
-      "tests/integration/process_test.go"
+      "internal/ui/presentation_test.go",
+      "internal/client/controller_test.go"
     ],
     "status": "implemented",
-    "evidence": "docs/m2_validation.md",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. GUI ещё не связан.",
+    "evidence": "docs/evidence/validation.json",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены.",
     "differs_from_original": true,
-    "two_vm": false
+    "two_vm": true,
+    "proof_tests": [
+      "complex/internal/client/TestRegistryPersistenceDiscovery",
+      "complex/internal/ui/TestEveryFeatureHasPresentation"
+    ],
+    "backend_status": "verified_local",
+    "verified_scope": "Контроллер/данные состояния и модель представления, без управления окнами",
+    "ui_status": "not_verified_interactive",
+    "test_report": "docs/evidence/tests.jsonl",
+    "build_id": "6d6c0a8a7c0f0d0c",
+    "two_vm_status": "not_run"
   },
   {
     "id": "N08",
@@ -165,15 +228,24 @@
     "original_evidence": "client_source",
     "implementation": "internal/client/controller.go",
     "tests": [
-      "internal/client/controller_test.go",
-      "internal/transport/transport_test.go",
-      "tests/integration/process_test.go"
+      "internal/ui/presentation_test.go",
+      "internal/client/controller_test.go"
     ],
     "status": "implemented",
-    "evidence": "docs/m2_validation.md",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. GUI ещё не связан.",
+    "evidence": "docs/evidence/validation.json",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены.",
     "differs_from_original": true,
-    "two_vm": false
+    "two_vm": false,
+    "proof_tests": [
+      "complex/internal/client/TestRegistryPersistenceDiscovery",
+      "complex/internal/ui/TestEveryFeatureHasPresentation"
+    ],
+    "backend_status": "verified_local",
+    "verified_scope": "Контроллер/данные состояния и модель представления, без управления окнами",
+    "ui_status": "not_verified_interactive",
+    "test_report": "docs/evidence/tests.jsonl",
+    "build_id": "6d6c0a8a7c0f0d0c",
+    "two_vm_status": "not_run"
   },
   {
     "id": "N09",
@@ -187,15 +259,25 @@
     "original_evidence": "client_source",
     "implementation": "internal/client/controller.go",
     "tests": [
-      "internal/client/controller_test.go",
-      "internal/transport/transport_test.go",
+      "internal/ui/presentation_test.go",
       "tests/integration/process_test.go"
     ],
     "status": "implemented",
-    "evidence": "docs/m2_validation.md",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. GUI ещё не связан.",
+    "evidence": "docs/evidence/validation.json",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены.",
     "differs_from_original": true,
-    "two_vm": false
+    "two_vm": true,
+    "proof_tests": [
+      "complex/tests/integration/TestSeparateProcesses",
+      "complex/internal/ui/TestFormsAndGroupedTargets",
+      "complex/internal/ui/TestEveryFeatureHasPresentation"
+    ],
+    "backend_status": "verified_local",
+    "verified_scope": "Контроллер/данные состояния и модель представления, без управления окнами",
+    "ui_status": "not_verified_interactive",
+    "test_report": "docs/evidence/tests.jsonl",
+    "build_id": "6d6c0a8a7c0f0d0c",
+    "two_vm_status": "not_run"
   },
   {
     "id": "N10",
@@ -209,15 +291,24 @@
     "original_evidence": "client_source",
     "implementation": "internal/client/controller.go",
     "tests": [
-      "internal/client/controller_test.go",
-      "internal/transport/transport_test.go",
-      "tests/integration/process_test.go"
+      "internal/ui/presentation_test.go",
+      "internal/client/controller_test.go"
     ],
     "status": "implemented",
-    "evidence": "docs/m2_validation.md",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. GUI ещё не связан.",
+    "evidence": "docs/evidence/validation.json",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены.",
     "differs_from_original": true,
-    "two_vm": false
+    "two_vm": false,
+    "proof_tests": [
+      "complex/internal/client/TestRegistryPersistenceDiscovery",
+      "complex/internal/ui/TestEveryFeatureHasPresentation"
+    ],
+    "backend_status": "verified_local",
+    "verified_scope": "Контроллер/данные состояния и модель представления, без управления окнами",
+    "ui_status": "not_verified_interactive",
+    "test_report": "docs/evidence/tests.jsonl",
+    "build_id": "6d6c0a8a7c0f0d0c",
+    "two_vm_status": "not_run"
   },
   {
     "id": "N11",
@@ -231,15 +322,24 @@
     "original_evidence": "client_source",
     "implementation": "internal/client/controller.go",
     "tests": [
-      "internal/client/controller_test.go",
-      "internal/transport/transport_test.go",
-      "tests/integration/process_test.go"
+      "internal/ui/presentation_test.go",
+      "internal/client/controller_test.go"
     ],
     "status": "implemented",
-    "evidence": "docs/m2_validation.md",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. GUI ещё не связан.",
+    "evidence": "docs/evidence/validation.json",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены.",
     "differs_from_original": true,
-    "two_vm": false
+    "two_vm": false,
+    "proof_tests": [
+      "complex/internal/client/TestRegistryPersistenceDiscovery",
+      "complex/internal/ui/TestEveryFeatureHasPresentation"
+    ],
+    "backend_status": "verified_local",
+    "verified_scope": "Контроллер/данные состояния и модель представления, без управления окнами",
+    "ui_status": "not_verified_interactive",
+    "test_report": "docs/evidence/tests.jsonl",
+    "build_id": "6d6c0a8a7c0f0d0c",
+    "two_vm_status": "not_run"
   },
   {
     "id": "N12",
@@ -253,15 +353,25 @@
     "original_evidence": "client_source",
     "implementation": "internal/client/controller.go",
     "tests": [
-      "internal/client/controller_test.go",
-      "internal/transport/transport_test.go",
-      "tests/integration/process_test.go"
+      "internal/ui/presentation_test.go",
+      "internal/transport/transport_test.go"
     ],
     "status": "implemented",
-    "evidence": "docs/m2_validation.md",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. GUI ещё не связан.",
+    "evidence": "docs/evidence/validation.json",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены.",
     "differs_from_original": true,
-    "two_vm": false
+    "two_vm": true,
+    "proof_tests": [
+      "complex/internal/transport/TestProtocol",
+      "complex/internal/ui/TestResultsUnicodeEmptyAndIndependentState",
+      "complex/internal/ui/TestEveryFeatureHasPresentation"
+    ],
+    "backend_status": "verified_local",
+    "verified_scope": "Контроллер/данные состояния и модель представления, без управления окнами",
+    "ui_status": "not_verified_interactive",
+    "test_report": "docs/evidence/tests.jsonl",
+    "build_id": "6d6c0a8a7c0f0d0c",
+    "two_vm_status": "not_run"
   },
   {
     "id": "F01",
@@ -275,13 +385,24 @@
     "original_evidence": "client_request_only",
     "implementation": "internal/model/resources.go",
     "tests": [
+      "internal/ui/presentation_test.go",
       "internal/model/resources_test.go"
     ],
     "status": "implemented",
-    "evidence": "docs/m3_validation.md",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "evidence": "docs/evidence/validation.json",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены.",
     "differs_from_original": true,
-    "two_vm": false
+    "two_vm": false,
+    "proof_tests": [
+      "complex/internal/model/TestResourceFeatures/F01",
+      "complex/internal/ui/TestEveryFeatureHasPresentation"
+    ],
+    "backend_status": "verified_local",
+    "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
+    "ui_status": "not_verified_interactive",
+    "test_report": "docs/evidence/tests.jsonl",
+    "build_id": "6d6c0a8a7c0f0d0c",
+    "two_vm_status": "not_run"
   },
   {
     "id": "F02",
@@ -294,13 +415,24 @@
     "original_evidence": "client_request_only",
     "implementation": "internal/model/resources.go",
     "tests": [
+      "internal/ui/presentation_test.go",
       "internal/model/resources_test.go"
     ],
     "status": "implemented",
-    "evidence": "docs/m3_validation.md",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "evidence": "docs/evidence/validation.json",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены.",
     "differs_from_original": true,
-    "two_vm": false
+    "two_vm": false,
+    "proof_tests": [
+      "complex/internal/model/TestResourceFeatures/F02",
+      "complex/internal/ui/TestEveryFeatureHasPresentation"
+    ],
+    "backend_status": "verified_local",
+    "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
+    "ui_status": "not_verified_interactive",
+    "test_report": "docs/evidence/tests.jsonl",
+    "build_id": "6d6c0a8a7c0f0d0c",
+    "two_vm_status": "not_run"
   },
   {
     "id": "F03",
@@ -313,13 +445,24 @@
     "original_evidence": "client_request_only",
     "implementation": "internal/model/resources.go",
     "tests": [
+      "internal/ui/presentation_test.go",
       "internal/model/resources_test.go"
     ],
     "status": "implemented",
-    "evidence": "docs/m3_validation.md",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "evidence": "docs/evidence/validation.json",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены.",
     "differs_from_original": true,
-    "two_vm": false
+    "two_vm": false,
+    "proof_tests": [
+      "complex/internal/model/TestResourceFeatures/F03",
+      "complex/internal/ui/TestEveryFeatureHasPresentation"
+    ],
+    "backend_status": "verified_local",
+    "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
+    "ui_status": "not_verified_interactive",
+    "test_report": "docs/evidence/tests.jsonl",
+    "build_id": "6d6c0a8a7c0f0d0c",
+    "two_vm_status": "not_run"
   },
   {
     "id": "F04",
@@ -332,13 +475,24 @@
     "original_evidence": "client_request_only",
     "implementation": "internal/model/demonstration.go",
     "tests": [
+      "internal/ui/presentation_test.go",
       "internal/model/demonstration_test.go"
     ],
     "status": "implemented",
-    "evidence": "docs/m4_validation.md",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "evidence": "docs/evidence/validation.json",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены.",
     "differs_from_original": true,
-    "two_vm": false
+    "two_vm": false,
+    "proof_tests": [
+      "complex/internal/model/TestDemonstrationFeatures/F04",
+      "complex/internal/ui/TestEveryFeatureHasPresentation"
+    ],
+    "backend_status": "verified_local",
+    "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
+    "ui_status": "not_verified_interactive",
+    "test_report": "docs/evidence/tests.jsonl",
+    "build_id": "6d6c0a8a7c0f0d0c",
+    "two_vm_status": "not_run"
   },
   {
     "id": "F05",
@@ -352,13 +506,24 @@
     "original_evidence": "client_request_only",
     "implementation": "internal/model/resources.go",
     "tests": [
+      "internal/ui/presentation_test.go",
       "internal/model/resources_test.go"
     ],
     "status": "implemented",
-    "evidence": "docs/m3_validation.md",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "evidence": "docs/evidence/validation.json",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены.",
     "differs_from_original": true,
-    "two_vm": false
+    "two_vm": false,
+    "proof_tests": [
+      "complex/internal/model/TestResourceFeatures/F05",
+      "complex/internal/ui/TestEveryFeatureHasPresentation"
+    ],
+    "backend_status": "verified_local",
+    "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
+    "ui_status": "not_verified_interactive",
+    "test_report": "docs/evidence/tests.jsonl",
+    "build_id": "6d6c0a8a7c0f0d0c",
+    "two_vm_status": "not_run"
   },
   {
     "id": "F07",
@@ -371,13 +536,24 @@
     "original_evidence": "client_request_only",
     "implementation": "internal/model/resources.go",
     "tests": [
+      "internal/ui/presentation_test.go",
       "internal/model/resources_test.go"
     ],
     "status": "implemented",
-    "evidence": "docs/m3_validation.md",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "evidence": "docs/evidence/validation.json",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены.",
     "differs_from_original": true,
-    "two_vm": false
+    "two_vm": false,
+    "proof_tests": [
+      "complex/internal/model/TestResourceFeatures/F07",
+      "complex/internal/ui/TestEveryFeatureHasPresentation"
+    ],
+    "backend_status": "verified_local",
+    "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
+    "ui_status": "not_verified_interactive",
+    "test_report": "docs/evidence/tests.jsonl",
+    "build_id": "6d6c0a8a7c0f0d0c",
+    "two_vm_status": "not_run"
   },
   {
     "id": "F08",
@@ -390,13 +566,24 @@
     "original_evidence": "client_request_only",
     "implementation": "internal/model/resources.go",
     "tests": [
+      "internal/ui/presentation_test.go",
       "internal/model/resources_test.go"
     ],
     "status": "implemented",
-    "evidence": "docs/m3_validation.md",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "evidence": "docs/evidence/validation.json",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены.",
     "differs_from_original": true,
-    "two_vm": false
+    "two_vm": false,
+    "proof_tests": [
+      "complex/internal/model/TestResourceFeatures/F08",
+      "complex/internal/ui/TestEveryFeatureHasPresentation"
+    ],
+    "backend_status": "verified_local",
+    "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
+    "ui_status": "not_verified_interactive",
+    "test_report": "docs/evidence/tests.jsonl",
+    "build_id": "6d6c0a8a7c0f0d0c",
+    "two_vm_status": "not_run"
   },
   {
     "id": "F09",
@@ -409,13 +596,24 @@
     "original_evidence": "client_request_only",
     "implementation": "internal/model/resources.go",
     "tests": [
+      "internal/ui/presentation_test.go",
       "internal/model/resources_test.go"
     ],
     "status": "implemented",
-    "evidence": "docs/m3_validation.md",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "evidence": "docs/evidence/validation.json",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены.",
     "differs_from_original": true,
-    "two_vm": false
+    "two_vm": false,
+    "proof_tests": [
+      "complex/internal/model/TestResourceFeatures/F09",
+      "complex/internal/ui/TestEveryFeatureHasPresentation"
+    ],
+    "backend_status": "verified_local",
+    "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
+    "ui_status": "not_verified_interactive",
+    "test_report": "docs/evidence/tests.jsonl",
+    "build_id": "6d6c0a8a7c0f0d0c",
+    "two_vm_status": "not_run"
   },
   {
     "id": "F10",
@@ -429,13 +627,24 @@
     "original_evidence": "client_request_only",
     "implementation": "internal/model/demonstration.go",
     "tests": [
+      "internal/ui/presentation_test.go",
       "internal/model/demonstration_test.go"
     ],
     "status": "implemented",
-    "evidence": "docs/m4_validation.md",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "evidence": "docs/evidence/validation.json",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены.",
     "differs_from_original": true,
-    "two_vm": false
+    "two_vm": false,
+    "proof_tests": [
+      "complex/internal/model/TestDemonstrationFeatures/F10",
+      "complex/internal/ui/TestEveryFeatureHasPresentation"
+    ],
+    "backend_status": "verified_local",
+    "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
+    "ui_status": "not_verified_interactive",
+    "test_report": "docs/evidence/tests.jsonl",
+    "build_id": "6d6c0a8a7c0f0d0c",
+    "two_vm_status": "not_run"
   },
   {
     "id": "F11",
@@ -449,13 +658,24 @@
     "original_evidence": "client_request_only",
     "implementation": "internal/model/demonstration.go",
     "tests": [
+      "internal/ui/presentation_test.go",
       "internal/model/demonstration_test.go"
     ],
     "status": "implemented",
-    "evidence": "docs/m4_validation.md",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "evidence": "docs/evidence/validation.json",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены.",
     "differs_from_original": true,
-    "two_vm": false
+    "two_vm": false,
+    "proof_tests": [
+      "complex/internal/model/TestDemonstrationFeatures/F11",
+      "complex/internal/ui/TestEveryFeatureHasPresentation"
+    ],
+    "backend_status": "verified_local",
+    "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
+    "ui_status": "not_verified_interactive",
+    "test_report": "docs/evidence/tests.jsonl",
+    "build_id": "6d6c0a8a7c0f0d0c",
+    "two_vm_status": "not_run"
   },
   {
     "id": "F12",
@@ -469,13 +689,24 @@
     "original_evidence": "client_request_only",
     "implementation": "internal/model/demonstration.go",
     "tests": [
+      "internal/ui/presentation_test.go",
       "internal/model/demonstration_test.go"
     ],
     "status": "implemented",
-    "evidence": "docs/m4_validation.md",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "evidence": "docs/evidence/validation.json",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены.",
     "differs_from_original": true,
-    "two_vm": false
+    "two_vm": false,
+    "proof_tests": [
+      "complex/internal/model/TestDemonstrationFeatures/F12",
+      "complex/internal/ui/TestEveryFeatureHasPresentation"
+    ],
+    "backend_status": "verified_local",
+    "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
+    "ui_status": "not_verified_interactive",
+    "test_report": "docs/evidence/tests.jsonl",
+    "build_id": "6d6c0a8a7c0f0d0c",
+    "two_vm_status": "not_run"
   },
   {
     "id": "F13",
@@ -489,13 +720,24 @@
     "original_evidence": "client_request_only",
     "implementation": "internal/model/demonstration.go",
     "tests": [
+      "internal/ui/presentation_test.go",
       "internal/model/demonstration_test.go"
     ],
     "status": "implemented",
-    "evidence": "docs/m4_validation.md",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "evidence": "docs/evidence/validation.json",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены.",
     "differs_from_original": true,
-    "two_vm": false
+    "two_vm": false,
+    "proof_tests": [
+      "complex/internal/model/TestDemonstrationFeatures/F13",
+      "complex/internal/ui/TestEveryFeatureHasPresentation"
+    ],
+    "backend_status": "verified_local",
+    "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
+    "ui_status": "not_verified_interactive",
+    "test_report": "docs/evidence/tests.jsonl",
+    "build_id": "6d6c0a8a7c0f0d0c",
+    "two_vm_status": "not_run"
   },
   {
     "id": "F14",
@@ -509,13 +751,24 @@
     "original_evidence": "client_request_only",
     "implementation": "internal/model/demonstration.go",
     "tests": [
+      "internal/ui/presentation_test.go",
       "internal/model/demonstration_test.go"
     ],
     "status": "implemented",
-    "evidence": "docs/m4_validation.md",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "evidence": "docs/evidence/validation.json",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены.",
     "differs_from_original": true,
-    "two_vm": false
+    "two_vm": false,
+    "proof_tests": [
+      "complex/internal/model/TestDemonstrationFeatures/F14",
+      "complex/internal/ui/TestEveryFeatureHasPresentation"
+    ],
+    "backend_status": "verified_local",
+    "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
+    "ui_status": "not_verified_interactive",
+    "test_report": "docs/evidence/tests.jsonl",
+    "build_id": "6d6c0a8a7c0f0d0c",
+    "two_vm_status": "not_run"
   },
   {
     "id": "F15",
@@ -529,13 +782,24 @@
     "original_evidence": "client_request_only",
     "implementation": "internal/model/resources.go",
     "tests": [
+      "internal/ui/presentation_test.go",
       "internal/model/resources_test.go"
     ],
     "status": "implemented",
-    "evidence": "docs/m3_validation.md",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "evidence": "docs/evidence/validation.json",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены.",
     "differs_from_original": true,
-    "two_vm": false
+    "two_vm": true,
+    "proof_tests": [
+      "complex/internal/model/TestResourceFeatures/F15",
+      "complex/internal/ui/TestEveryFeatureHasPresentation"
+    ],
+    "backend_status": "verified_local",
+    "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
+    "ui_status": "not_verified_interactive",
+    "test_report": "docs/evidence/tests.jsonl",
+    "build_id": "6d6c0a8a7c0f0d0c",
+    "two_vm_status": "not_run"
   },
   {
     "id": "F16",
@@ -549,13 +813,24 @@
     "original_evidence": "client_request_only",
     "implementation": "internal/model/resources.go",
     "tests": [
+      "internal/ui/presentation_test.go",
       "internal/model/resources_test.go"
     ],
     "status": "implemented",
-    "evidence": "docs/m3_validation.md",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "evidence": "docs/evidence/validation.json",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены.",
     "differs_from_original": true,
-    "two_vm": false
+    "two_vm": false,
+    "proof_tests": [
+      "complex/internal/model/TestResourceFeatures/F16",
+      "complex/internal/ui/TestEveryFeatureHasPresentation"
+    ],
+    "backend_status": "verified_local",
+    "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
+    "ui_status": "not_verified_interactive",
+    "test_report": "docs/evidence/tests.jsonl",
+    "build_id": "6d6c0a8a7c0f0d0c",
+    "two_vm_status": "not_run"
   },
   {
     "id": "F17",
@@ -569,13 +844,26 @@
     "original_evidence": "client_request_only",
     "implementation": "internal/model/resources.go",
     "tests": [
-      "tests/integration/process_test.go"
+      "internal/ui/presentation_test.go",
+      "tests/integration/process_test.go",
+      "internal/model/laboratory_test.go"
     ],
     "status": "implemented",
-    "evidence": "docs/m3_validation.md",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "evidence": "docs/evidence/validation.json",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены.",
     "differs_from_original": true,
-    "two_vm": false
+    "two_vm": true,
+    "proof_tests": [
+      "complex/tests/integration/TestSeparateProcesses/F17",
+      "complex/internal/model/TestLaboratoryRestrictions",
+      "complex/internal/ui/TestEveryFeatureHasPresentation"
+    ],
+    "backend_status": "verified_local",
+    "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
+    "ui_status": "not_verified_interactive",
+    "test_report": "docs/evidence/tests.jsonl",
+    "build_id": "6d6c0a8a7c0f0d0c",
+    "two_vm_status": "not_run"
   },
   {
     "id": "F18",
@@ -588,13 +876,26 @@
     "original_evidence": "client_request_only",
     "implementation": "internal/model/resources.go",
     "tests": [
-      "tests/integration/process_test.go"
+      "internal/ui/presentation_test.go",
+      "tests/integration/process_test.go",
+      "internal/model/laboratory_test.go"
     ],
     "status": "implemented",
-    "evidence": "docs/m3_validation.md",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "evidence": "docs/evidence/validation.json",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены.",
     "differs_from_original": true,
-    "two_vm": false
+    "two_vm": true,
+    "proof_tests": [
+      "complex/tests/integration/TestSeparateProcesses/F18",
+      "complex/internal/model/TestLaboratoryRestrictions",
+      "complex/internal/ui/TestEveryFeatureHasPresentation"
+    ],
+    "backend_status": "verified_local",
+    "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
+    "ui_status": "not_verified_interactive",
+    "test_report": "docs/evidence/tests.jsonl",
+    "build_id": "6d6c0a8a7c0f0d0c",
+    "two_vm_status": "not_run"
   },
   {
     "id": "F19",
@@ -607,13 +908,24 @@
     "original_evidence": "client_request_only",
     "implementation": "internal/model/resources.go",
     "tests": [
+      "internal/ui/presentation_test.go",
       "internal/model/resources_test.go"
     ],
     "status": "implemented",
-    "evidence": "docs/m3_validation.md",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "evidence": "docs/evidence/validation.json",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены.",
     "differs_from_original": true,
-    "two_vm": false
+    "two_vm": false,
+    "proof_tests": [
+      "complex/internal/model/TestResourceFeatures/F19",
+      "complex/internal/ui/TestEveryFeatureHasPresentation"
+    ],
+    "backend_status": "verified_local",
+    "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
+    "ui_status": "not_verified_interactive",
+    "test_report": "docs/evidence/tests.jsonl",
+    "build_id": "6d6c0a8a7c0f0d0c",
+    "two_vm_status": "not_run"
   },
   {
     "id": "F20",
@@ -626,13 +938,24 @@
     "original_evidence": "client_request_only",
     "implementation": "internal/model/resources.go",
     "tests": [
+      "internal/ui/presentation_test.go",
       "internal/model/resources_test.go"
     ],
     "status": "implemented",
-    "evidence": "docs/m3_validation.md",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "evidence": "docs/evidence/validation.json",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены.",
     "differs_from_original": true,
-    "two_vm": false
+    "two_vm": true,
+    "proof_tests": [
+      "complex/internal/model/TestResourceFeatures/F20",
+      "complex/internal/ui/TestEveryFeatureHasPresentation"
+    ],
+    "backend_status": "verified_local",
+    "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
+    "ui_status": "not_verified_interactive",
+    "test_report": "docs/evidence/tests.jsonl",
+    "build_id": "6d6c0a8a7c0f0d0c",
+    "two_vm_status": "not_run"
   },
   {
     "id": "F21",
@@ -645,13 +968,24 @@
     "original_evidence": "client_request_only",
     "implementation": "internal/model/resources.go",
     "tests": [
+      "internal/ui/presentation_test.go",
       "internal/model/resources_test.go"
     ],
     "status": "implemented",
-    "evidence": "docs/m3_validation.md",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "evidence": "docs/evidence/validation.json",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены.",
     "differs_from_original": true,
-    "two_vm": false
+    "two_vm": false,
+    "proof_tests": [
+      "complex/internal/model/TestResourceFeatures/F21",
+      "complex/internal/ui/TestEveryFeatureHasPresentation"
+    ],
+    "backend_status": "verified_local",
+    "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
+    "ui_status": "not_verified_interactive",
+    "test_report": "docs/evidence/tests.jsonl",
+    "build_id": "6d6c0a8a7c0f0d0c",
+    "two_vm_status": "not_run"
   },
   {
     "id": "F22",
@@ -664,13 +998,24 @@
     "original_evidence": "client_request_only",
     "implementation": "internal/model/resources.go",
     "tests": [
+      "internal/ui/presentation_test.go",
       "internal/model/resources_test.go"
     ],
     "status": "implemented",
-    "evidence": "docs/m3_validation.md",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "evidence": "docs/evidence/validation.json",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены.",
     "differs_from_original": true,
-    "two_vm": false
+    "two_vm": false,
+    "proof_tests": [
+      "complex/internal/model/TestResourceFeatures/F22",
+      "complex/internal/ui/TestEveryFeatureHasPresentation"
+    ],
+    "backend_status": "verified_local",
+    "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
+    "ui_status": "not_verified_interactive",
+    "test_report": "docs/evidence/tests.jsonl",
+    "build_id": "6d6c0a8a7c0f0d0c",
+    "two_vm_status": "not_run"
   },
   {
     "id": "F23",
@@ -683,13 +1028,24 @@
     "original_evidence": "client_request_only",
     "implementation": "internal/model/resources.go",
     "tests": [
+      "internal/ui/presentation_test.go",
       "internal/model/resources_test.go"
     ],
     "status": "implemented",
-    "evidence": "docs/m3_validation.md",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "evidence": "docs/evidence/validation.json",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены.",
     "differs_from_original": true,
-    "two_vm": false
+    "two_vm": false,
+    "proof_tests": [
+      "complex/internal/model/TestResourceFeatures/F23",
+      "complex/internal/ui/TestEveryFeatureHasPresentation"
+    ],
+    "backend_status": "verified_local",
+    "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
+    "ui_status": "not_verified_interactive",
+    "test_report": "docs/evidence/tests.jsonl",
+    "build_id": "6d6c0a8a7c0f0d0c",
+    "two_vm_status": "not_run"
   },
   {
     "id": "F30",
@@ -703,13 +1059,24 @@
     "original_evidence": "client_request_only",
     "implementation": "internal/model/demonstration.go",
     "tests": [
+      "internal/ui/presentation_test.go",
       "internal/model/demonstration_test.go"
     ],
     "status": "implemented",
-    "evidence": "docs/m4_validation.md",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "evidence": "docs/evidence/validation.json",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены.",
     "differs_from_original": true,
-    "two_vm": false
+    "two_vm": false,
+    "proof_tests": [
+      "complex/internal/model/TestDemonstrationFeatures/F30",
+      "complex/internal/ui/TestEveryFeatureHasPresentation"
+    ],
+    "backend_status": "verified_local",
+    "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
+    "ui_status": "not_verified_interactive",
+    "test_report": "docs/evidence/tests.jsonl",
+    "build_id": "6d6c0a8a7c0f0d0c",
+    "two_vm_status": "not_run"
   },
   {
     "id": "F31",
@@ -723,13 +1090,24 @@
     "original_evidence": "client_request_only",
     "implementation": "internal/model/demonstration.go",
     "tests": [
+      "internal/ui/presentation_test.go",
       "internal/model/demonstration_test.go"
     ],
     "status": "implemented",
-    "evidence": "docs/m4_validation.md",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "evidence": "docs/evidence/validation.json",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены.",
     "differs_from_original": true,
-    "two_vm": false
+    "two_vm": false,
+    "proof_tests": [
+      "complex/internal/model/TestDemonstrationFeatures/F31",
+      "complex/internal/ui/TestEveryFeatureHasPresentation"
+    ],
+    "backend_status": "verified_local",
+    "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
+    "ui_status": "not_verified_interactive",
+    "test_report": "docs/evidence/tests.jsonl",
+    "build_id": "6d6c0a8a7c0f0d0c",
+    "two_vm_status": "not_run"
   },
   {
     "id": "F32",
@@ -743,13 +1121,24 @@
     "original_evidence": "client_request_only",
     "implementation": "internal/model/demonstration.go",
     "tests": [
+      "internal/ui/presentation_test.go",
       "internal/model/demonstration_test.go"
     ],
     "status": "implemented",
-    "evidence": "docs/m4_validation.md",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "evidence": "docs/evidence/validation.json",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены.",
     "differs_from_original": true,
-    "two_vm": false
+    "two_vm": false,
+    "proof_tests": [
+      "complex/internal/model/TestDemonstrationFeatures/F32",
+      "complex/internal/ui/TestEveryFeatureHasPresentation"
+    ],
+    "backend_status": "verified_local",
+    "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
+    "ui_status": "not_verified_interactive",
+    "test_report": "docs/evidence/tests.jsonl",
+    "build_id": "6d6c0a8a7c0f0d0c",
+    "two_vm_status": "not_run"
   },
   {
     "id": "F33",
@@ -763,13 +1152,24 @@
     "original_evidence": "client_request_only",
     "implementation": "internal/model/demonstration.go",
     "tests": [
+      "internal/ui/presentation_test.go",
       "internal/model/demonstration_test.go"
     ],
     "status": "implemented",
-    "evidence": "docs/m4_validation.md",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "evidence": "docs/evidence/validation.json",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены.",
     "differs_from_original": true,
-    "two_vm": false
+    "two_vm": false,
+    "proof_tests": [
+      "complex/internal/model/TestDemonstrationFeatures/F33",
+      "complex/internal/ui/TestEveryFeatureHasPresentation"
+    ],
+    "backend_status": "verified_local",
+    "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
+    "ui_status": "not_verified_interactive",
+    "test_report": "docs/evidence/tests.jsonl",
+    "build_id": "6d6c0a8a7c0f0d0c",
+    "two_vm_status": "not_run"
   },
   {
     "id": "F34",
@@ -784,13 +1184,24 @@
     "original_evidence": "client_request_only",
     "implementation": "internal/model/demonstration.go",
     "tests": [
+      "internal/ui/presentation_test.go",
       "internal/model/demonstration_test.go"
     ],
     "status": "implemented",
-    "evidence": "docs/m4_validation.md",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "evidence": "docs/evidence/validation.json",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены.",
     "differs_from_original": true,
-    "two_vm": false
+    "two_vm": false,
+    "proof_tests": [
+      "complex/internal/model/TestDemonstrationFeatures/F34",
+      "complex/internal/ui/TestEveryFeatureHasPresentation"
+    ],
+    "backend_status": "verified_local",
+    "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
+    "ui_status": "not_verified_interactive",
+    "test_report": "docs/evidence/tests.jsonl",
+    "build_id": "6d6c0a8a7c0f0d0c",
+    "two_vm_status": "not_run"
   },
   {
     "id": "F35",
@@ -804,13 +1215,24 @@
     "original_evidence": "client_request_only",
     "implementation": "internal/model/demonstration.go",
     "tests": [
+      "internal/ui/presentation_test.go",
       "internal/model/demonstration_test.go"
     ],
     "status": "implemented",
-    "evidence": "docs/m4_validation.md",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "evidence": "docs/evidence/validation.json",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены.",
     "differs_from_original": true,
-    "two_vm": false
+    "two_vm": false,
+    "proof_tests": [
+      "complex/internal/model/TestDemonstrationFeatures/F35",
+      "complex/internal/ui/TestEveryFeatureHasPresentation"
+    ],
+    "backend_status": "verified_local",
+    "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
+    "ui_status": "not_verified_interactive",
+    "test_report": "docs/evidence/tests.jsonl",
+    "build_id": "6d6c0a8a7c0f0d0c",
+    "two_vm_status": "not_run"
   },
   {
     "id": "F36",
@@ -823,13 +1245,24 @@
     "original_evidence": "client_request_only",
     "implementation": "internal/model/demonstration.go",
     "tests": [
+      "internal/ui/presentation_test.go",
       "internal/model/demonstration_test.go"
     ],
     "status": "implemented",
-    "evidence": "docs/m4_validation.md",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "evidence": "docs/evidence/validation.json",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены.",
     "differs_from_original": true,
-    "two_vm": false
+    "two_vm": false,
+    "proof_tests": [
+      "complex/internal/model/TestDemonstrationFeatures/F36",
+      "complex/internal/ui/TestEveryFeatureHasPresentation"
+    ],
+    "backend_status": "verified_local",
+    "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
+    "ui_status": "not_verified_interactive",
+    "test_report": "docs/evidence/tests.jsonl",
+    "build_id": "6d6c0a8a7c0f0d0c",
+    "two_vm_status": "not_run"
   },
   {
     "id": "F37",
@@ -843,13 +1276,24 @@
     "original_evidence": "client_request_only",
     "implementation": "internal/model/demonstration.go",
     "tests": [
+      "internal/ui/presentation_test.go",
       "internal/model/demonstration_test.go"
     ],
     "status": "implemented",
-    "evidence": "docs/m4_validation.md",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "evidence": "docs/evidence/validation.json",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены.",
     "differs_from_original": true,
-    "two_vm": false
+    "two_vm": false,
+    "proof_tests": [
+      "complex/internal/model/TestDemonstrationFeatures/F37",
+      "complex/internal/ui/TestEveryFeatureHasPresentation"
+    ],
+    "backend_status": "verified_local",
+    "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
+    "ui_status": "not_verified_interactive",
+    "test_report": "docs/evidence/tests.jsonl",
+    "build_id": "6d6c0a8a7c0f0d0c",
+    "two_vm_status": "not_run"
   },
   {
     "id": "F38",
@@ -863,13 +1307,24 @@
     "original_evidence": "client_request_only",
     "implementation": "internal/model/demonstration.go",
     "tests": [
+      "internal/ui/presentation_test.go",
       "internal/model/demonstration_test.go"
     ],
     "status": "implemented",
-    "evidence": "docs/m4_validation.md",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "evidence": "docs/evidence/validation.json",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены.",
     "differs_from_original": true,
-    "two_vm": false
+    "two_vm": false,
+    "proof_tests": [
+      "complex/internal/model/TestDemonstrationFeatures/F38",
+      "complex/internal/ui/TestEveryFeatureHasPresentation"
+    ],
+    "backend_status": "verified_local",
+    "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
+    "ui_status": "not_verified_interactive",
+    "test_report": "docs/evidence/tests.jsonl",
+    "build_id": "6d6c0a8a7c0f0d0c",
+    "two_vm_status": "not_run"
   },
   {
     "id": "F39",
@@ -883,13 +1338,24 @@
     "original_evidence": "client_request_only",
     "implementation": "internal/model/demonstration.go",
     "tests": [
+      "internal/ui/presentation_test.go",
       "internal/model/demonstration_test.go"
     ],
     "status": "implemented",
-    "evidence": "docs/m4_validation.md",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "evidence": "docs/evidence/validation.json",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены.",
     "differs_from_original": true,
-    "two_vm": false
+    "two_vm": false,
+    "proof_tests": [
+      "complex/internal/model/TestDemonstrationFeatures/F39",
+      "complex/internal/ui/TestEveryFeatureHasPresentation"
+    ],
+    "backend_status": "verified_local",
+    "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
+    "ui_status": "not_verified_interactive",
+    "test_report": "docs/evidence/tests.jsonl",
+    "build_id": "6d6c0a8a7c0f0d0c",
+    "two_vm_status": "not_run"
   },
   {
     "id": "F40",
@@ -903,13 +1369,24 @@
     "original_evidence": "client_request_only",
     "implementation": "internal/model/demonstration.go",
     "tests": [
+      "internal/ui/presentation_test.go",
       "internal/model/demonstration_test.go"
     ],
     "status": "implemented",
-    "evidence": "docs/m4_validation.md",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "evidence": "docs/evidence/validation.json",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены.",
     "differs_from_original": true,
-    "two_vm": false
+    "two_vm": false,
+    "proof_tests": [
+      "complex/internal/model/TestDemonstrationFeatures/F40",
+      "complex/internal/ui/TestEveryFeatureHasPresentation"
+    ],
+    "backend_status": "verified_local",
+    "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
+    "ui_status": "not_verified_interactive",
+    "test_report": "docs/evidence/tests.jsonl",
+    "build_id": "6d6c0a8a7c0f0d0c",
+    "two_vm_status": "not_run"
   },
   {
     "id": "F42",
@@ -923,13 +1400,24 @@
     "original_evidence": "client_request_only",
     "implementation": "internal/model/demonstration.go",
     "tests": [
+      "internal/ui/presentation_test.go",
       "internal/model/demonstration_test.go"
     ],
     "status": "implemented",
-    "evidence": "docs/m4_validation.md",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "evidence": "docs/evidence/validation.json",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены.",
     "differs_from_original": true,
-    "two_vm": false
+    "two_vm": false,
+    "proof_tests": [
+      "complex/internal/model/TestDemonstrationFeatures/F42",
+      "complex/internal/ui/TestEveryFeatureHasPresentation"
+    ],
+    "backend_status": "verified_local",
+    "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
+    "ui_status": "not_verified_interactive",
+    "test_report": "docs/evidence/tests.jsonl",
+    "build_id": "6d6c0a8a7c0f0d0c",
+    "two_vm_status": "not_run"
   },
   {
     "id": "F43",
@@ -943,13 +1431,24 @@
     "original_evidence": "client_request_only",
     "implementation": "internal/model/demonstration.go",
     "tests": [
+      "internal/ui/presentation_test.go",
       "internal/model/demonstration_test.go"
     ],
     "status": "implemented",
-    "evidence": "docs/m4_validation.md",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "evidence": "docs/evidence/validation.json",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены.",
     "differs_from_original": true,
-    "two_vm": false
+    "two_vm": false,
+    "proof_tests": [
+      "complex/internal/model/TestDemonstrationFeatures/F43",
+      "complex/internal/ui/TestEveryFeatureHasPresentation"
+    ],
+    "backend_status": "verified_local",
+    "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
+    "ui_status": "not_verified_interactive",
+    "test_report": "docs/evidence/tests.jsonl",
+    "build_id": "6d6c0a8a7c0f0d0c",
+    "two_vm_status": "not_run"
   },
   {
     "id": "F44",
@@ -963,13 +1462,24 @@
     "original_evidence": "client_request_only",
     "implementation": "internal/model/demonstration.go",
     "tests": [
+      "internal/ui/presentation_test.go",
       "internal/model/demonstration_test.go"
     ],
     "status": "implemented",
-    "evidence": "docs/m4_validation.md",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "evidence": "docs/evidence/validation.json",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены.",
     "differs_from_original": true,
-    "two_vm": false
+    "two_vm": false,
+    "proof_tests": [
+      "complex/internal/model/TestDemonstrationFeatures/F44",
+      "complex/internal/ui/TestEveryFeatureHasPresentation"
+    ],
+    "backend_status": "verified_local",
+    "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
+    "ui_status": "not_verified_interactive",
+    "test_report": "docs/evidence/tests.jsonl",
+    "build_id": "6d6c0a8a7c0f0d0c",
+    "two_vm_status": "not_run"
   },
   {
     "id": "F45",
@@ -983,13 +1493,24 @@
     "original_evidence": "client_request_only",
     "implementation": "internal/model/demonstration.go",
     "tests": [
+      "internal/ui/presentation_test.go",
       "internal/model/demonstration_test.go"
     ],
     "status": "implemented",
-    "evidence": "docs/m4_validation.md",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "evidence": "docs/evidence/validation.json",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены.",
     "differs_from_original": true,
-    "two_vm": false
+    "two_vm": false,
+    "proof_tests": [
+      "complex/internal/model/TestDemonstrationFeatures/F45",
+      "complex/internal/ui/TestEveryFeatureHasPresentation"
+    ],
+    "backend_status": "verified_local",
+    "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
+    "ui_status": "not_verified_interactive",
+    "test_report": "docs/evidence/tests.jsonl",
+    "build_id": "6d6c0a8a7c0f0d0c",
+    "two_vm_status": "not_run"
   },
   {
     "id": "F46",
@@ -1003,13 +1524,24 @@
     "original_evidence": "client_request_only",
     "implementation": "internal/model/demonstration.go",
     "tests": [
+      "internal/ui/presentation_test.go",
       "internal/model/demonstration_test.go"
     ],
     "status": "implemented",
-    "evidence": "docs/m4_validation.md",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "evidence": "docs/evidence/validation.json",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены.",
     "differs_from_original": true,
-    "two_vm": false
+    "two_vm": false,
+    "proof_tests": [
+      "complex/internal/model/TestDemonstrationFeatures/F46",
+      "complex/internal/ui/TestEveryFeatureHasPresentation"
+    ],
+    "backend_status": "verified_local",
+    "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
+    "ui_status": "not_verified_interactive",
+    "test_report": "docs/evidence/tests.jsonl",
+    "build_id": "6d6c0a8a7c0f0d0c",
+    "two_vm_status": "not_run"
   },
   {
     "id": "F47",
@@ -1023,13 +1555,24 @@
     "original_evidence": "client_request_only",
     "implementation": "internal/model/demonstration.go",
     "tests": [
+      "internal/ui/presentation_test.go",
       "internal/model/demonstration_test.go"
     ],
     "status": "implemented",
-    "evidence": "docs/m4_validation.md",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "evidence": "docs/evidence/validation.json",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены.",
     "differs_from_original": true,
-    "two_vm": false
+    "two_vm": false,
+    "proof_tests": [
+      "complex/internal/model/TestDemonstrationFeatures/F47",
+      "complex/internal/ui/TestEveryFeatureHasPresentation"
+    ],
+    "backend_status": "verified_local",
+    "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
+    "ui_status": "not_verified_interactive",
+    "test_report": "docs/evidence/tests.jsonl",
+    "build_id": "6d6c0a8a7c0f0d0c",
+    "two_vm_status": "not_run"
   },
   {
     "id": "A01",
@@ -1037,19 +1580,29 @@
     "expected": "L: перенос только заранее определённых синтетических данных в тестовую область; совпадение содержимого, ошибка конфликта.",
     "mode": "L",
     "source": [
-      "docs/requirements.md",
-      "docs/legacy/Client-strings.txt"
+      "docs/legacy/Admin-Unit1.cpp.txt:630"
     ],
     "original_evidence": "ui_strings_only",
     "implementation": "internal/model/resources.go",
     "tests": [
+      "internal/ui/presentation_test.go",
       "internal/model/resources_test.go"
     ],
     "status": "implemented",
-    "evidence": "docs/m3_validation.md",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "evidence": "docs/evidence/validation.json",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены.",
     "differs_from_original": true,
-    "two_vm": false
+    "two_vm": true,
+    "proof_tests": [
+      "complex/internal/model/TestResourceFeatures/A01",
+      "complex/internal/ui/TestEveryFeatureHasPresentation"
+    ],
+    "backend_status": "verified_local",
+    "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
+    "ui_status": "not_verified_interactive",
+    "test_report": "docs/evidence/tests.jsonl",
+    "build_id": "6d6c0a8a7c0f0d0c",
+    "two_vm_status": "not_run"
   },
   {
     "id": "A02",
@@ -1063,13 +1616,24 @@
     "original_evidence": "ui_strings_only",
     "implementation": "internal/model/demonstration.go",
     "tests": [
+      "internal/ui/presentation_test.go",
       "internal/model/demonstration_test.go"
     ],
     "status": "implemented",
-    "evidence": "docs/m4_validation.md",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "evidence": "docs/evidence/validation.json",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены.",
     "differs_from_original": true,
-    "two_vm": false
+    "two_vm": false,
+    "proof_tests": [
+      "complex/internal/model/TestDemonstrationFeatures/A02",
+      "complex/internal/ui/TestEveryFeatureHasPresentation"
+    ],
+    "backend_status": "verified_local",
+    "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
+    "ui_status": "not_verified_interactive",
+    "test_report": "docs/evidence/tests.jsonl",
+    "build_id": "6d6c0a8a7c0f0d0c",
+    "two_vm_status": "not_run"
   },
   {
     "id": "A03",
@@ -1083,13 +1647,24 @@
     "original_evidence": "ui_strings_only",
     "implementation": "internal/model/demonstration.go",
     "tests": [
+      "internal/ui/presentation_test.go",
       "internal/model/demonstration_test.go"
     ],
     "status": "implemented",
-    "evidence": "docs/m4_validation.md",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "evidence": "docs/evidence/validation.json",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены.",
     "differs_from_original": true,
-    "two_vm": false
+    "two_vm": false,
+    "proof_tests": [
+      "complex/internal/model/TestDemonstrationFeatures/A03",
+      "complex/internal/ui/TestEveryFeatureHasPresentation"
+    ],
+    "backend_status": "verified_local",
+    "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
+    "ui_status": "not_verified_interactive",
+    "test_report": "docs/evidence/tests.jsonl",
+    "build_id": "6d6c0a8a7c0f0d0c",
+    "two_vm_status": "not_run"
   },
   {
     "id": "A04",
@@ -1103,13 +1678,24 @@
     "original_evidence": "ui_strings_only",
     "implementation": "internal/model/demonstration.go",
     "tests": [
+      "internal/ui/presentation_test.go",
       "internal/model/demonstration_test.go"
     ],
     "status": "implemented",
-    "evidence": "docs/m4_validation.md",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "evidence": "docs/evidence/validation.json",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены.",
     "differs_from_original": true,
-    "two_vm": false
+    "two_vm": false,
+    "proof_tests": [
+      "complex/internal/model/TestDemonstrationFeatures/A04",
+      "complex/internal/ui/TestEveryFeatureHasPresentation"
+    ],
+    "backend_status": "verified_local",
+    "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
+    "ui_status": "not_verified_interactive",
+    "test_report": "docs/evidence/tests.jsonl",
+    "build_id": "6d6c0a8a7c0f0d0c",
+    "two_vm_status": "not_run"
   },
   {
     "id": "A05",
@@ -1123,13 +1709,24 @@
     "original_evidence": "ui_strings_only",
     "implementation": "internal/model/demonstration.go",
     "tests": [
+      "internal/ui/presentation_test.go",
       "internal/model/demonstration_test.go"
     ],
     "status": "implemented",
-    "evidence": "docs/m4_validation.md",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "evidence": "docs/evidence/validation.json",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены.",
     "differs_from_original": true,
-    "two_vm": false
+    "two_vm": false,
+    "proof_tests": [
+      "complex/internal/model/TestDemonstrationFeatures/A05",
+      "complex/internal/ui/TestEveryFeatureHasPresentation"
+    ],
+    "backend_status": "verified_local",
+    "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
+    "ui_status": "not_verified_interactive",
+    "test_report": "docs/evidence/tests.jsonl",
+    "build_id": "6d6c0a8a7c0f0d0c",
+    "two_vm_status": "not_run"
   },
   {
     "id": "A06",
@@ -1143,13 +1740,24 @@
     "original_evidence": "ui_strings_only",
     "implementation": "internal/model/demonstration.go",
     "tests": [
+      "internal/ui/presentation_test.go",
       "internal/model/demonstration_test.go"
     ],
     "status": "implemented",
-    "evidence": "docs/m4_validation.md",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "evidence": "docs/evidence/validation.json",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены.",
     "differs_from_original": true,
-    "two_vm": false
+    "two_vm": false,
+    "proof_tests": [
+      "complex/internal/model/TestDemonstrationFeatures/A06",
+      "complex/internal/ui/TestEveryFeatureHasPresentation"
+    ],
+    "backend_status": "verified_local",
+    "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
+    "ui_status": "not_verified_interactive",
+    "test_report": "docs/evidence/tests.jsonl",
+    "build_id": "6d6c0a8a7c0f0d0c",
+    "two_vm_status": "not_run"
   },
   {
     "id": "A07",
@@ -1163,13 +1771,24 @@
     "original_evidence": "ui_strings_only",
     "implementation": "internal/model/demonstration.go",
     "tests": [
+      "internal/ui/presentation_test.go",
       "internal/model/demonstration_test.go"
     ],
     "status": "implemented",
-    "evidence": "docs/m4_validation.md",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "evidence": "docs/evidence/validation.json",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены.",
     "differs_from_original": true,
-    "two_vm": false
+    "two_vm": false,
+    "proof_tests": [
+      "complex/internal/model/TestDemonstrationFeatures/A07",
+      "complex/internal/ui/TestEveryFeatureHasPresentation"
+    ],
+    "backend_status": "verified_local",
+    "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
+    "ui_status": "not_verified_interactive",
+    "test_report": "docs/evidence/tests.jsonl",
+    "build_id": "6d6c0a8a7c0f0d0c",
+    "two_vm_status": "not_run"
   },
   {
     "id": "A08",
@@ -1180,16 +1799,27 @@
       "docs/requirements.md",
       "docs/legacy/Client-strings.txt"
     ],
-    "original_evidence": "ui_strings_only",
+    "original_evidence": "not_confirmed_specific_effect",
     "implementation": "internal/model/demonstration.go",
     "tests": [
+      "internal/ui/presentation_test.go",
       "internal/model/demonstration_test.go"
     ],
     "status": "implemented",
-    "evidence": "docs/m4_validation.md",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "evidence": "docs/evidence/validation.json",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены.",
     "differs_from_original": true,
-    "two_vm": false
+    "two_vm": false,
+    "proof_tests": [
+      "complex/internal/model/TestDemonstrationFeatures/A08",
+      "complex/internal/ui/TestEveryFeatureHasPresentation"
+    ],
+    "backend_status": "verified_local",
+    "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
+    "ui_status": "not_verified_interactive",
+    "test_report": "docs/evidence/tests.jsonl",
+    "build_id": "6d6c0a8a7c0f0d0c",
+    "two_vm_status": "not_run"
   },
   {
     "id": "A09",
@@ -1200,16 +1830,27 @@
       "docs/requirements.md",
       "docs/legacy/Client-strings.txt"
     ],
-    "original_evidence": "ui_strings_only",
+    "original_evidence": "not_confirmed_specific_effect",
     "implementation": "internal/model/demonstration.go",
     "tests": [
+      "internal/ui/presentation_test.go",
       "internal/model/demonstration_test.go"
     ],
     "status": "implemented",
-    "evidence": "docs/m4_validation.md",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "evidence": "docs/evidence/validation.json",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены.",
     "differs_from_original": true,
-    "two_vm": false
+    "two_vm": false,
+    "proof_tests": [
+      "complex/internal/model/TestDemonstrationFeatures/A09",
+      "complex/internal/ui/TestEveryFeatureHasPresentation"
+    ],
+    "backend_status": "verified_local",
+    "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
+    "ui_status": "not_verified_interactive",
+    "test_report": "docs/evidence/tests.jsonl",
+    "build_id": "6d6c0a8a7c0f0d0c",
+    "two_vm_status": "not_run"
   },
   {
     "id": "A10",
@@ -1223,13 +1864,24 @@
     "original_evidence": "ui_strings_only",
     "implementation": "internal/model/demonstration.go",
     "tests": [
+      "internal/ui/presentation_test.go",
       "internal/model/demonstration_test.go"
     ],
     "status": "implemented",
-    "evidence": "docs/m4_validation.md",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "evidence": "docs/evidence/validation.json",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены.",
     "differs_from_original": true,
-    "two_vm": false
+    "two_vm": false,
+    "proof_tests": [
+      "complex/internal/model/TestDemonstrationFeatures/A10",
+      "complex/internal/ui/TestEveryFeatureHasPresentation"
+    ],
+    "backend_status": "verified_local",
+    "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
+    "ui_status": "not_verified_interactive",
+    "test_report": "docs/evidence/tests.jsonl",
+    "build_id": "6d6c0a8a7c0f0d0c",
+    "two_vm_status": "not_run"
   },
   {
     "id": "A11",
@@ -1240,16 +1892,27 @@
       "docs/requirements.md",
       "docs/legacy/Client-strings.txt"
     ],
-    "original_evidence": "ui_strings_only",
+    "original_evidence": "not_confirmed_specific_effect",
     "implementation": "internal/model/resources.go",
     "tests": [
+      "internal/ui/presentation_test.go",
       "internal/model/resources_test.go"
     ],
     "status": "implemented",
-    "evidence": "docs/m3_validation.md",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "evidence": "docs/evidence/validation.json",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены.",
     "differs_from_original": true,
-    "two_vm": false
+    "two_vm": false,
+    "proof_tests": [
+      "complex/internal/model/TestResourceFeatures/A11",
+      "complex/internal/ui/TestEveryFeatureHasPresentation"
+    ],
+    "backend_status": "verified_local",
+    "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
+    "ui_status": "not_verified_interactive",
+    "test_report": "docs/evidence/tests.jsonl",
+    "build_id": "6d6c0a8a7c0f0d0c",
+    "two_vm_status": "not_run"
   },
   {
     "id": "A12",
@@ -1260,16 +1923,27 @@
       "docs/requirements.md",
       "docs/legacy/Client-strings.txt"
     ],
-    "original_evidence": "ui_strings_only",
+    "original_evidence": "not_confirmed_specific_effect",
     "implementation": "internal/model/resources.go",
     "tests": [
+      "internal/ui/presentation_test.go",
       "internal/model/resources_test.go"
     ],
     "status": "implemented",
-    "evidence": "docs/m3_validation.md",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "evidence": "docs/evidence/validation.json",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены.",
     "differs_from_original": true,
-    "two_vm": false
+    "two_vm": false,
+    "proof_tests": [
+      "complex/internal/model/TestResourceFeatures/A12",
+      "complex/internal/ui/TestEveryFeatureHasPresentation"
+    ],
+    "backend_status": "verified_local",
+    "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
+    "ui_status": "not_verified_interactive",
+    "test_report": "docs/evidence/tests.jsonl",
+    "build_id": "6d6c0a8a7c0f0d0c",
+    "two_vm_status": "not_run"
   },
   {
     "id": "A13",
@@ -1280,16 +1954,27 @@
       "docs/requirements.md",
       "docs/legacy/Client-strings.txt"
     ],
-    "original_evidence": "ui_strings_only",
+    "original_evidence": "not_confirmed_specific_effect",
     "implementation": "internal/model/resources.go",
     "tests": [
+      "internal/ui/presentation_test.go",
       "internal/model/resources_test.go"
     ],
     "status": "implemented",
-    "evidence": "docs/m3_validation.md",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "evidence": "docs/evidence/validation.json",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены.",
     "differs_from_original": true,
-    "two_vm": false
+    "two_vm": false,
+    "proof_tests": [
+      "complex/internal/model/TestResourceFeatures/A13",
+      "complex/internal/ui/TestEveryFeatureHasPresentation"
+    ],
+    "backend_status": "verified_local",
+    "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
+    "ui_status": "not_verified_interactive",
+    "test_report": "docs/evidence/tests.jsonl",
+    "build_id": "6d6c0a8a7c0f0d0c",
+    "two_vm_status": "not_run"
   },
   {
     "id": "A14",
@@ -1303,13 +1988,24 @@
     "original_evidence": "ui_strings_only",
     "implementation": "internal/model/demonstration.go",
     "tests": [
+      "internal/ui/presentation_test.go",
       "internal/model/demonstration_test.go"
     ],
     "status": "implemented",
-    "evidence": "docs/m4_validation.md",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "evidence": "docs/evidence/validation.json",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены.",
     "differs_from_original": true,
-    "two_vm": false
+    "two_vm": false,
+    "proof_tests": [
+      "complex/internal/model/TestDemonstrationFeatures/A14",
+      "complex/internal/ui/TestEveryFeatureHasPresentation"
+    ],
+    "backend_status": "verified_local",
+    "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
+    "ui_status": "not_verified_interactive",
+    "test_report": "docs/evidence/tests.jsonl",
+    "build_id": "6d6c0a8a7c0f0d0c",
+    "two_vm_status": "not_run"
   },
   {
     "id": "A15",
@@ -1317,19 +2013,29 @@
     "expected": "L: изменение интервала выдачи кадров виртуального экрана, управление нагрузкой и остановка.",
     "mode": "L",
     "source": [
-      "docs/requirements.md",
-      "docs/legacy/Client-strings.txt"
+      "docs/legacy/Admin-Unit3.cpp.txt:25"
     ],
     "original_evidence": "ui_strings_only",
     "implementation": "internal/model/demonstration.go",
     "tests": [
+      "internal/ui/presentation_test.go",
       "internal/model/demonstration_test.go"
     ],
     "status": "implemented",
-    "evidence": "docs/m4_validation.md",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "evidence": "docs/evidence/validation.json",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены.",
     "differs_from_original": true,
-    "two_vm": false
+    "two_vm": false,
+    "proof_tests": [
+      "complex/internal/model/TestDemonstrationFeatures/A15",
+      "complex/internal/ui/TestEveryFeatureHasPresentation"
+    ],
+    "backend_status": "verified_local",
+    "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
+    "ui_status": "not_verified_interactive",
+    "test_report": "docs/evidence/tests.jsonl",
+    "build_id": "6d6c0a8a7c0f0d0c",
+    "two_vm_status": "not_run"
   },
   {
     "id": "X01",
@@ -1337,19 +2043,29 @@
     "expected": "D: обратимое виртуальное действие",
     "mode": "D",
     "source": [
-      "docs/legacy/Client-strings.txt",
-      "Включить монитор"
+      "docs/legacy/Client-strings.txt"
     ],
     "original_evidence": "ui_only",
     "implementation": "internal/model/demonstration.go",
     "tests": [
+      "internal/ui/presentation_test.go",
       "internal/model/demonstration_test.go"
     ],
     "status": "implemented",
-    "evidence": "docs/m4_validation.md",
-    "limitation": "Только учебная область",
+    "evidence": "docs/evidence/validation.json",
+    "limitation": "Только учебная область Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены.",
     "differs_from_original": true,
-    "two_vm": false
+    "two_vm": false,
+    "proof_tests": [
+      "complex/internal/model/TestDemonstrationFeatures/X01",
+      "complex/internal/ui/TestEveryFeatureHasPresentation"
+    ],
+    "backend_status": "verified_local",
+    "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
+    "ui_status": "not_verified_interactive",
+    "test_report": "docs/evidence/tests.jsonl",
+    "build_id": "6d6c0a8a7c0f0d0c",
+    "two_vm_status": "not_run"
   },
   {
     "id": "X02",
@@ -1357,19 +2073,29 @@
     "expected": "D: обратимое виртуальное действие",
     "mode": "D",
     "source": [
-      "docs/legacy/Client-strings.txt",
-      "Закрыть меню Пуск"
+      "docs/legacy/Client-strings.txt"
     ],
     "original_evidence": "ui_only",
     "implementation": "internal/model/demonstration.go",
     "tests": [
+      "internal/ui/presentation_test.go",
       "internal/model/demonstration_test.go"
     ],
     "status": "implemented",
-    "evidence": "docs/m4_validation.md",
-    "limitation": "Только учебная область",
+    "evidence": "docs/evidence/validation.json",
+    "limitation": "Только учебная область Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены.",
     "differs_from_original": true,
-    "two_vm": false
+    "two_vm": false,
+    "proof_tests": [
+      "complex/internal/model/TestDemonstrationFeatures/X02",
+      "complex/internal/ui/TestEveryFeatureHasPresentation"
+    ],
+    "backend_status": "verified_local",
+    "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
+    "ui_status": "not_verified_interactive",
+    "test_report": "docs/evidence/tests.jsonl",
+    "build_id": "6d6c0a8a7c0f0d0c",
+    "two_vm_status": "not_run"
   },
   {
     "id": "X03",
@@ -1377,19 +2103,30 @@
     "expected": "D: обратимое виртуальное действие",
     "mode": "D",
     "source": [
-      "docs/legacy/Client-strings.txt",
-      "Admin-Unit2.cpp.txt:103"
+      "docs/legacy/Admin-Unit2.dfm.txt:160",
+      "docs/legacy/Admin-Unit2.cpp.txt:103"
     ],
-    "original_evidence": "ui_only",
+    "original_evidence": "ui_only_handler_mismatch",
     "implementation": "internal/model/resources.go",
     "tests": [
+      "internal/ui/presentation_test.go",
       "internal/model/resources_test.go"
     ],
     "status": "implemented",
-    "evidence": "docs/m3_validation.md",
-    "limitation": "Только учебная область",
+    "evidence": "docs/evidence/validation.json",
+    "limitation": "В оригинале пункт Информация открывает Form3 (экран), а не подтверждённые свойства агента; новая модель показывает свойства виртуальной публикации. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены.",
     "differs_from_original": true,
-    "two_vm": false
+    "two_vm": false,
+    "proof_tests": [
+      "complex/internal/model/TestResourceFeatures/X03",
+      "complex/internal/ui/TestEveryFeatureHasPresentation"
+    ],
+    "backend_status": "verified_local",
+    "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
+    "ui_status": "not_verified_interactive",
+    "test_report": "docs/evidence/tests.jsonl",
+    "build_id": "6d6c0a8a7c0f0d0c",
+    "two_vm_status": "not_run"
   },
   {
     "id": "X04",
@@ -1397,18 +2134,88 @@
     "expected": "D: обратимое виртуальное действие",
     "mode": "D",
     "source": [
-      "docs/legacy/Client-strings.txt",
-      "Локальный сброс из ТЗ"
+      "docs/requirements.md"
     ],
     "original_evidence": "new_requirement",
     "implementation": "internal/model/demonstration.go",
     "tests": [
+      "internal/ui/presentation_test.go",
       "internal/model/demonstration_test.go"
     ],
     "status": "implemented",
-    "evidence": "docs/m4_validation.md",
-    "limitation": "Только учебная область",
+    "evidence": "docs/evidence/validation.json",
+    "limitation": "Только учебная область Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены.",
     "differs_from_original": true,
-    "two_vm": false
+    "two_vm": false,
+    "proof_tests": [
+      "complex/internal/model/TestDemonstrationFeatures/X04",
+      "complex/internal/ui/TestEveryFeatureHasPresentation"
+    ],
+    "backend_status": "verified_local",
+    "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
+    "ui_status": "not_verified_interactive",
+    "test_report": "docs/evidence/tests.jsonl",
+    "build_id": "6d6c0a8a7c0f0d0c",
+    "two_vm_status": "not_run"
+  },
+  {
+    "id": "X05",
+    "name": "Расширенный просмотр учебного экрана",
+    "mode": "L",
+    "expected": "L: безопасное представление исходного пункта интерфейса",
+    "source": [
+      "docs/legacy/Admin-Unit2.dfm.txt:168"
+    ],
+    "original_evidence": "client_dialog_only",
+    "implementation": "internal/model/demonstration.go",
+    "tests": [
+      "internal/ui/presentation_test.go",
+      "internal/model/demonstration_test.go"
+    ],
+    "status": "implemented",
+    "evidence": "docs/evidence/validation.json",
+    "limitation": "Исходный пункт не доказывает функциональность агента. Интерактивная GUI-приёмка не проводилась. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены.",
+    "differs_from_original": true,
+    "two_vm": false,
+    "proof_tests": [
+      "complex/internal/model/TestLegacyAdditionalViewItems/X05",
+      "complex/internal/ui/TestEveryFeatureHasPresentation"
+    ],
+    "backend_status": "verified_local",
+    "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
+    "ui_status": "not_verified_interactive",
+    "test_report": "docs/evidence/tests.jsonl",
+    "build_id": "6d6c0a8a7c0f0d0c",
+    "two_vm_status": "not_run"
+  },
+  {
+    "id": "X06",
+    "name": "Пункт настроек просмотра оригинала",
+    "mode": "U/D",
+    "expected": "U/D: безопасное представление исходного пункта интерфейса",
+    "source": [
+      "docs/legacy/Admin-Unit2.dfm.txt:172"
+    ],
+    "original_evidence": "ui_item_without_handler",
+    "implementation": "internal/model/demonstration.go",
+    "tests": [
+      "internal/ui/presentation_test.go",
+      "internal/model/demonstration_test.go"
+    ],
+    "status": "implemented",
+    "evidence": "docs/evidence/validation.json",
+    "limitation": "Исходный пункт не доказывает функциональность агента. Интерактивная GUI-приёмка не проводилась. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены.",
+    "differs_from_original": true,
+    "two_vm": false,
+    "proof_tests": [
+      "complex/internal/model/TestLegacyAdditionalViewItems/X06",
+      "complex/internal/ui/TestEveryFeatureHasPresentation"
+    ],
+    "backend_status": "verified_local",
+    "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
+    "ui_status": "not_verified_interactive",
+    "test_report": "docs/evidence/tests.jsonl",
+    "build_id": "6d6c0a8a7c0f0d0c",
+    "two_vm_status": "not_run"
   }
 ]

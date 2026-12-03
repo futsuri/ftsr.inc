@@ -15,7 +15,7 @@ func TestSections(t *testing.T) {
 			seen[id] = true
 		}
 	}
-	if len(seen) != 70 {
+	if len(seen) != 72 {
 		t.Fatalf("coverage %d", len(seen))
 	}
 }

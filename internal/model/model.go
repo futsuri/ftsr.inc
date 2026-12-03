@@ -78,6 +78,7 @@ type Response struct {
 
 // State описывает исключительно учебную станцию; реальная ОС не изменяется.
 type State struct {
+	Expanded        bool
 	Viewing         bool
 	CDTray          bool
 	Name            string
@@ -114,6 +115,7 @@ type State struct {
 
 // Engine владеет состоянием одного агента. Snapshot всегда возвращает копию.
 type Engine struct {
+	laboratory  bool
 	mu          sync.Mutex
 	state       State
 	box         *sandbox.Box
@@ -144,6 +146,9 @@ func (e *Engine) Execute(ctx context.Context, r Request) Response {
 	}
 	e.mu.Lock()
 	defer e.mu.Unlock()
+	if ctx.Err() != nil {
+		return Response{Version: 1, ID: r.ID, Error: "отменено"}
+	}
 	out := Response{Version: 1, ID: r.ID}
 	f, ok := Lookup(r.Operation)
 	if !ok {
@@ -158,6 +163,10 @@ func (e *Engine) Execute(ctx context.Context, r Request) Response {
 	}
 	switch r.Operation {
 	case "N01":
+		if e.laboratory {
+			out.Error = "реальная диагностика недоступна по сети"
+			return out
+		}
 		name, err := os.Hostname()
 		if err != nil {
 			out.Error = "имя узла недоступно"
@@ -225,3 +234,6 @@ func (e *Engine) Close() error {
 	}
 	return nil
 }
+
+// SetLaboratory фиксирует ограничения процесса до начала обслуживания.
+func (e *Engine) SetLaboratory() { e.mu.Lock(); defer e.mu.Unlock(); e.laboratory = true }

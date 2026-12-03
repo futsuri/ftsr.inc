@@ -1,0 +1,14 @@
+{
+  "source_sha256": "6d6c0a8a7c0f0d0c1d580ac6010173fd2f5c44102670940fbf61bd02e9aa2045",
+  "build_id": "6d6c0a8a7c0f0d0c",
+  "git_revision": "73e97c5d5257fcfd73a1f5981abca04527aa6841",
+  "source_dirty": true,
+  "go_version": "go1.25.6",
+  "target": "windows/amd64",
+  "gui": "Walk",
+  "interactive_ui_verified": false,
+  "gofmt": "pass",
+  "vet": "pass",
+  "tests": "pass",
+  "race": "not_available: CGO=0; C compiler absent"
+}
