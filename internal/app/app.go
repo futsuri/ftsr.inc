@@ -111,6 +111,18 @@ func Run(role string, args []string, stdout io.Writer) error {
 		return err
 	}
 	defer listener.Close()
+	go func() {
+		ticker := time.NewTicker(100 * time.Millisecond)
+		defer ticker.Stop()
+		for {
+			select {
+			case <-ctx.Done():
+				return
+			case now := <-ticker.C:
+				engine.Tick(now)
+			}
+		}
+	}()
 	server := transport.New(listener, token, engine.Execute)
 	finished := make(chan error, 1)
 	go func() { finished <- server.Serve(ctx) }()

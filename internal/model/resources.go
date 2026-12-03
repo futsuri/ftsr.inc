@@ -126,7 +126,7 @@ func (e *Engine) resources(r Request) (any, error) {
 	case "A13":
 		return []string{"DEMO Display", "DEMO Keyboard", "DEMO Network"}, nil
 	default:
-		return nil, errors.New("операция ещё не реализована")
+		return e.demonstrate(r)
 	}
 	return nil, nil
 }

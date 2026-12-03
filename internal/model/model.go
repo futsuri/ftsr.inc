@@ -10,6 +10,7 @@ import (
 	"net"
 	"os"
 	"runtime"
+	"strings"
 	"sync"
 	"time"
 )
@@ -77,6 +78,8 @@ type Response struct {
 
 // State описывает исключительно учебную станцию; реальная ОС не изменяется.
 type State struct {
+	Viewing         bool
+	CDTray          bool
 	Name            string
 	Address         string
 	Source          string
@@ -111,10 +114,12 @@ type State struct {
 
 // Engine владеет состоянием одного агента. Snapshot всегда возвращает копию.
 type Engine struct {
-	mu     sync.Mutex
-	state  State
-	box    *sandbox.Box
-	helper *helper.Process
+	mu          sync.Mutex
+	state       State
+	box         *sandbox.Box
+	helper      *helper.Process
+	lastFrame   time.Time
+	rebootUntil time.Time
 }
 
 // New создаёт независимый экземпляр модели.
@@ -146,6 +151,11 @@ func (e *Engine) Execute(ctx context.Context, r Request) Response {
 		return out
 	}
 	out.Mode = f.Mode
+	if strings.ContainsAny(f.Mode, "DU") {
+		out.Notice = "Учебная имитация; ОС не изменена"
+	} else if strings.Contains(f.Mode, "L") {
+		out.Notice = "Синтетические данные / выделенная учебная область"
+	}
 	switch r.Operation {
 	case "N01":
 		name, err := os.Hostname()
@@ -156,7 +166,15 @@ func (e *Engine) Execute(ctx context.Context, r Request) Response {
 		out.Data = map[string]any{"name": name, "address": "127.0.0.1", "os": runtime.GOOS, "arch": runtime.GOARCH, "source": "локальная read-only диагностика"}
 	case "N07", "N12":
 	case "X04":
+		if e.helper != nil {
+			if err := e.helper.Stop(); err != nil {
+				out.Error = "не удалось остановить помощник"
+				return out
+			}
+		}
 		e.reset(e.state.Name)
+		e.rebootUntil = time.Time{}
+		e.lastFrame = time.Time{}
 	default:
 		data, err := e.resources(r)
 		if err != nil {
