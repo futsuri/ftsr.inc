@@ -24,9 +24,10 @@ type Entry struct {
 
 // Box владеет новым каталогом и дескриптором os.Root; не потокобезопасен, доступ сериализует Engine.
 type Box struct {
-	root      *os.Root
-	directory string
-	parent    string
+	createFile func(string) (io.WriteCloser, error)
+	root       *os.Root
+	directory  string
+	parent     string
 }
 
 // New создаёт свежую область, никогда не принимает существующий пользовательский каталог как корень данных.
@@ -44,7 +45,7 @@ func New(parent string) (*Box, error) {
 		_ = os.Remove(dir)
 		return nil, err
 	}
-	b := &Box{r, dir, absolute}
+	b := &Box{root: r, directory: dir, parent: absolute}
 	if err = r.Mkdir("samples", 0700); err == nil {
 		err = r.Mkdir("empty", 0700)
 	}
@@ -127,16 +128,28 @@ func (b *Box) Upload(name string) error {
 	if len(entries) >= 32 {
 		return errors.New("лимит 32 учебных объектов")
 	}
-	f, err := b.root.OpenFile(name, os.O_CREATE|os.O_EXCL|os.O_WRONLY, 0600)
+	var f io.WriteCloser
+	if b.createFile != nil {
+		f, err = b.createFile(name)
+	} else {
+		f, err = b.root.OpenFile(name, os.O_CREATE|os.O_EXCL|os.O_WRONLY, 0600)
+	}
 	if err != nil {
 		return err
 	}
-	_, err = f.WriteString(Content)
-	ce := f.Close()
-	if err != nil {
-		return err
+	written, writeErr := io.WriteString(f, Content)
+	if writeErr == nil && written != len(Content) {
+		writeErr = io.ErrShortWrite
 	}
-	return ce
+	closeErr := f.Close()
+	if writeErr != nil || closeErr != nil {
+		removeErr := b.root.Remove(name)
+		if os.IsNotExist(removeErr) {
+			removeErr = nil
+		}
+		return errors.Join(writeErr, closeErr, removeErr)
+	}
+	return nil
 }
 
 // Read возвращает только проверенный синтетический файл, до 4096 байт.

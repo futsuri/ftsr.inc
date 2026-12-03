@@ -1,0 +1,3 @@
+Совместимый C-компилятор не найден в PATH и обычных каталогах MinGW/MSYS2/LLVM.
+Запрос официального GitHub API https://api.github.com/repos/niXman/mingw-builds-binaries/releases/tags/15.1.0-rt_v12-rev0 для переносного компилятора завершился: Authentication failed, see inner exception.
+Проверки TLS, UAC, антивирус и защита ОС не отключались. Дополнительные права не запрашивались ради этой необязательной для CGO=0 сборки зависимости. Реальная race-проверка пока не выполнена, см. race.txt.

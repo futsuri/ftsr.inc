@@ -1,455 +1,479 @@
-{"Time":"2026-12-04T01:29:10.4185248+03:00","Action":"start","Package":"complex/cmd/client"}
-{"Time":"2026-12-04T01:29:10.4185248+03:00","Action":"start","Package":"complex/cmd/labcert"}
-{"Time":"2026-12-04T01:29:10.4185248+03:00","Action":"start","Package":"complex/cmd/server"}
-{"Time":"2026-12-04T01:29:10.4185248+03:00","Action":"start","Package":"complex/internal/app"}
-{"Time":"2026-12-04T01:29:10.4185248+03:00","Action":"output","Package":"complex/cmd/client","Output":"?   \tcomplex/cmd/client\t[no test files]\n"}
-{"Time":"2026-12-04T01:29:10.4185248+03:00","Action":"output","Package":"complex/cmd/server","Output":"?   \tcomplex/cmd/server\t[no test files]\n"}
-{"Time":"2026-12-04T01:29:10.4185248+03:00","Action":"skip","Package":"complex/cmd/server","Elapsed":0}
-{"Time":"2026-12-04T01:29:10.4185248+03:00","Action":"start","Package":"complex/internal/client"}
-{"Time":"2026-12-04T01:29:10.4195261+03:00","Action":"start","Package":"complex/internal/helper"}
-{"Time":"2026-12-04T01:29:10.4195261+03:00","Action":"start","Package":"complex/internal/model"}
-{"Time":"2026-12-04T01:29:10.4195261+03:00","Action":"start","Package":"complex/internal/sandbox"}
-{"Time":"2026-12-04T01:29:10.4195261+03:00","Action":"start","Package":"complex/internal/transport"}
-{"Time":"2026-12-04T01:29:10.4195261+03:00","Action":"start","Package":"complex/internal/ui"}
-{"Time":"2026-12-04T01:29:10.4185248+03:00","Action":"skip","Package":"complex/cmd/client","Elapsed":0}
-{"Time":"2026-12-04T01:29:10.4195261+03:00","Action":"start","Package":"complex/tests/integration"}
-{"Time":"2026-12-04T01:29:10.4195261+03:00","Action":"start","Package":"complex/tests/traceability"}
-{"Time":"2026-12-04T01:29:11.0584092+03:00","Action":"run","Package":"complex/internal/app","Test":"TestRejectUnsafeEndpoints"}
-{"Time":"2026-12-04T01:29:11.0584092+03:00","Action":"output","Package":"complex/internal/app","Test":"TestRejectUnsafeEndpoints","Output":"=== RUN   TestRejectUnsafeEndpoints\n"}
-{"Time":"2026-12-04T01:29:11.0654722+03:00","Action":"output","Package":"complex/internal/app","Test":"TestRejectUnsafeEndpoints","Output":"--- PASS: TestRejectUnsafeEndpoints (0.01s)\n"}
-{"Time":"2026-12-04T01:29:11.0654722+03:00","Action":"pass","Package":"complex/internal/app","Test":"TestRejectUnsafeEndpoints","Elapsed":0.01}
-{"Time":"2026-12-04T01:29:11.0654722+03:00","Action":"run","Package":"complex/internal/app","Test":"TestServerLifecycleAndCleanup"}
-{"Time":"2026-12-04T01:29:11.0654722+03:00","Action":"output","Package":"complex/internal/app","Test":"TestServerLifecycleAndCleanup","Output":"=== RUN   TestServerLifecycleAndCleanup\n"}
-{"Time":"2026-12-04T01:29:11.2422132+03:00","Action":"output","Package":"complex/internal/app","Test":"TestServerLifecycleAndCleanup","Output":"--- PASS: TestServerLifecycleAndCleanup (0.18s)\n"}
-{"Time":"2026-12-04T01:29:11.2422132+03:00","Action":"pass","Package":"complex/internal/app","Test":"TestServerLifecycleAndCleanup","Elapsed":0.18}
-{"Time":"2026-12-04T01:29:11.2422132+03:00","Action":"output","Package":"complex/internal/app","Output":"PASS\n"}
-{"Time":"2026-12-04T01:29:11.2458275+03:00","Action":"output","Package":"complex/internal/app","Output":"ok  \tcomplex/internal/app\t0.826s\n"}
-{"Time":"2026-12-04T01:29:11.2458275+03:00","Action":"pass","Package":"complex/internal/app","Elapsed":0.827}
-{"Time":"2026-12-04T01:29:11.6530177+03:00","Action":"run","Package":"complex/internal/helper","Test":"TestOwnedHelperProcess"}
-{"Time":"2026-12-04T01:29:11.6530177+03:00","Action":"output","Package":"complex/internal/helper","Test":"TestOwnedHelperProcess","Output":"=== RUN   TestOwnedHelperProcess\n"}
-{"Time":"2026-12-04T01:29:11.6530177+03:00","Action":"output","Package":"complex/internal/helper","Test":"TestOwnedHelperProcess","Output":"--- PASS: TestOwnedHelperProcess (0.00s)\n"}
-{"Time":"2026-12-04T01:29:11.6530177+03:00","Action":"pass","Package":"complex/internal/helper","Test":"TestOwnedHelperProcess","Elapsed":0}
-{"Time":"2026-12-04T01:29:11.6530177+03:00","Action":"run","Package":"complex/internal/helper","Test":"TestOwnedLifecycle"}
-{"Time":"2026-12-04T01:29:11.6530177+03:00","Action":"output","Package":"complex/internal/helper","Test":"TestOwnedLifecycle","Output":"=== RUN   TestOwnedLifecycle\n"}
-{"Time":"2026-12-04T01:29:11.7266352+03:00","Action":"run","Package":"complex/internal/sandbox","Test":"TestSyntheticLifecycle"}
-{"Time":"2026-12-04T01:29:11.7266352+03:00","Action":"output","Package":"complex/internal/sandbox","Test":"TestSyntheticLifecycle","Output":"=== RUN   TestSyntheticLifecycle\n"}
-{"Time":"2026-12-04T01:29:11.779924+03:00","Action":"output","Package":"complex/internal/sandbox","Test":"TestSyntheticLifecycle","Output":"--- PASS: TestSyntheticLifecycle (0.05s)\n"}
-{"Time":"2026-12-04T01:29:11.779924+03:00","Action":"pass","Package":"complex/internal/sandbox","Test":"TestSyntheticLifecycle","Elapsed":0.05}
-{"Time":"2026-12-04T01:29:11.779924+03:00","Action":"run","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData"}
-{"Time":"2026-12-04T01:29:11.779924+03:00","Action":"output","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData","Output":"=== RUN   TestBoundaryAndForeignData\n"}
-{"Time":"2026-12-04T01:29:11.7875765+03:00","Action":"run","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData/../outside.txt"}
-{"Time":"2026-12-04T01:29:11.7875765+03:00","Action":"output","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData/../outside.txt","Output":"=== RUN   TestBoundaryAndForeignData/../outside.txt\n"}
-{"Time":"2026-12-04T01:29:11.7875765+03:00","Action":"output","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData/../outside.txt","Output":"--- PASS: TestBoundaryAndForeignData/../outside.txt (0.00s)\n"}
-{"Time":"2026-12-04T01:29:11.7875765+03:00","Action":"pass","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData/../outside.txt","Elapsed":0}
-{"Time":"2026-12-04T01:29:11.7875765+03:00","Action":"run","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData//absolute"}
-{"Time":"2026-12-04T01:29:11.7875765+03:00","Action":"output","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData//absolute","Output":"=== RUN   TestBoundaryAndForeignData//absolute\n"}
-{"Time":"2026-12-04T01:29:11.7875765+03:00","Action":"output","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData//absolute","Output":"--- PASS: TestBoundaryAndForeignData//absolute (0.00s)\n"}
-{"Time":"2026-12-04T01:29:11.7875765+03:00","Action":"pass","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData//absolute","Elapsed":0}
-{"Time":"2026-12-04T01:29:11.7875765+03:00","Action":"run","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData/C:/outside.txt"}
-{"Time":"2026-12-04T01:29:11.7875765+03:00","Action":"output","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData/C:/outside.txt","Output":"=== RUN   TestBoundaryAndForeignData/C:/outside.txt\n"}
-{"Time":"2026-12-04T01:29:11.7875765+03:00","Action":"output","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData/C:/outside.txt","Output":"--- PASS: TestBoundaryAndForeignData/C:/outside.txt (0.00s)\n"}
-{"Time":"2026-12-04T01:29:11.7875765+03:00","Action":"pass","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData/C:/outside.txt","Elapsed":0}
-{"Time":"2026-12-04T01:29:11.7875765+03:00","Action":"run","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData/C:outside.txt"}
-{"Time":"2026-12-04T01:29:11.7875765+03:00","Action":"output","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData/C:outside.txt","Output":"=== RUN   TestBoundaryAndForeignData/C:outside.txt\n"}
-{"Time":"2026-12-04T01:29:11.7875765+03:00","Action":"output","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData/C:outside.txt","Output":"--- PASS: TestBoundaryAndForeignData/C:outside.txt (0.00s)\n"}
-{"Time":"2026-12-04T01:29:11.7875765+03:00","Action":"pass","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData/C:outside.txt","Elapsed":0}
-{"Time":"2026-12-04T01:29:11.7875765+03:00","Action":"run","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData/samples/../outside.txt"}
-{"Time":"2026-12-04T01:29:11.7881337+03:00","Action":"output","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData/samples/../outside.txt","Output":"=== RUN   TestBoundaryAndForeignData/samples/../outside.txt\n"}
-{"Time":"2026-12-04T01:29:11.7881337+03:00","Action":"output","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData/samples/../outside.txt","Output":"--- PASS: TestBoundaryAndForeignData/samples/../outside.txt (0.00s)\n"}
-{"Time":"2026-12-04T01:29:11.7881337+03:00","Action":"pass","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData/samples/../outside.txt","Elapsed":0}
-{"Time":"2026-12-04T01:29:11.7881337+03:00","Action":"run","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData/samples/пример.txt:stream"}
-{"Time":"2026-12-04T01:29:11.7881337+03:00","Action":"output","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData/samples/пример.txt:stream","Output":"=== RUN   TestBoundaryAndForeignData/samples/пример.txt:stream\n"}
-{"Time":"2026-12-04T01:29:11.7881337+03:00","Action":"output","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData/samples/пример.txt:stream","Output":"--- PASS: TestBoundaryAndForeignData/samples/пример.txt:stream (0.00s)\n"}
-{"Time":"2026-12-04T01:29:11.7881337+03:00","Action":"pass","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData/samples/пример.txt:stream","Elapsed":0}
-{"Time":"2026-12-04T01:29:11.7881337+03:00","Action":"run","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData/samples/CON"}
-{"Time":"2026-12-04T01:29:11.7881337+03:00","Action":"output","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData/samples/CON","Output":"=== RUN   TestBoundaryAndForeignData/samples/CON\n"}
-{"Time":"2026-12-04T01:29:11.7881337+03:00","Action":"output","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData/samples/CON","Output":"--- PASS: TestBoundaryAndForeignData/samples/CON (0.00s)\n"}
-{"Time":"2026-12-04T01:29:11.7881337+03:00","Action":"pass","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData/samples/CON","Elapsed":0}
-{"Time":"2026-12-04T01:29:11.7881337+03:00","Action":"run","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData/samples/name."}
-{"Time":"2026-12-04T01:29:11.7881337+03:00","Action":"output","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData/samples/name.","Output":"=== RUN   TestBoundaryAndForeignData/samples/name.\n"}
-{"Time":"2026-12-04T01:29:11.7881337+03:00","Action":"output","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData/samples/name.","Output":"--- PASS: TestBoundaryAndForeignData/samples/name. (0.00s)\n"}
-{"Time":"2026-12-04T01:29:11.7881337+03:00","Action":"pass","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData/samples/name.","Elapsed":0}
-{"Time":"2026-12-04T01:29:11.7881337+03:00","Action":"run","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData/samples/name_"}
-{"Time":"2026-12-04T01:29:11.7881337+03:00","Action":"output","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData/samples/name_","Output":"=== RUN   TestBoundaryAndForeignData/samples/name_\n"}
-{"Time":"2026-12-04T01:29:11.7881337+03:00","Action":"output","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData/samples/name_","Output":"--- PASS: TestBoundaryAndForeignData/samples/name_ (0.00s)\n"}
-{"Time":"2026-12-04T01:29:11.7881337+03:00","Action":"pass","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData/samples/name_","Elapsed":0}
-{"Time":"2026-12-04T01:29:11.7881337+03:00","Action":"run","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"}
-{"Time":"2026-12-04T01:29:11.7881337+03:00","Action":"output","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","Output":"=== RUN   TestBoundaryAndForeignData/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\n"}
-{"Time":"2026-12-04T01:29:11.7881337+03:00","Action":"output","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","Output":"--- PASS: TestBoundaryAndForeignData/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa (0.00s)\n"}
-{"Time":"2026-12-04T01:29:11.7881337+03:00","Action":"pass","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","Elapsed":0}
-{"Time":"2026-12-04T01:29:11.8212945+03:00","Action":"output","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData","Output":"--- PASS: TestBoundaryAndForeignData (0.04s)\n"}
-{"Time":"2026-12-04T01:29:11.8212945+03:00","Action":"pass","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData","Elapsed":0.04}
-{"Time":"2026-12-04T01:29:11.8212945+03:00","Action":"run","Package":"complex/internal/sandbox","Test":"TestSymlinkBoundary"}
-{"Time":"2026-12-04T01:29:11.8212945+03:00","Action":"output","Package":"complex/internal/sandbox","Test":"TestSymlinkBoundary","Output":"=== RUN   TestSymlinkBoundary\n"}
-{"Time":"2026-12-04T01:29:11.8335983+03:00","Action":"output","Package":"complex/internal/sandbox","Test":"TestSymlinkBoundary","Output":"    box_test.go:97: symlink creation unavailable: symlink C:\\Users\\lekro\\AppData\\Local\\Temp\\TestSymlinkBoundary399075173\\002 C:\\Users\\lekro\\AppData\\Local\\Temp\\TestSymlinkBoundary399075173\\001\\complex-synthetic-4263696681\\escape: A required privilege is not held by the client.\n"}
-{"Time":"2026-12-04T01:29:11.8403631+03:00","Action":"output","Package":"complex/internal/sandbox","Test":"TestSymlinkBoundary","Output":"--- SKIP: TestSymlinkBoundary (0.02s)\n"}
-{"Time":"2026-12-04T01:29:11.8403631+03:00","Action":"skip","Package":"complex/internal/sandbox","Test":"TestSymlinkBoundary","Elapsed":0.02}
-{"Time":"2026-12-04T01:29:11.8403631+03:00","Action":"run","Package":"complex/internal/sandbox","Test":"TestObjectLimit"}
-{"Time":"2026-12-04T01:29:11.8403631+03:00","Action":"output","Package":"complex/internal/sandbox","Test":"TestObjectLimit","Output":"=== RUN   TestObjectLimit\n"}
-{"Time":"2026-12-04T01:29:11.8910439+03:00","Action":"run","Package":"complex/tests/traceability","Test":"TestMatrixIntegrity"}
-{"Time":"2026-12-04T01:29:11.8910439+03:00","Action":"output","Package":"complex/tests/traceability","Test":"TestMatrixIntegrity","Output":"=== RUN   TestMatrixIntegrity\n"}
-{"Time":"2026-12-04T01:29:11.9253696+03:00","Action":"run","Package":"complex/internal/model","Test":"TestDemonstrationFeatures"}
-{"Time":"2026-12-04T01:29:11.9253696+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures","Output":"=== RUN   TestDemonstrationFeatures\n"}
-{"Time":"2026-12-04T01:29:11.9263705+03:00","Action":"run","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F04"}
-{"Time":"2026-12-04T01:29:11.9263705+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F04","Output":"=== RUN   TestDemonstrationFeatures/F04\n"}
-{"Time":"2026-12-04T01:29:11.9273697+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F04","Output":"--- PASS: TestDemonstrationFeatures/F04 (0.00s)\n"}
-{"Time":"2026-12-04T01:29:11.9273697+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F04","Elapsed":0}
-{"Time":"2026-12-04T01:29:11.9273697+03:00","Action":"run","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F10"}
-{"Time":"2026-12-04T01:29:11.9273697+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F10","Output":"=== RUN   TestDemonstrationFeatures/F10\n"}
-{"Time":"2026-12-04T01:29:11.9303706+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F10","Output":"--- PASS: TestDemonstrationFeatures/F10 (0.00s)\n"}
-{"Time":"2026-12-04T01:29:11.9309001+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F10","Elapsed":0}
-{"Time":"2026-12-04T01:29:11.9309001+03:00","Action":"run","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/X01"}
-{"Time":"2026-12-04T01:29:11.9309001+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/X01","Output":"=== RUN   TestDemonstrationFeatures/X01\n"}
-{"Time":"2026-12-04T01:29:11.9309001+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/X01","Output":"--- PASS: TestDemonstrationFeatures/X01 (0.00s)\n"}
-{"Time":"2026-12-04T01:29:11.9309001+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/X01","Elapsed":0}
-{"Time":"2026-12-04T01:29:11.9309001+03:00","Action":"run","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F11"}
-{"Time":"2026-12-04T01:29:11.9309001+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F11","Output":"=== RUN   TestDemonstrationFeatures/F11\n"}
-{"Time":"2026-12-04T01:29:11.9316305+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F11","Output":"--- PASS: TestDemonstrationFeatures/F11 (0.00s)\n"}
-{"Time":"2026-12-04T01:29:11.9316305+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F11","Elapsed":0}
-{"Time":"2026-12-04T01:29:11.9316305+03:00","Action":"run","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F12"}
-{"Time":"2026-12-04T01:29:11.9316305+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F12","Output":"=== RUN   TestDemonstrationFeatures/F12\n"}
-{"Time":"2026-12-04T01:29:11.9334043+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F12","Output":"--- PASS: TestDemonstrationFeatures/F12 (0.00s)\n"}
-{"Time":"2026-12-04T01:29:11.9334043+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F12","Elapsed":0}
-{"Time":"2026-12-04T01:29:11.9334043+03:00","Action":"run","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F13"}
-{"Time":"2026-12-04T01:29:11.9334043+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F13","Output":"=== RUN   TestDemonstrationFeatures/F13\n"}
-{"Time":"2026-12-04T01:29:11.9349024+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F13","Output":"--- PASS: TestDemonstrationFeatures/F13 (0.00s)\n"}
-{"Time":"2026-12-04T01:29:11.9349024+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F13","Elapsed":0}
-{"Time":"2026-12-04T01:29:11.9354083+03:00","Action":"run","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F14"}
-{"Time":"2026-12-04T01:29:11.9354083+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F14","Output":"=== RUN   TestDemonstrationFeatures/F14\n"}
-{"Time":"2026-12-04T01:29:11.9362998+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F14","Output":"--- PASS: TestDemonstrationFeatures/F14 (0.00s)\n"}
-{"Time":"2026-12-04T01:29:11.9362998+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F14","Elapsed":0}
-{"Time":"2026-12-04T01:29:11.9362998+03:00","Action":"run","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F30"}
-{"Time":"2026-12-04T01:29:11.9362998+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F30","Output":"=== RUN   TestDemonstrationFeatures/F30\n"}
-{"Time":"2026-12-04T01:29:11.9373857+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F30","Output":"--- PASS: TestDemonstrationFeatures/F30 (0.00s)\n"}
-{"Time":"2026-12-04T01:29:11.9373857+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F30","Elapsed":0}
-{"Time":"2026-12-04T01:29:11.9373857+03:00","Action":"run","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F31"}
-{"Time":"2026-12-04T01:29:11.9373857+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F31","Output":"=== RUN   TestDemonstrationFeatures/F31\n"}
-{"Time":"2026-12-04T01:29:11.9384594+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F31","Output":"--- PASS: TestDemonstrationFeatures/F31 (0.00s)\n"}
-{"Time":"2026-12-04T01:29:11.9384594+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F31","Elapsed":0}
-{"Time":"2026-12-04T01:29:11.9384594+03:00","Action":"run","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F32"}
-{"Time":"2026-12-04T01:29:11.9384594+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F32","Output":"=== RUN   TestDemonstrationFeatures/F32\n"}
-{"Time":"2026-12-04T01:29:11.9395323+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F32","Output":"--- PASS: TestDemonstrationFeatures/F32 (0.00s)\n"}
-{"Time":"2026-12-04T01:29:11.9395323+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F32","Elapsed":0}
-{"Time":"2026-12-04T01:29:11.9395323+03:00","Action":"run","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F33"}
-{"Time":"2026-12-04T01:29:11.9395323+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F33","Output":"=== RUN   TestDemonstrationFeatures/F33\n"}
-{"Time":"2026-12-04T01:29:11.9406281+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F33","Output":"--- PASS: TestDemonstrationFeatures/F33 (0.00s)\n"}
-{"Time":"2026-12-04T01:29:11.9406281+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F33","Elapsed":0}
-{"Time":"2026-12-04T01:29:11.9406281+03:00","Action":"run","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F34"}
-{"Time":"2026-12-04T01:29:11.9406281+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F34","Output":"=== RUN   TestDemonstrationFeatures/F34\n"}
-{"Time":"2026-12-04T01:29:11.9416964+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F34","Output":"--- PASS: TestDemonstrationFeatures/F34 (0.00s)\n"}
-{"Time":"2026-12-04T01:29:11.9422202+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F34","Elapsed":0}
-{"Time":"2026-12-04T01:29:11.942246+03:00","Action":"run","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F35"}
-{"Time":"2026-12-04T01:29:11.942246+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F35","Output":"=== RUN   TestDemonstrationFeatures/F35\n"}
-{"Time":"2026-12-04T01:29:11.9428008+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F35","Output":"--- PASS: TestDemonstrationFeatures/F35 (0.00s)\n"}
-{"Time":"2026-12-04T01:29:11.9428008+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F35","Elapsed":0}
-{"Time":"2026-12-04T01:29:11.9428008+03:00","Action":"run","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F36"}
-{"Time":"2026-12-04T01:29:11.9428008+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F36","Output":"=== RUN   TestDemonstrationFeatures/F36\n"}
-{"Time":"2026-12-04T01:29:11.9444427+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F36","Output":"--- PASS: TestDemonstrationFeatures/F36 (0.00s)\n"}
-{"Time":"2026-12-04T01:29:11.9444427+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F36","Elapsed":0}
-{"Time":"2026-12-04T01:29:11.9444427+03:00","Action":"run","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F37"}
-{"Time":"2026-12-04T01:29:11.9444427+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F37","Output":"=== RUN   TestDemonstrationFeatures/F37\n"}
-{"Time":"2026-12-04T01:29:11.9452129+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F37","Output":"--- PASS: TestDemonstrationFeatures/F37 (0.00s)\n"}
-{"Time":"2026-12-04T01:29:11.9452129+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F37","Elapsed":0}
-{"Time":"2026-12-04T01:29:11.9452129+03:00","Action":"run","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F38"}
-{"Time":"2026-12-04T01:29:11.9452129+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F38","Output":"=== RUN   TestDemonstrationFeatures/F38\n"}
-{"Time":"2026-12-04T01:29:11.9475901+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F38","Output":"--- PASS: TestDemonstrationFeatures/F38 (0.00s)\n"}
-{"Time":"2026-12-04T01:29:11.9481189+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F38","Elapsed":0}
-{"Time":"2026-12-04T01:29:11.9481189+03:00","Action":"run","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F39"}
-{"Time":"2026-12-04T01:29:11.9481189+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F39","Output":"=== RUN   TestDemonstrationFeatures/F39\n"}
-{"Time":"2026-12-04T01:29:11.9492798+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F39","Output":"--- PASS: TestDemonstrationFeatures/F39 (0.00s)\n"}
-{"Time":"2026-12-04T01:29:11.9493719+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F39","Elapsed":0}
-{"Time":"2026-12-04T01:29:11.9493719+03:00","Action":"run","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F40"}
-{"Time":"2026-12-04T01:29:11.9493719+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F40","Output":"=== RUN   TestDemonstrationFeatures/F40\n"}
-{"Time":"2026-12-04T01:29:11.9499265+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F40","Output":"--- PASS: TestDemonstrationFeatures/F40 (0.00s)\n"}
-{"Time":"2026-12-04T01:29:11.9505151+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F40","Elapsed":0}
-{"Time":"2026-12-04T01:29:11.9505151+03:00","Action":"run","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F42"}
-{"Time":"2026-12-04T01:29:11.9505151+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F42","Output":"=== RUN   TestDemonstrationFeatures/F42\n"}
-{"Time":"2026-12-04T01:29:11.9514142+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F42","Output":"--- PASS: TestDemonstrationFeatures/F42 (0.00s)\n"}
-{"Time":"2026-12-04T01:29:11.9514142+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F42","Elapsed":0}
-{"Time":"2026-12-04T01:29:11.9514142+03:00","Action":"run","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F43"}
-{"Time":"2026-12-04T01:29:11.9514142+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F43","Output":"=== RUN   TestDemonstrationFeatures/F43\n"}
-{"Time":"2026-12-04T01:29:11.9524733+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F43","Output":"--- PASS: TestDemonstrationFeatures/F43 (0.00s)\n"}
-{"Time":"2026-12-04T01:29:11.9524733+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F43","Elapsed":0}
-{"Time":"2026-12-04T01:29:11.9524733+03:00","Action":"run","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F44"}
-{"Time":"2026-12-04T01:29:11.9524733+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F44","Output":"=== RUN   TestDemonstrationFeatures/F44\n"}
-{"Time":"2026-12-04T01:29:11.9549268+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F44","Output":"--- PASS: TestDemonstrationFeatures/F44 (0.00s)\n"}
-{"Time":"2026-12-04T01:29:11.9549268+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F44","Elapsed":0}
-{"Time":"2026-12-04T01:29:11.9549268+03:00","Action":"run","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F45"}
-{"Time":"2026-12-04T01:29:11.9549268+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F45","Output":"=== RUN   TestDemonstrationFeatures/F45\n"}
-{"Time":"2026-12-04T01:29:11.9554852+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F45","Output":"--- PASS: TestDemonstrationFeatures/F45 (0.00s)\n"}
-{"Time":"2026-12-04T01:29:11.9554852+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F45","Elapsed":0}
-{"Time":"2026-12-04T01:29:11.9554852+03:00","Action":"run","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F46"}
-{"Time":"2026-12-04T01:29:11.9554852+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F46","Output":"=== RUN   TestDemonstrationFeatures/F46\n"}
-{"Time":"2026-12-04T01:29:11.9560025+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F46","Output":"--- PASS: TestDemonstrationFeatures/F46 (0.00s)\n"}
-{"Time":"2026-12-04T01:29:11.9560025+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F46","Elapsed":0}
-{"Time":"2026-12-04T01:29:11.9560025+03:00","Action":"run","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A02"}
-{"Time":"2026-12-04T01:29:11.9560025+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A02","Output":"=== RUN   TestDemonstrationFeatures/A02\n"}
-{"Time":"2026-12-04T01:29:11.9569997+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A02","Output":"--- PASS: TestDemonstrationFeatures/A02 (0.00s)\n"}
-{"Time":"2026-12-04T01:29:11.9569997+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A02","Elapsed":0}
-{"Time":"2026-12-04T01:29:11.9569997+03:00","Action":"run","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A03"}
-{"Time":"2026-12-04T01:29:11.9569997+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A03","Output":"=== RUN   TestDemonstrationFeatures/A03\n"}
-{"Time":"2026-12-04T01:29:11.9579998+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A03","Output":"--- PASS: TestDemonstrationFeatures/A03 (0.00s)\n"}
-{"Time":"2026-12-04T01:29:11.9579998+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A03","Elapsed":0}
-{"Time":"2026-12-04T01:29:11.9579998+03:00","Action":"run","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/X02"}
-{"Time":"2026-12-04T01:29:11.9579998+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/X02","Output":"=== RUN   TestDemonstrationFeatures/X02\n"}
-{"Time":"2026-12-04T01:29:11.9589999+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/X02","Output":"--- PASS: TestDemonstrationFeatures/X02 (0.00s)\n"}
-{"Time":"2026-12-04T01:29:11.9589999+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/X02","Elapsed":0}
-{"Time":"2026-12-04T01:29:11.9589999+03:00","Action":"run","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A04"}
-{"Time":"2026-12-04T01:29:11.9589999+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A04","Output":"=== RUN   TestDemonstrationFeatures/A04\n"}
-{"Time":"2026-12-04T01:29:11.9599984+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A04","Output":"--- PASS: TestDemonstrationFeatures/A04 (0.00s)\n"}
-{"Time":"2026-12-04T01:29:11.9599984+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A04","Elapsed":0}
-{"Time":"2026-12-04T01:29:11.9599984+03:00","Action":"run","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A05"}
-{"Time":"2026-12-04T01:29:11.9599984+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A05","Output":"=== RUN   TestDemonstrationFeatures/A05\n"}
-{"Time":"2026-12-04T01:29:11.9609996+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A05","Output":"--- PASS: TestDemonstrationFeatures/A05 (0.00s)\n"}
-{"Time":"2026-12-04T01:29:11.9609996+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A05","Elapsed":0}
-{"Time":"2026-12-04T01:29:11.9609996+03:00","Action":"run","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A06"}
-{"Time":"2026-12-04T01:29:11.9609996+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A06","Output":"=== RUN   TestDemonstrationFeatures/A06\n"}
-{"Time":"2026-12-04T01:29:11.9630021+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A06","Output":"--- PASS: TestDemonstrationFeatures/A06 (0.00s)\n"}
-{"Time":"2026-12-04T01:29:11.9630021+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A06","Elapsed":0}
-{"Time":"2026-12-04T01:29:11.9630021+03:00","Action":"run","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A07"}
-{"Time":"2026-12-04T01:29:11.9630021+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A07","Output":"=== RUN   TestDemonstrationFeatures/A07\n"}
-{"Time":"2026-12-04T01:29:11.9650011+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A07","Output":"--- PASS: TestDemonstrationFeatures/A07 (0.00s)\n"}
-{"Time":"2026-12-04T01:29:11.9650011+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A07","Elapsed":0}
-{"Time":"2026-12-04T01:29:11.9650011+03:00","Action":"run","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A08"}
-{"Time":"2026-12-04T01:29:11.9650011+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A08","Output":"=== RUN   TestDemonstrationFeatures/A08\n"}
-{"Time":"2026-12-04T01:29:11.9660011+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A08","Output":"--- PASS: TestDemonstrationFeatures/A08 (0.00s)\n"}
-{"Time":"2026-12-04T01:29:11.9660011+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A08","Elapsed":0}
-{"Time":"2026-12-04T01:29:11.9660011+03:00","Action":"run","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A09"}
-{"Time":"2026-12-04T01:29:11.9660011+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A09","Output":"=== RUN   TestDemonstrationFeatures/A09\n"}
-{"Time":"2026-12-04T01:29:11.9670013+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A09","Output":"--- PASS: TestDemonstrationFeatures/A09 (0.00s)\n"}
-{"Time":"2026-12-04T01:29:11.9670013+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A09","Elapsed":0}
-{"Time":"2026-12-04T01:29:11.9670013+03:00","Action":"run","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A14"}
-{"Time":"2026-12-04T01:29:11.9670013+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A14","Output":"=== RUN   TestDemonstrationFeatures/A14\n"}
-{"Time":"2026-12-04T01:29:11.9680006+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A14","Output":"--- PASS: TestDemonstrationFeatures/A14 (0.00s)\n"}
-{"Time":"2026-12-04T01:29:11.9680006+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A14","Elapsed":0}
-{"Time":"2026-12-04T01:29:11.9680006+03:00","Action":"run","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A15"}
-{"Time":"2026-12-04T01:29:11.9680006+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A15","Output":"=== RUN   TestDemonstrationFeatures/A15\n"}
-{"Time":"2026-12-04T01:29:11.9689996+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A15","Output":"--- PASS: TestDemonstrationFeatures/A15 (0.00s)\n"}
-{"Time":"2026-12-04T01:29:11.9689996+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A15","Elapsed":0}
-{"Time":"2026-12-04T01:29:11.9689996+03:00","Action":"run","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A10"}
-{"Time":"2026-12-04T01:29:11.9689996+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A10","Output":"=== RUN   TestDemonstrationFeatures/A10\n"}
-{"Time":"2026-12-04T01:29:11.9699983+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A10","Output":"--- PASS: TestDemonstrationFeatures/A10 (0.00s)\n"}
-{"Time":"2026-12-04T01:29:11.9699983+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A10","Elapsed":0}
-{"Time":"2026-12-04T01:29:11.9699983+03:00","Action":"run","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F47"}
-{"Time":"2026-12-04T01:29:11.971+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F47","Output":"=== RUN   TestDemonstrationFeatures/F47\n"}
-{"Time":"2026-12-04T01:29:11.971+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F47","Output":"--- PASS: TestDemonstrationFeatures/F47 (0.00s)\n"}
-{"Time":"2026-12-04T01:29:11.971+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F47","Elapsed":0}
-{"Time":"2026-12-04T01:29:11.971+03:00","Action":"run","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/X04"}
-{"Time":"2026-12-04T01:29:11.971+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/X04","Output":"=== RUN   TestDemonstrationFeatures/X04\n"}
-{"Time":"2026-12-04T01:29:11.9729987+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/X04","Output":"--- PASS: TestDemonstrationFeatures/X04 (0.00s)\n"}
-{"Time":"2026-12-04T01:29:11.9729987+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/X04","Elapsed":0}
-{"Time":"2026-12-04T01:29:11.9729987+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures","Output":"--- PASS: TestDemonstrationFeatures (0.05s)\n"}
-{"Time":"2026-12-04T01:29:11.9729987+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestDemonstrationFeatures","Elapsed":0.05}
-{"Time":"2026-12-04T01:29:11.9729987+03:00","Action":"run","Package":"complex/internal/model","Test":"TestTimersAndNegativeValues"}
-{"Time":"2026-12-04T01:29:11.9729987+03:00","Action":"output","Package":"complex/internal/model","Test":"TestTimersAndNegativeValues","Output":"=== RUN   TestTimersAndNegativeValues\n"}
-{"Time":"2026-12-04T01:29:11.9770002+03:00","Action":"output","Package":"complex/internal/model","Test":"TestTimersAndNegativeValues","Output":"--- PASS: TestTimersAndNegativeValues (0.00s)\n"}
-{"Time":"2026-12-04T01:29:11.9770002+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestTimersAndNegativeValues","Elapsed":0}
-{"Time":"2026-12-04T01:29:11.9770002+03:00","Action":"run","Package":"complex/internal/model","Test":"TestLegacyAdditionalViewItems"}
-{"Time":"2026-12-04T01:29:11.9770002+03:00","Action":"output","Package":"complex/internal/model","Test":"TestLegacyAdditionalViewItems","Output":"=== RUN   TestLegacyAdditionalViewItems\n"}
-{"Time":"2026-12-04T01:29:11.9770002+03:00","Action":"run","Package":"complex/internal/model","Test":"TestLegacyAdditionalViewItems/X05"}
-{"Time":"2026-12-04T01:29:11.9770002+03:00","Action":"output","Package":"complex/internal/model","Test":"TestLegacyAdditionalViewItems/X05","Output":"=== RUN   TestLegacyAdditionalViewItems/X05\n"}
-{"Time":"2026-12-04T01:29:11.9770002+03:00","Action":"output","Package":"complex/internal/helper","Test":"TestOwnedLifecycle","Output":"--- PASS: TestOwnedLifecycle (0.32s)\n"}
-{"Time":"2026-12-04T01:29:11.9770002+03:00","Action":"pass","Package":"complex/internal/helper","Test":"TestOwnedLifecycle","Elapsed":0.32}
-{"Time":"2026-12-04T01:29:11.9770002+03:00","Action":"output","Package":"complex/internal/helper","Output":"PASS\n"}
-{"Time":"2026-12-04T01:29:11.9770002+03:00","Action":"output","Package":"complex/internal/model","Test":"TestLegacyAdditionalViewItems/X05","Output":"--- PASS: TestLegacyAdditionalViewItems/X05 (0.00s)\n"}
-{"Time":"2026-12-04T01:29:11.9770002+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestLegacyAdditionalViewItems/X05","Elapsed":0}
-{"Time":"2026-12-04T01:29:11.9770002+03:00","Action":"run","Package":"complex/internal/model","Test":"TestLegacyAdditionalViewItems/X06"}
-{"Time":"2026-12-04T01:29:11.9770002+03:00","Action":"output","Package":"complex/internal/model","Test":"TestLegacyAdditionalViewItems/X06","Output":"=== RUN   TestLegacyAdditionalViewItems/X06\n"}
-{"Time":"2026-12-04T01:29:11.9790012+03:00","Action":"output","Package":"complex/internal/model","Test":"TestLegacyAdditionalViewItems/X06","Output":"--- PASS: TestLegacyAdditionalViewItems/X06 (0.00s)\n"}
-{"Time":"2026-12-04T01:29:11.9790012+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestLegacyAdditionalViewItems/X06","Elapsed":0}
-{"Time":"2026-12-04T01:29:11.9790012+03:00","Action":"output","Package":"complex/internal/model","Test":"TestLegacyAdditionalViewItems","Output":"--- PASS: TestLegacyAdditionalViewItems (0.00s)\n"}
-{"Time":"2026-12-04T01:29:11.9790012+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestLegacyAdditionalViewItems","Elapsed":0}
-{"Time":"2026-12-04T01:29:11.9790012+03:00","Action":"run","Package":"complex/internal/model","Test":"TestLaboratoryRestrictions"}
-{"Time":"2026-12-04T01:29:11.9790012+03:00","Action":"output","Package":"complex/internal/model","Test":"TestLaboratoryRestrictions","Output":"=== RUN   TestLaboratoryRestrictions\n"}
-{"Time":"2026-12-04T01:29:11.9810006+03:00","Action":"output","Package":"complex/internal/helper","Output":"ok  \tcomplex/internal/helper\t1.560s\n"}
-{"Time":"2026-12-04T01:29:11.9810006+03:00","Action":"pass","Package":"complex/internal/helper","Elapsed":1.561}
-{"Time":"2026-12-04T01:29:11.9810006+03:00","Action":"output","Package":"complex/internal/model","Test":"TestLaboratoryRestrictions","Output":"--- PASS: TestLaboratoryRestrictions (0.00s)\n"}
-{"Time":"2026-12-04T01:29:11.9810006+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestLaboratoryRestrictions","Elapsed":0}
-{"Time":"2026-12-04T01:29:11.9810006+03:00","Action":"run","Package":"complex/internal/model","Test":"TestResourceFeatures"}
-{"Time":"2026-12-04T01:29:11.9810006+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures","Output":"=== RUN   TestResourceFeatures\n"}
-{"Time":"2026-12-04T01:29:11.9920003+03:00","Action":"run","Package":"complex/internal/model","Test":"TestResourceFeatures/N01"}
-{"Time":"2026-12-04T01:29:11.9920003+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/N01","Output":"=== RUN   TestResourceFeatures/N01\n"}
-{"Time":"2026-12-04T01:29:11.9920003+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/N01","Output":"--- PASS: TestResourceFeatures/N01 (0.00s)\n"}
-{"Time":"2026-12-04T01:29:11.9920003+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestResourceFeatures/N01","Elapsed":0}
-{"Time":"2026-12-04T01:29:11.9920003+03:00","Action":"run","Package":"complex/internal/model","Test":"TestResourceFeatures/F01"}
-{"Time":"2026-12-04T01:29:11.9920003+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/F01","Output":"=== RUN   TestResourceFeatures/F01\n"}
-{"Time":"2026-12-04T01:29:11.993+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/F01","Output":"--- PASS: TestResourceFeatures/F01 (0.00s)\n"}
-{"Time":"2026-12-04T01:29:11.993+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestResourceFeatures/F01","Elapsed":0}
-{"Time":"2026-12-04T01:29:11.993+03:00","Action":"run","Package":"complex/internal/model","Test":"TestResourceFeatures/F03"}
-{"Time":"2026-12-04T01:29:11.993+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/F03","Output":"=== RUN   TestResourceFeatures/F03\n"}
-{"Time":"2026-12-04T01:29:11.9940003+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/F03","Output":"--- PASS: TestResourceFeatures/F03 (0.00s)\n"}
-{"Time":"2026-12-04T01:29:11.9940003+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestResourceFeatures/F03","Elapsed":0}
-{"Time":"2026-12-04T01:29:11.9940003+03:00","Action":"run","Package":"complex/internal/model","Test":"TestResourceFeatures/X03"}
-{"Time":"2026-12-04T01:29:11.9940003+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/X03","Output":"=== RUN   TestResourceFeatures/X03\n"}
-{"Time":"2026-12-04T01:29:11.9940003+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/X03","Output":"--- PASS: TestResourceFeatures/X03 (0.00s)\n"}
-{"Time":"2026-12-04T01:29:11.9960004+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestResourceFeatures/X03","Elapsed":0}
-{"Time":"2026-12-04T01:29:11.9960004+03:00","Action":"run","Package":"complex/internal/model","Test":"TestResourceFeatures/F02"}
-{"Time":"2026-12-04T01:29:11.9960004+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/F02","Output":"=== RUN   TestResourceFeatures/F02\n"}
-{"Time":"2026-12-04T01:29:11.9960004+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/F02","Output":"--- PASS: TestResourceFeatures/F02 (0.00s)\n"}
-{"Time":"2026-12-04T01:29:11.9960004+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestResourceFeatures/F02","Elapsed":0}
-{"Time":"2026-12-04T01:29:11.9960004+03:00","Action":"run","Package":"complex/internal/model","Test":"TestResourceFeatures/F05"}
-{"Time":"2026-12-04T01:29:11.9960004+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/F05","Output":"=== RUN   TestResourceFeatures/F05\n"}
-{"Time":"2026-12-04T01:29:11.9960004+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/F05","Output":"--- PASS: TestResourceFeatures/F05 (0.00s)\n"}
-{"Time":"2026-12-04T01:29:11.9960004+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestResourceFeatures/F05","Elapsed":0}
-{"Time":"2026-12-04T01:29:11.9960004+03:00","Action":"run","Package":"complex/internal/model","Test":"TestResourceFeatures/F07"}
-{"Time":"2026-12-04T01:29:11.9960004+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/F07","Output":"=== RUN   TestResourceFeatures/F07\n"}
-{"Time":"2026-12-04T01:29:11.9960004+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/F07","Output":"--- PASS: TestResourceFeatures/F07 (0.00s)\n"}
-{"Time":"2026-12-04T01:29:11.9960004+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestResourceFeatures/F07","Elapsed":0}
-{"Time":"2026-12-04T01:29:11.9960004+03:00","Action":"run","Package":"complex/internal/model","Test":"TestResourceFeatures/F08"}
-{"Time":"2026-12-04T01:29:11.9960004+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/F08","Output":"=== RUN   TestResourceFeatures/F08\n"}
-{"Time":"2026-12-04T01:29:11.9960004+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/F08","Output":"--- PASS: TestResourceFeatures/F08 (0.00s)\n"}
-{"Time":"2026-12-04T01:29:11.9960004+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestResourceFeatures/F08","Elapsed":0}
-{"Time":"2026-12-04T01:29:11.9960004+03:00","Action":"run","Package":"complex/internal/model","Test":"TestResourceFeatures/F09"}
-{"Time":"2026-12-04T01:29:11.9960004+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/F09","Output":"=== RUN   TestResourceFeatures/F09\n"}
-{"Time":"2026-12-04T01:29:11.9983499+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/F09","Output":"--- PASS: TestResourceFeatures/F09 (0.00s)\n"}
-{"Time":"2026-12-04T01:29:11.9983499+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestResourceFeatures/F09","Elapsed":0}
-{"Time":"2026-12-04T01:29:11.9983499+03:00","Action":"run","Package":"complex/internal/model","Test":"TestResourceFeatures/F15"}
-{"Time":"2026-12-04T01:29:11.9983499+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/F15","Output":"=== RUN   TestResourceFeatures/F15\n"}
-{"Time":"2026-12-04T01:29:11.9983499+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/F15","Output":"--- PASS: TestResourceFeatures/F15 (0.00s)\n"}
-{"Time":"2026-12-04T01:29:11.9983499+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestResourceFeatures/F15","Elapsed":0}
-{"Time":"2026-12-04T01:29:11.9983499+03:00","Action":"run","Package":"complex/internal/model","Test":"TestResourceFeatures/F16"}
-{"Time":"2026-12-04T01:29:11.9983499+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/F16","Output":"=== RUN   TestResourceFeatures/F16\n"}
-{"Time":"2026-12-04T01:29:11.9983499+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/F16","Output":"--- PASS: TestResourceFeatures/F16 (0.00s)\n"}
-{"Time":"2026-12-04T01:29:11.9983499+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestResourceFeatures/F16","Elapsed":0}
-{"Time":"2026-12-04T01:29:11.9983499+03:00","Action":"run","Package":"complex/internal/model","Test":"TestResourceFeatures/F19"}
-{"Time":"2026-12-04T01:29:11.9983499+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/F19","Output":"=== RUN   TestResourceFeatures/F19\n"}
-{"Time":"2026-12-04T01:29:12.0038031+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/F19","Output":"--- PASS: TestResourceFeatures/F19 (0.01s)\n"}
-{"Time":"2026-12-04T01:29:12.0043302+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestResourceFeatures/F19","Elapsed":0.01}
-{"Time":"2026-12-04T01:29:12.0043302+03:00","Action":"run","Package":"complex/internal/model","Test":"TestResourceFeatures/F20"}
-{"Time":"2026-12-04T01:29:12.0043302+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/F20","Output":"=== RUN   TestResourceFeatures/F20\n"}
-{"Time":"2026-12-04T01:29:12.0054932+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/F20","Output":"--- PASS: TestResourceFeatures/F20 (0.00s)\n"}
-{"Time":"2026-12-04T01:29:12.0060145+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestResourceFeatures/F20","Elapsed":0}
-{"Time":"2026-12-04T01:29:12.0060145+03:00","Action":"run","Package":"complex/internal/model","Test":"TestResourceFeatures/F21"}
-{"Time":"2026-12-04T01:29:12.0060145+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/F21","Output":"=== RUN   TestResourceFeatures/F21\n"}
-{"Time":"2026-12-04T01:29:12.0069953+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/F21","Output":"--- PASS: TestResourceFeatures/F21 (0.00s)\n"}
-{"Time":"2026-12-04T01:29:12.0069953+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestResourceFeatures/F21","Elapsed":0}
-{"Time":"2026-12-04T01:29:12.0069953+03:00","Action":"run","Package":"complex/internal/model","Test":"TestResourceFeatures/A01"}
-{"Time":"2026-12-04T01:29:12.0069953+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/A01","Output":"=== RUN   TestResourceFeatures/A01\n"}
-{"Time":"2026-12-04T01:29:12.0183309+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/A01","Output":"--- PASS: TestResourceFeatures/A01 (0.01s)\n"}
-{"Time":"2026-12-04T01:29:12.0183309+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestResourceFeatures/A01","Elapsed":0.01}
-{"Time":"2026-12-04T01:29:12.0183309+03:00","Action":"run","Package":"complex/internal/model","Test":"TestResourceFeatures/F22"}
-{"Time":"2026-12-04T01:29:12.0183309+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/F22","Output":"=== RUN   TestResourceFeatures/F22\n"}
-{"Time":"2026-12-04T01:29:12.0237956+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/F22","Output":"--- PASS: TestResourceFeatures/F22 (0.01s)\n"}
-{"Time":"2026-12-04T01:29:12.0238541+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestResourceFeatures/F22","Elapsed":0.01}
-{"Time":"2026-12-04T01:29:12.0238541+03:00","Action":"run","Package":"complex/internal/model","Test":"TestResourceFeatures/F23"}
-{"Time":"2026-12-04T01:29:12.0238541+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/F23","Output":"=== RUN   TestResourceFeatures/F23\n"}
-{"Time":"2026-12-04T01:29:12.0269677+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/F23","Output":"--- PASS: TestResourceFeatures/F23 (0.00s)\n"}
-{"Time":"2026-12-04T01:29:12.0269677+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestResourceFeatures/F23","Elapsed":0}
-{"Time":"2026-12-04T01:29:12.0269677+03:00","Action":"run","Package":"complex/internal/model","Test":"TestResourceFeatures/A11"}
-{"Time":"2026-12-04T01:29:12.0274881+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/A11","Output":"=== RUN   TestResourceFeatures/A11\n"}
-{"Time":"2026-12-04T01:29:12.0276707+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/A11","Output":"--- PASS: TestResourceFeatures/A11 (0.00s)\n"}
-{"Time":"2026-12-04T01:29:12.0276707+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestResourceFeatures/A11","Elapsed":0}
-{"Time":"2026-12-04T01:29:12.0276707+03:00","Action":"run","Package":"complex/internal/model","Test":"TestResourceFeatures/A12"}
-{"Time":"2026-12-04T01:29:12.0276707+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/A12","Output":"=== RUN   TestResourceFeatures/A12\n"}
-{"Time":"2026-12-04T01:29:12.0276707+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/A12","Output":"--- PASS: TestResourceFeatures/A12 (0.00s)\n"}
-{"Time":"2026-12-04T01:29:12.0276707+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestResourceFeatures/A12","Elapsed":0}
-{"Time":"2026-12-04T01:29:12.0276707+03:00","Action":"run","Package":"complex/internal/model","Test":"TestResourceFeatures/A13"}
-{"Time":"2026-12-04T01:29:12.0276707+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/A13","Output":"=== RUN   TestResourceFeatures/A13\n"}
-{"Time":"2026-12-04T01:29:12.0287972+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/A13","Output":"--- PASS: TestResourceFeatures/A13 (0.00s)\n"}
-{"Time":"2026-12-04T01:29:12.0287972+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestResourceFeatures/A13","Elapsed":0}
-{"Time":"2026-12-04T01:29:12.03717+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures","Output":"--- PASS: TestResourceFeatures (0.06s)\n"}
-{"Time":"2026-12-04T01:29:12.03717+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestResourceFeatures","Elapsed":0.06}
-{"Time":"2026-12-04T01:29:12.03717+03:00","Action":"output","Package":"complex/internal/model","Output":"PASS\n"}
-{"Time":"2026-12-04T01:29:12.0403662+03:00","Action":"output","Package":"complex/internal/model","Output":"ok  \tcomplex/internal/model\t1.621s\n"}
-{"Time":"2026-12-04T01:29:12.0403662+03:00","Action":"pass","Package":"complex/internal/model","Elapsed":1.621}
-{"Time":"2026-12-04T01:29:12.1860541+03:00","Action":"output","Package":"complex/tests/traceability","Test":"TestMatrixIntegrity","Output":"--- PASS: TestMatrixIntegrity (0.29s)\n"}
-{"Time":"2026-12-04T01:29:12.1865706+03:00","Action":"pass","Package":"complex/tests/traceability","Test":"TestMatrixIntegrity","Elapsed":0.29}
-{"Time":"2026-12-04T01:29:12.1865706+03:00","Action":"output","Package":"complex/tests/traceability","Output":"PASS\n"}
-{"Time":"2026-12-04T01:29:12.1898023+03:00","Action":"output","Package":"complex/tests/traceability","Output":"ok  \tcomplex/tests/traceability\t1.769s\n"}
-{"Time":"2026-12-04T01:29:12.1898023+03:00","Action":"pass","Package":"complex/tests/traceability","Elapsed":1.77}
-{"Time":"2026-12-04T01:29:12.2363834+03:00","Action":"run","Package":"complex/internal/ui","Test":"TestSections"}
-{"Time":"2026-12-04T01:29:12.2363834+03:00","Action":"output","Package":"complex/internal/ui","Test":"TestSections","Output":"=== RUN   TestSections\n"}
-{"Time":"2026-12-04T01:29:12.2363834+03:00","Action":"output","Package":"complex/internal/ui","Test":"TestSections","Output":"--- PASS: TestSections (0.00s)\n"}
-{"Time":"2026-12-04T01:29:12.2363834+03:00","Action":"pass","Package":"complex/internal/ui","Test":"TestSections","Elapsed":0}
-{"Time":"2026-12-04T01:29:12.2363834+03:00","Action":"run","Package":"complex/internal/ui","Test":"TestEveryFeatureHasPresentation"}
-{"Time":"2026-12-04T01:29:12.2363834+03:00","Action":"output","Package":"complex/internal/ui","Test":"TestEveryFeatureHasPresentation","Output":"=== RUN   TestEveryFeatureHasPresentation\n"}
-{"Time":"2026-12-04T01:29:12.2608543+03:00","Action":"output","Package":"complex/internal/ui","Test":"TestEveryFeatureHasPresentation","Output":"--- PASS: TestEveryFeatureHasPresentation (0.02s)\n"}
-{"Time":"2026-12-04T01:29:12.2608543+03:00","Action":"pass","Package":"complex/internal/ui","Test":"TestEveryFeatureHasPresentation","Elapsed":0.02}
-{"Time":"2026-12-04T01:29:12.2608543+03:00","Action":"run","Package":"complex/internal/ui","Test":"TestFormsAndGroupedTargets"}
-{"Time":"2026-12-04T01:29:12.2608543+03:00","Action":"output","Package":"complex/internal/ui","Test":"TestFormsAndGroupedTargets","Output":"=== RUN   TestFormsAndGroupedTargets\n"}
-{"Time":"2026-12-04T01:29:12.2650886+03:00","Action":"output","Package":"complex/internal/ui","Test":"TestFormsAndGroupedTargets","Output":"--- PASS: TestFormsAndGroupedTargets (0.00s)\n"}
-{"Time":"2026-12-04T01:29:12.2650886+03:00","Action":"pass","Package":"complex/internal/ui","Test":"TestFormsAndGroupedTargets","Elapsed":0}
-{"Time":"2026-12-04T01:29:12.2650886+03:00","Action":"run","Package":"complex/internal/ui","Test":"TestResultsUnicodeEmptyAndIndependentState"}
-{"Time":"2026-12-04T01:29:12.2650886+03:00","Action":"output","Package":"complex/internal/ui","Test":"TestResultsUnicodeEmptyAndIndependentState","Output":"=== RUN   TestResultsUnicodeEmptyAndIndependentState\n"}
-{"Time":"2026-12-04T01:29:12.2700899+03:00","Action":"run","Package":"complex/cmd/labcert","Test":"TestCertificateFilesOnly"}
-{"Time":"2026-12-04T01:29:12.2700899+03:00","Action":"output","Package":"complex/cmd/labcert","Test":"TestCertificateFilesOnly","Output":"=== RUN   TestCertificateFilesOnly\n"}
-{"Time":"2026-12-04T01:29:12.3490877+03:00","Action":"run","Package":"complex/tests/integration","Test":"TestSeparateProcesses"}
-{"Time":"2026-12-04T01:29:12.3490877+03:00","Action":"output","Package":"complex/tests/integration","Test":"TestSeparateProcesses","Output":"=== RUN   TestSeparateProcesses\n"}
-{"Time":"2026-12-04T01:29:12.4050936+03:00","Action":"output","Package":"complex/internal/sandbox","Test":"TestObjectLimit","Output":"--- PASS: TestObjectLimit (0.56s)\n"}
-{"Time":"2026-12-04T01:29:12.4050936+03:00","Action":"pass","Package":"complex/internal/sandbox","Test":"TestObjectLimit","Elapsed":0.56}
-{"Time":"2026-12-04T01:29:12.4060895+03:00","Action":"output","Package":"complex/internal/sandbox","Output":"PASS\n"}
-{"Time":"2026-12-04T01:29:12.4090877+03:00","Action":"output","Package":"complex/internal/sandbox","Output":"ok  \tcomplex/internal/sandbox\t1.990s\n"}
-{"Time":"2026-12-04T01:29:12.4090877+03:00","Action":"pass","Package":"complex/internal/sandbox","Elapsed":1.99}
-{"Time":"2026-12-04T01:29:12.4190871+03:00","Action":"run","Package":"complex/internal/client","Test":"TestRegistryPersistenceDiscovery"}
-{"Time":"2026-12-04T01:29:12.4190871+03:00","Action":"output","Package":"complex/internal/client","Test":"TestRegistryPersistenceDiscovery","Output":"=== RUN   TestRegistryPersistenceDiscovery\n"}
-{"Time":"2026-12-04T01:29:12.4350879+03:00","Action":"run","Package":"complex/internal/transport","Test":"TestMutualTLSRegisteredPeer"}
-{"Time":"2026-12-04T01:29:12.4350879+03:00","Action":"output","Package":"complex/internal/transport","Test":"TestMutualTLSRegisteredPeer","Output":"=== RUN   TestMutualTLSRegisteredPeer\n"}
-{"Time":"2026-12-04T01:29:12.5270851+03:00","Action":"output","Package":"complex/internal/transport","Test":"TestMutualTLSRegisteredPeer","Output":"--- PASS: TestMutualTLSRegisteredPeer (0.09s)\n"}
-{"Time":"2026-12-04T01:29:12.5270851+03:00","Action":"pass","Package":"complex/internal/transport","Test":"TestMutualTLSRegisteredPeer","Elapsed":0.09}
-{"Time":"2026-12-04T01:29:12.5270851+03:00","Action":"run","Package":"complex/internal/transport","Test":"TestProtocol"}
-{"Time":"2026-12-04T01:29:12.5270851+03:00","Action":"output","Package":"complex/internal/transport","Test":"TestProtocol","Output":"=== RUN   TestProtocol\n"}
-{"Time":"2026-12-04T01:29:12.5310877+03:00","Action":"run","Package":"complex/internal/transport","Test":"TestProtocol/unknown"}
-{"Time":"2026-12-04T01:29:12.5310877+03:00","Action":"output","Package":"complex/internal/transport","Test":"TestProtocol/unknown","Output":"=== RUN   TestProtocol/unknown\n"}
-{"Time":"2026-12-04T01:29:12.5330883+03:00","Action":"output","Package":"complex/internal/transport","Test":"TestProtocol/unknown","Output":"--- PASS: TestProtocol/unknown (0.00s)\n"}
-{"Time":"2026-12-04T01:29:12.5330883+03:00","Action":"pass","Package":"complex/internal/transport","Test":"TestProtocol/unknown","Elapsed":0}
-{"Time":"2026-12-04T01:29:12.5330883+03:00","Action":"run","Package":"complex/internal/transport","Test":"TestProtocol/untrusted"}
-{"Time":"2026-12-04T01:29:12.5330883+03:00","Action":"output","Package":"complex/internal/transport","Test":"TestProtocol/untrusted","Output":"=== RUN   TestProtocol/untrusted\n"}
-{"Time":"2026-12-04T01:29:12.5350869+03:00","Action":"output","Package":"complex/internal/transport","Test":"TestProtocol/untrusted","Output":"--- PASS: TestProtocol/untrusted (0.00s)\n"}
-{"Time":"2026-12-04T01:29:12.5350869+03:00","Action":"pass","Package":"complex/internal/transport","Test":"TestProtocol/untrusted","Elapsed":0}
-{"Time":"2026-12-04T01:29:12.5350869+03:00","Action":"run","Package":"complex/internal/transport","Test":"TestProtocol/version"}
-{"Time":"2026-12-04T01:29:12.5350869+03:00","Action":"output","Package":"complex/internal/transport","Test":"TestProtocol/version","Output":"=== RUN   TestProtocol/version\n"}
-{"Time":"2026-12-04T01:29:12.536088+03:00","Action":"output","Package":"complex/internal/transport","Test":"TestProtocol/version","Output":"--- PASS: TestProtocol/version (0.00s)\n"}
-{"Time":"2026-12-04T01:29:12.536088+03:00","Action":"pass","Package":"complex/internal/transport","Test":"TestProtocol/version","Elapsed":0}
-{"Time":"2026-12-04T01:29:12.5380882+03:00","Action":"output","Package":"complex/internal/transport","Test":"TestProtocol","Output":"--- PASS: TestProtocol (0.01s)\n"}
-{"Time":"2026-12-04T01:29:12.5380882+03:00","Action":"pass","Package":"complex/internal/transport","Test":"TestProtocol","Elapsed":0.01}
-{"Time":"2026-12-04T01:29:12.5380882+03:00","Action":"run","Package":"complex/internal/transport","Test":"TestBoundsCancellation"}
-{"Time":"2026-12-04T01:29:12.5380882+03:00","Action":"output","Package":"complex/internal/transport","Test":"TestBoundsCancellation","Output":"=== RUN   TestBoundsCancellation\n"}
-{"Time":"2026-12-04T01:29:12.5440878+03:00","Action":"output","Package":"complex/internal/transport","Test":"TestBoundsCancellation","Output":"--- PASS: TestBoundsCancellation (0.01s)\n"}
-{"Time":"2026-12-04T01:29:12.5440878+03:00","Action":"pass","Package":"complex/internal/transport","Test":"TestBoundsCancellation","Elapsed":0.01}
-{"Time":"2026-12-04T01:29:12.5440878+03:00","Action":"run","Package":"complex/internal/transport","Test":"TestTokenFile"}
-{"Time":"2026-12-04T01:29:12.5440878+03:00","Action":"output","Package":"complex/internal/transport","Test":"TestTokenFile","Output":"=== RUN   TestTokenFile\n"}
-{"Time":"2026-12-04T01:29:12.5650887+03:00","Action":"output","Package":"complex/internal/transport","Test":"TestTokenFile","Output":"--- PASS: TestTokenFile (0.02s)\n"}
-{"Time":"2026-12-04T01:29:12.5650887+03:00","Action":"pass","Package":"complex/internal/transport","Test":"TestTokenFile","Elapsed":0.02}
-{"Time":"2026-12-04T01:29:12.5650887+03:00","Action":"output","Package":"complex/internal/transport","Output":"PASS\n"}
-{"Time":"2026-12-04T01:29:12.5680869+03:00","Action":"output","Package":"complex/internal/transport","Output":"ok  \tcomplex/internal/transport\t2.149s\n"}
-{"Time":"2026-12-04T01:29:12.5680869+03:00","Action":"pass","Package":"complex/internal/transport","Elapsed":2.149}
-{"Time":"2026-12-04T01:29:12.6390862+03:00","Action":"output","Package":"complex/internal/ui","Test":"TestResultsUnicodeEmptyAndIndependentState","Output":"--- PASS: TestResultsUnicodeEmptyAndIndependentState (0.37s)\n"}
-{"Time":"2026-12-04T01:29:12.6390862+03:00","Action":"pass","Package":"complex/internal/ui","Test":"TestResultsUnicodeEmptyAndIndependentState","Elapsed":0.37}
-{"Time":"2026-12-04T01:29:12.6390862+03:00","Action":"run","Package":"complex/internal/ui","Test":"TestFileHierarchy"}
-{"Time":"2026-12-04T01:29:12.6390862+03:00","Action":"output","Package":"complex/internal/ui","Test":"TestFileHierarchy","Output":"=== RUN   TestFileHierarchy\n"}
-{"Time":"2026-12-04T01:29:12.6390862+03:00","Action":"output","Package":"complex/internal/ui","Test":"TestFileHierarchy","Output":"--- PASS: TestFileHierarchy (0.00s)\n"}
-{"Time":"2026-12-04T01:29:12.6390862+03:00","Action":"pass","Package":"complex/internal/ui","Test":"TestFileHierarchy","Elapsed":0}
-{"Time":"2026-12-04T01:29:12.6390862+03:00","Action":"output","Package":"complex/internal/ui","Output":"PASS\n"}
-{"Time":"2026-12-04T01:29:12.6410869+03:00","Action":"output","Package":"complex/internal/ui","Output":"ok  \tcomplex/internal/ui\t2.222s\n"}
-{"Time":"2026-12-04T01:29:12.6410869+03:00","Action":"pass","Package":"complex/internal/ui","Elapsed":2.222}
-{"Time":"2026-12-04T01:29:12.6810914+03:00","Action":"output","Package":"complex/cmd/labcert","Test":"TestCertificateFilesOnly","Output":"--- PASS: TestCertificateFilesOnly (0.41s)\n"}
-{"Time":"2026-12-04T01:29:12.6810914+03:00","Action":"pass","Package":"complex/cmd/labcert","Test":"TestCertificateFilesOnly","Elapsed":0.41}
-{"Time":"2026-12-04T01:29:12.6810914+03:00","Action":"output","Package":"complex/cmd/labcert","Output":"PASS\n"}
-{"Time":"2026-12-04T01:29:12.6840895+03:00","Action":"output","Package":"complex/cmd/labcert","Output":"ok  \tcomplex/cmd/labcert\t2.265s\n"}
-{"Time":"2026-12-04T01:29:12.6840895+03:00","Action":"pass","Package":"complex/cmd/labcert","Elapsed":2.266}
-{"Time":"2026-12-04T01:29:12.7610862+03:00","Action":"output","Package":"complex/internal/client","Test":"TestRegistryPersistenceDiscovery","Output":"--- PASS: TestRegistryPersistenceDiscovery (0.34s)\n"}
-{"Time":"2026-12-04T01:29:12.7610862+03:00","Action":"pass","Package":"complex/internal/client","Test":"TestRegistryPersistenceDiscovery","Elapsed":0.34}
-{"Time":"2026-12-04T01:29:12.7610862+03:00","Action":"output","Package":"complex/internal/client","Output":"PASS\n"}
-{"Time":"2026-12-04T01:29:12.7640906+03:00","Action":"output","Package":"complex/internal/client","Output":"ok  \tcomplex/internal/client\t2.344s\n"}
-{"Time":"2026-12-04T01:29:12.7640906+03:00","Action":"pass","Package":"complex/internal/client","Elapsed":2.346}
-{"Time":"2026-12-04T01:29:21.6900453+03:00","Action":"run","Package":"complex/tests/integration","Test":"TestSeparateProcesses/F18"}
-{"Time":"2026-12-04T01:29:21.6900453+03:00","Action":"output","Package":"complex/tests/integration","Test":"TestSeparateProcesses/F18","Output":"=== RUN   TestSeparateProcesses/F18\n"}
-{"Time":"2026-12-04T01:29:21.7015385+03:00","Action":"output","Package":"complex/tests/integration","Test":"TestSeparateProcesses/F18","Output":"--- PASS: TestSeparateProcesses/F18 (0.01s)\n"}
-{"Time":"2026-12-04T01:29:21.7015385+03:00","Action":"pass","Package":"complex/tests/integration","Test":"TestSeparateProcesses/F18","Elapsed":0.01}
-{"Time":"2026-12-04T01:29:21.7015385+03:00","Action":"run","Package":"complex/tests/integration","Test":"TestSeparateProcesses/F16"}
-{"Time":"2026-12-04T01:29:21.7015385+03:00","Action":"output","Package":"complex/tests/integration","Test":"TestSeparateProcesses/F16","Output":"=== RUN   TestSeparateProcesses/F16\n"}
-{"Time":"2026-12-04T01:29:21.7041376+03:00","Action":"output","Package":"complex/tests/integration","Test":"TestSeparateProcesses/F16","Output":"--- PASS: TestSeparateProcesses/F16 (0.00s)\n"}
-{"Time":"2026-12-04T01:29:21.7041376+03:00","Action":"pass","Package":"complex/tests/integration","Test":"TestSeparateProcesses/F16","Elapsed":0}
-{"Time":"2026-12-04T01:29:21.7046422+03:00","Action":"run","Package":"complex/tests/integration","Test":"TestSeparateProcesses/F17"}
-{"Time":"2026-12-04T01:29:21.7046752+03:00","Action":"output","Package":"complex/tests/integration","Test":"TestSeparateProcesses/F17","Output":"=== RUN   TestSeparateProcesses/F17\n"}
-{"Time":"2026-12-04T01:29:21.7073708+03:00","Action":"output","Package":"complex/tests/integration","Test":"TestSeparateProcesses/F17","Output":"--- PASS: TestSeparateProcesses/F17 (0.00s)\n"}
-{"Time":"2026-12-04T01:29:21.7073708+03:00","Action":"pass","Package":"complex/tests/integration","Test":"TestSeparateProcesses/F17","Elapsed":0}
-{"Time":"2026-12-04T01:29:21.7375746+03:00","Action":"run","Package":"complex/tests/integration","Test":"TestSeparateProcesses/TLSProcessFlags"}
-{"Time":"2026-12-04T01:29:21.7375746+03:00","Action":"output","Package":"complex/tests/integration","Test":"TestSeparateProcesses/TLSProcessFlags","Output":"=== RUN   TestSeparateProcesses/TLSProcessFlags\n"}
-{"Time":"2026-12-04T01:29:26.2999426+03:00","Action":"output","Package":"complex/tests/integration","Test":"TestSeparateProcesses/TLSProcessFlags","Output":"--- PASS: TestSeparateProcesses/TLSProcessFlags (4.56s)\n"}
-{"Time":"2026-12-04T01:29:26.3009421+03:00","Action":"pass","Package":"complex/tests/integration","Test":"TestSeparateProcesses/TLSProcessFlags","Elapsed":4.56}
-{"Time":"2026-12-04T01:29:26.318941+03:00","Action":"output","Package":"complex/tests/integration","Test":"TestSeparateProcesses","Output":"--- PASS: TestSeparateProcesses (13.97s)\n"}
-{"Time":"2026-12-04T01:29:26.318941+03:00","Action":"pass","Package":"complex/tests/integration","Test":"TestSeparateProcesses","Elapsed":13.97}
-{"Time":"2026-12-04T01:29:26.318941+03:00","Action":"output","Package":"complex/tests/integration","Output":"PASS\n"}
-{"Time":"2026-12-04T01:29:26.3209413+03:00","Action":"output","Package":"complex/tests/integration","Output":"ok  \tcomplex/tests/integration\t15.901s\n"}
-{"Time":"2026-12-04T01:29:26.3209413+03:00","Action":"pass","Package":"complex/tests/integration","Elapsed":15.901}
+{"Time":"2026-12-04T01:47:06.8195436+03:00","Action":"start","Package":"complex/cmd/client"}
+{"Time":"2026-12-04T01:47:06.8195436+03:00","Action":"output","Package":"complex/cmd/client","Output":"?   \tcomplex/cmd/client\t[no test files]\n"}
+{"Time":"2026-12-04T01:47:06.8195436+03:00","Action":"skip","Package":"complex/cmd/client","Elapsed":0}
+{"Time":"2026-12-04T01:47:06.8195436+03:00","Action":"start","Package":"complex/cmd/labcert"}
+{"Time":"2026-12-04T01:47:06.8215427+03:00","Action":"start","Package":"complex/cmd/server"}
+{"Time":"2026-12-04T01:47:06.8215427+03:00","Action":"start","Package":"complex/internal/app"}
+{"Time":"2026-12-04T01:47:06.8225446+03:00","Action":"start","Package":"complex/internal/client"}
+{"Time":"2026-12-04T01:47:06.8225446+03:00","Action":"output","Package":"complex/cmd/server","Output":"?   \tcomplex/cmd/server\t[no test files]\n"}
+{"Time":"2026-12-04T01:47:06.8225446+03:00","Action":"skip","Package":"complex/cmd/server","Elapsed":0.001}
+{"Time":"2026-12-04T01:47:06.8225446+03:00","Action":"start","Package":"complex/internal/helper"}
+{"Time":"2026-12-04T01:47:06.8225446+03:00","Action":"start","Package":"complex/internal/model"}
+{"Time":"2026-12-04T01:47:06.8225446+03:00","Action":"start","Package":"complex/internal/sandbox"}
+{"Time":"2026-12-04T01:47:06.8225446+03:00","Action":"start","Package":"complex/internal/transport"}
+{"Time":"2026-12-04T01:47:07.1799608+03:00","Action":"start","Package":"complex/internal/ui"}
+{"Time":"2026-12-04T01:47:07.181318+03:00","Action":"start","Package":"complex/tests/integration"}
+{"Time":"2026-12-04T01:47:07.1823131+03:00","Action":"start","Package":"complex/tests/traceability"}
+{"Time":"2026-12-04T01:47:07.4524072+03:00","Action":"run","Package":"complex/internal/app","Test":"TestRejectUnsafeEndpoints"}
+{"Time":"2026-12-04T01:47:07.4524072+03:00","Action":"output","Package":"complex/internal/app","Test":"TestRejectUnsafeEndpoints","Output":"=== RUN   TestRejectUnsafeEndpoints\n"}
+{"Time":"2026-12-04T01:47:07.4596984+03:00","Action":"output","Package":"complex/internal/app","Test":"TestRejectUnsafeEndpoints","Output":"--- PASS: TestRejectUnsafeEndpoints (0.01s)\n"}
+{"Time":"2026-12-04T01:47:07.4596984+03:00","Action":"pass","Package":"complex/internal/app","Test":"TestRejectUnsafeEndpoints","Elapsed":0.01}
+{"Time":"2026-12-04T01:47:07.4596984+03:00","Action":"run","Package":"complex/internal/app","Test":"TestServerLifecycleAndCleanup"}
+{"Time":"2026-12-04T01:47:07.4596984+03:00","Action":"output","Package":"complex/internal/app","Test":"TestServerLifecycleAndCleanup","Output":"=== RUN   TestServerLifecycleAndCleanup\n"}
+{"Time":"2026-12-04T01:47:07.6488158+03:00","Action":"output","Package":"complex/internal/app","Test":"TestServerLifecycleAndCleanup","Output":"--- PASS: TestServerLifecycleAndCleanup (0.19s)\n"}
+{"Time":"2026-12-04T01:47:07.6488158+03:00","Action":"pass","Package":"complex/internal/app","Test":"TestServerLifecycleAndCleanup","Elapsed":0.19}
+{"Time":"2026-12-04T01:47:07.6488158+03:00","Action":"output","Package":"complex/internal/app","Output":"PASS\n"}
+{"Time":"2026-12-04T01:47:07.6545934+03:00","Action":"output","Package":"complex/internal/app","Output":"ok  \tcomplex/internal/app\t0.832s\n"}
+{"Time":"2026-12-04T01:47:07.6545934+03:00","Action":"pass","Package":"complex/internal/app","Elapsed":0.833}
+{"Time":"2026-12-04T01:47:07.9123338+03:00","Action":"run","Package":"complex/internal/sandbox","Test":"TestSyntheticLifecycle"}
+{"Time":"2026-12-04T01:47:07.9123338+03:00","Action":"output","Package":"complex/internal/sandbox","Test":"TestSyntheticLifecycle","Output":"=== RUN   TestSyntheticLifecycle\n"}
+{"Time":"2026-12-04T01:47:07.9521572+03:00","Action":"output","Package":"complex/internal/sandbox","Test":"TestSyntheticLifecycle","Output":"--- PASS: TestSyntheticLifecycle (0.04s)\n"}
+{"Time":"2026-12-04T01:47:07.9527151+03:00","Action":"pass","Package":"complex/internal/sandbox","Test":"TestSyntheticLifecycle","Elapsed":0.04}
+{"Time":"2026-12-04T01:47:07.9527151+03:00","Action":"run","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData"}
+{"Time":"2026-12-04T01:47:07.9527151+03:00","Action":"output","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData","Output":"=== RUN   TestBoundaryAndForeignData\n"}
+{"Time":"2026-12-04T01:47:07.9608941+03:00","Action":"run","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData/../outside.txt"}
+{"Time":"2026-12-04T01:47:07.9608941+03:00","Action":"output","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData/../outside.txt","Output":"=== RUN   TestBoundaryAndForeignData/../outside.txt\n"}
+{"Time":"2026-12-04T01:47:07.9608941+03:00","Action":"output","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData/../outside.txt","Output":"--- PASS: TestBoundaryAndForeignData/../outside.txt (0.00s)\n"}
+{"Time":"2026-12-04T01:47:07.9608941+03:00","Action":"pass","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData/../outside.txt","Elapsed":0}
+{"Time":"2026-12-04T01:47:07.9608941+03:00","Action":"run","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData//absolute"}
+{"Time":"2026-12-04T01:47:07.9608941+03:00","Action":"output","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData//absolute","Output":"=== RUN   TestBoundaryAndForeignData//absolute\n"}
+{"Time":"2026-12-04T01:47:07.9608941+03:00","Action":"output","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData//absolute","Output":"--- PASS: TestBoundaryAndForeignData//absolute (0.00s)\n"}
+{"Time":"2026-12-04T01:47:07.9608941+03:00","Action":"pass","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData//absolute","Elapsed":0}
+{"Time":"2026-12-04T01:47:07.9608941+03:00","Action":"run","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData/C:/outside.txt"}
+{"Time":"2026-12-04T01:47:07.9608941+03:00","Action":"output","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData/C:/outside.txt","Output":"=== RUN   TestBoundaryAndForeignData/C:/outside.txt\n"}
+{"Time":"2026-12-04T01:47:07.9608941+03:00","Action":"output","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData/C:/outside.txt","Output":"--- PASS: TestBoundaryAndForeignData/C:/outside.txt (0.00s)\n"}
+{"Time":"2026-12-04T01:47:07.9608941+03:00","Action":"pass","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData/C:/outside.txt","Elapsed":0}
+{"Time":"2026-12-04T01:47:07.9608941+03:00","Action":"run","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData/C:outside.txt"}
+{"Time":"2026-12-04T01:47:07.9608941+03:00","Action":"output","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData/C:outside.txt","Output":"=== RUN   TestBoundaryAndForeignData/C:outside.txt\n"}
+{"Time":"2026-12-04T01:47:07.9608941+03:00","Action":"output","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData/C:outside.txt","Output":"--- PASS: TestBoundaryAndForeignData/C:outside.txt (0.00s)\n"}
+{"Time":"2026-12-04T01:47:07.9608941+03:00","Action":"pass","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData/C:outside.txt","Elapsed":0}
+{"Time":"2026-12-04T01:47:07.9608941+03:00","Action":"run","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData/samples/../outside.txt"}
+{"Time":"2026-12-04T01:47:07.9608941+03:00","Action":"output","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData/samples/../outside.txt","Output":"=== RUN   TestBoundaryAndForeignData/samples/../outside.txt\n"}
+{"Time":"2026-12-04T01:47:07.9608941+03:00","Action":"output","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData/samples/../outside.txt","Output":"--- PASS: TestBoundaryAndForeignData/samples/../outside.txt (0.00s)\n"}
+{"Time":"2026-12-04T01:47:07.9608941+03:00","Action":"pass","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData/samples/../outside.txt","Elapsed":0}
+{"Time":"2026-12-04T01:47:07.9608941+03:00","Action":"run","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData/samples/пример.txt:stream"}
+{"Time":"2026-12-04T01:47:07.9608941+03:00","Action":"output","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData/samples/пример.txt:stream","Output":"=== RUN   TestBoundaryAndForeignData/samples/пример.txt:stream\n"}
+{"Time":"2026-12-04T01:47:07.9608941+03:00","Action":"output","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData/samples/пример.txt:stream","Output":"--- PASS: TestBoundaryAndForeignData/samples/пример.txt:stream (0.00s)\n"}
+{"Time":"2026-12-04T01:47:07.9608941+03:00","Action":"pass","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData/samples/пример.txt:stream","Elapsed":0}
+{"Time":"2026-12-04T01:47:07.9608941+03:00","Action":"run","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData/samples/CON"}
+{"Time":"2026-12-04T01:47:07.9608941+03:00","Action":"output","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData/samples/CON","Output":"=== RUN   TestBoundaryAndForeignData/samples/CON\n"}
+{"Time":"2026-12-04T01:47:07.9618919+03:00","Action":"output","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData/samples/CON","Output":"--- PASS: TestBoundaryAndForeignData/samples/CON (0.00s)\n"}
+{"Time":"2026-12-04T01:47:07.9618919+03:00","Action":"pass","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData/samples/CON","Elapsed":0}
+{"Time":"2026-12-04T01:47:07.9618919+03:00","Action":"run","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData/samples/name."}
+{"Time":"2026-12-04T01:47:07.9618919+03:00","Action":"output","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData/samples/name.","Output":"=== RUN   TestBoundaryAndForeignData/samples/name.\n"}
+{"Time":"2026-12-04T01:47:07.9618919+03:00","Action":"output","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData/samples/name.","Output":"--- PASS: TestBoundaryAndForeignData/samples/name. (0.00s)\n"}
+{"Time":"2026-12-04T01:47:07.9618919+03:00","Action":"pass","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData/samples/name.","Elapsed":0}
+{"Time":"2026-12-04T01:47:07.9618919+03:00","Action":"run","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData/samples/name_"}
+{"Time":"2026-12-04T01:47:07.9618919+03:00","Action":"output","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData/samples/name_","Output":"=== RUN   TestBoundaryAndForeignData/samples/name_\n"}
+{"Time":"2026-12-04T01:47:07.9618919+03:00","Action":"output","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData/samples/name_","Output":"--- PASS: TestBoundaryAndForeignData/samples/name_ (0.00s)\n"}
+{"Time":"2026-12-04T01:47:07.9618919+03:00","Action":"pass","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData/samples/name_","Elapsed":0}
+{"Time":"2026-12-04T01:47:07.9618919+03:00","Action":"run","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"}
+{"Time":"2026-12-04T01:47:07.9618919+03:00","Action":"output","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","Output":"=== RUN   TestBoundaryAndForeignData/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\n"}
+{"Time":"2026-12-04T01:47:07.9618919+03:00","Action":"output","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","Output":"--- PASS: TestBoundaryAndForeignData/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa (0.00s)\n"}
+{"Time":"2026-12-04T01:47:07.9618919+03:00","Action":"pass","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","Elapsed":0}
+{"Time":"2026-12-04T01:47:07.9725278+03:00","Action":"run","Package":"complex/internal/helper","Test":"TestOwnedHelperProcess"}
+{"Time":"2026-12-04T01:47:07.9726198+03:00","Action":"output","Package":"complex/internal/helper","Test":"TestOwnedHelperProcess","Output":"=== RUN   TestOwnedHelperProcess\n"}
+{"Time":"2026-12-04T01:47:07.9726198+03:00","Action":"output","Package":"complex/internal/helper","Test":"TestOwnedHelperProcess","Output":"--- PASS: TestOwnedHelperProcess (0.00s)\n"}
+{"Time":"2026-12-04T01:47:07.9726198+03:00","Action":"pass","Package":"complex/internal/helper","Test":"TestOwnedHelperProcess","Elapsed":0}
+{"Time":"2026-12-04T01:47:07.9726198+03:00","Action":"run","Package":"complex/internal/helper","Test":"TestOwnedLifecycle"}
+{"Time":"2026-12-04T01:47:07.9726198+03:00","Action":"output","Package":"complex/internal/helper","Test":"TestOwnedLifecycle","Output":"=== RUN   TestOwnedLifecycle\n"}
+{"Time":"2026-12-04T01:47:07.9832503+03:00","Action":"output","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData","Output":"--- PASS: TestBoundaryAndForeignData (0.03s)\n"}
+{"Time":"2026-12-04T01:47:07.9832503+03:00","Action":"pass","Package":"complex/internal/sandbox","Test":"TestBoundaryAndForeignData","Elapsed":0.03}
+{"Time":"2026-12-04T01:47:07.9842488+03:00","Action":"run","Package":"complex/internal/sandbox","Test":"TestSymlinkBoundary"}
+{"Time":"2026-12-04T01:47:07.9842488+03:00","Action":"output","Package":"complex/internal/sandbox","Test":"TestSymlinkBoundary","Output":"=== RUN   TestSymlinkBoundary\n"}
+{"Time":"2026-12-04T01:47:07.9932479+03:00","Action":"output","Package":"complex/internal/sandbox","Test":"TestSymlinkBoundary","Output":"    box_test.go:97: symlink creation unavailable: symlink C:\\Users\\lekro\\AppData\\Local\\Temp\\TestSymlinkBoundary1004088510\\002 C:\\Users\\lekro\\AppData\\Local\\Temp\\TestSymlinkBoundary1004088510\\001\\complex-synthetic-2567831097\\escape: A required privilege is not held by the client.\n"}
+{"Time":"2026-12-04T01:47:08.0012478+03:00","Action":"output","Package":"complex/internal/sandbox","Test":"TestSymlinkBoundary","Output":"--- SKIP: TestSymlinkBoundary (0.02s)\n"}
+{"Time":"2026-12-04T01:47:08.0022478+03:00","Action":"skip","Package":"complex/internal/sandbox","Test":"TestSymlinkBoundary","Elapsed":0.02}
+{"Time":"2026-12-04T01:47:08.0022478+03:00","Action":"run","Package":"complex/internal/sandbox","Test":"TestObjectLimit"}
+{"Time":"2026-12-04T01:47:08.0022478+03:00","Action":"output","Package":"complex/internal/sandbox","Test":"TestObjectLimit","Output":"=== RUN   TestObjectLimit\n"}
+{"Time":"2026-12-04T01:47:08.207276+03:00","Action":"run","Package":"complex/internal/model","Test":"TestDemonstrationFeatures"}
+{"Time":"2026-12-04T01:47:08.207276+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures","Output":"=== RUN   TestDemonstrationFeatures\n"}
+{"Time":"2026-12-04T01:47:08.207276+03:00","Action":"run","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F04"}
+{"Time":"2026-12-04T01:47:08.207276+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F04","Output":"=== RUN   TestDemonstrationFeatures/F04\n"}
+{"Time":"2026-12-04T01:47:08.2099029+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F04","Output":"--- PASS: TestDemonstrationFeatures/F04 (0.00s)\n"}
+{"Time":"2026-12-04T01:47:08.2104248+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F04","Elapsed":0}
+{"Time":"2026-12-04T01:47:08.2104248+03:00","Action":"run","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F10"}
+{"Time":"2026-12-04T01:47:08.2104248+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F10","Output":"=== RUN   TestDemonstrationFeatures/F10\n"}
+{"Time":"2026-12-04T01:47:08.2126596+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F10","Output":"--- PASS: TestDemonstrationFeatures/F10 (0.00s)\n"}
+{"Time":"2026-12-04T01:47:08.21318+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F10","Elapsed":0}
+{"Time":"2026-12-04T01:47:08.2141741+03:00","Action":"run","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/X01"}
+{"Time":"2026-12-04T01:47:08.2147704+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/X01","Output":"=== RUN   TestDemonstrationFeatures/X01\n"}
+{"Time":"2026-12-04T01:47:08.2191971+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/X01","Output":"--- PASS: TestDemonstrationFeatures/X01 (0.00s)\n"}
+{"Time":"2026-12-04T01:47:08.21974+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/X01","Elapsed":0}
+{"Time":"2026-12-04T01:47:08.21974+03:00","Action":"run","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F11"}
+{"Time":"2026-12-04T01:47:08.21974+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F11","Output":"=== RUN   TestDemonstrationFeatures/F11\n"}
+{"Time":"2026-12-04T01:47:08.21974+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F11","Output":"--- PASS: TestDemonstrationFeatures/F11 (0.00s)\n"}
+{"Time":"2026-12-04T01:47:08.21974+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F11","Elapsed":0}
+{"Time":"2026-12-04T01:47:08.21974+03:00","Action":"run","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F12"}
+{"Time":"2026-12-04T01:47:08.21974+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F12","Output":"=== RUN   TestDemonstrationFeatures/F12\n"}
+{"Time":"2026-12-04T01:47:08.21974+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F12","Output":"--- PASS: TestDemonstrationFeatures/F12 (0.00s)\n"}
+{"Time":"2026-12-04T01:47:08.2207172+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F12","Elapsed":0}
+{"Time":"2026-12-04T01:47:08.2207172+03:00","Action":"run","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F13"}
+{"Time":"2026-12-04T01:47:08.2207172+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F13","Output":"=== RUN   TestDemonstrationFeatures/F13\n"}
+{"Time":"2026-12-04T01:47:08.2216709+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F13","Output":"--- PASS: TestDemonstrationFeatures/F13 (0.00s)\n"}
+{"Time":"2026-12-04T01:47:08.2216709+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F13","Elapsed":0}
+{"Time":"2026-12-04T01:47:08.2216709+03:00","Action":"run","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F14"}
+{"Time":"2026-12-04T01:47:08.2216709+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F14","Output":"=== RUN   TestDemonstrationFeatures/F14\n"}
+{"Time":"2026-12-04T01:47:08.2230702+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F14","Output":"--- PASS: TestDemonstrationFeatures/F14 (0.00s)\n"}
+{"Time":"2026-12-04T01:47:08.2230702+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F14","Elapsed":0}
+{"Time":"2026-12-04T01:47:08.2230702+03:00","Action":"run","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F30"}
+{"Time":"2026-12-04T01:47:08.2230702+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F30","Output":"=== RUN   TestDemonstrationFeatures/F30\n"}
+{"Time":"2026-12-04T01:47:08.2246124+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F30","Output":"--- PASS: TestDemonstrationFeatures/F30 (0.00s)\n"}
+{"Time":"2026-12-04T01:47:08.2246124+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F30","Elapsed":0}
+{"Time":"2026-12-04T01:47:08.2246124+03:00","Action":"run","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F31"}
+{"Time":"2026-12-04T01:47:08.2246124+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F31","Output":"=== RUN   TestDemonstrationFeatures/F31\n"}
+{"Time":"2026-12-04T01:47:08.2273442+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F31","Output":"--- PASS: TestDemonstrationFeatures/F31 (0.00s)\n"}
+{"Time":"2026-12-04T01:47:08.2273442+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F31","Elapsed":0}
+{"Time":"2026-12-04T01:47:08.2273442+03:00","Action":"run","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F32"}
+{"Time":"2026-12-04T01:47:08.2273442+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F32","Output":"=== RUN   TestDemonstrationFeatures/F32\n"}
+{"Time":"2026-12-04T01:47:08.2281172+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F32","Output":"--- PASS: TestDemonstrationFeatures/F32 (0.00s)\n"}
+{"Time":"2026-12-04T01:47:08.2286357+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F32","Elapsed":0}
+{"Time":"2026-12-04T01:47:08.2286357+03:00","Action":"run","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F33"}
+{"Time":"2026-12-04T01:47:08.2286357+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F33","Output":"=== RUN   TestDemonstrationFeatures/F33\n"}
+{"Time":"2026-12-04T01:47:08.2286357+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F33","Output":"--- PASS: TestDemonstrationFeatures/F33 (0.00s)\n"}
+{"Time":"2026-12-04T01:47:08.2286357+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F33","Elapsed":0}
+{"Time":"2026-12-04T01:47:08.2286357+03:00","Action":"run","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F34"}
+{"Time":"2026-12-04T01:47:08.2286357+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F34","Output":"=== RUN   TestDemonstrationFeatures/F34\n"}
+{"Time":"2026-12-04T01:47:08.2293979+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F34","Output":"--- PASS: TestDemonstrationFeatures/F34 (0.00s)\n"}
+{"Time":"2026-12-04T01:47:08.2293979+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F34","Elapsed":0}
+{"Time":"2026-12-04T01:47:08.2299216+03:00","Action":"run","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F35"}
+{"Time":"2026-12-04T01:47:08.2303112+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F35","Output":"=== RUN   TestDemonstrationFeatures/F35\n"}
+{"Time":"2026-12-04T01:47:08.2308627+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F35","Output":"--- PASS: TestDemonstrationFeatures/F35 (0.00s)\n"}
+{"Time":"2026-12-04T01:47:08.2308627+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F35","Elapsed":0}
+{"Time":"2026-12-04T01:47:08.2308627+03:00","Action":"run","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F36"}
+{"Time":"2026-12-04T01:47:08.2308627+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F36","Output":"=== RUN   TestDemonstrationFeatures/F36\n"}
+{"Time":"2026-12-04T01:47:08.2323769+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F36","Output":"--- PASS: TestDemonstrationFeatures/F36 (0.00s)\n"}
+{"Time":"2026-12-04T01:47:08.2323769+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F36","Elapsed":0}
+{"Time":"2026-12-04T01:47:08.2323769+03:00","Action":"run","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F37"}
+{"Time":"2026-12-04T01:47:08.2323769+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F37","Output":"=== RUN   TestDemonstrationFeatures/F37\n"}
+{"Time":"2026-12-04T01:47:08.2333776+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F37","Output":"--- PASS: TestDemonstrationFeatures/F37 (0.00s)\n"}
+{"Time":"2026-12-04T01:47:08.2333776+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F37","Elapsed":0}
+{"Time":"2026-12-04T01:47:08.2333776+03:00","Action":"run","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F38"}
+{"Time":"2026-12-04T01:47:08.2333776+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F38","Output":"=== RUN   TestDemonstrationFeatures/F38\n"}
+{"Time":"2026-12-04T01:47:08.2353787+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F38","Output":"--- PASS: TestDemonstrationFeatures/F38 (0.00s)\n"}
+{"Time":"2026-12-04T01:47:08.2353787+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F38","Elapsed":0}
+{"Time":"2026-12-04T01:47:08.2353787+03:00","Action":"run","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F39"}
+{"Time":"2026-12-04T01:47:08.2353787+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F39","Output":"=== RUN   TestDemonstrationFeatures/F39\n"}
+{"Time":"2026-12-04T01:47:08.2363771+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F39","Output":"--- PASS: TestDemonstrationFeatures/F39 (0.00s)\n"}
+{"Time":"2026-12-04T01:47:08.2363771+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F39","Elapsed":0}
+{"Time":"2026-12-04T01:47:08.2363771+03:00","Action":"run","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F40"}
+{"Time":"2026-12-04T01:47:08.2363771+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F40","Output":"=== RUN   TestDemonstrationFeatures/F40\n"}
+{"Time":"2026-12-04T01:47:08.237378+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F40","Output":"--- PASS: TestDemonstrationFeatures/F40 (0.00s)\n"}
+{"Time":"2026-12-04T01:47:08.237378+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F40","Elapsed":0}
+{"Time":"2026-12-04T01:47:08.2383776+03:00","Action":"run","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F42"}
+{"Time":"2026-12-04T01:47:08.2383776+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F42","Output":"=== RUN   TestDemonstrationFeatures/F42\n"}
+{"Time":"2026-12-04T01:47:08.2393783+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F42","Output":"--- PASS: TestDemonstrationFeatures/F42 (0.00s)\n"}
+{"Time":"2026-12-04T01:47:08.2393783+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F42","Elapsed":0}
+{"Time":"2026-12-04T01:47:08.2393783+03:00","Action":"run","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F43"}
+{"Time":"2026-12-04T01:47:08.2393783+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F43","Output":"=== RUN   TestDemonstrationFeatures/F43\n"}
+{"Time":"2026-12-04T01:47:08.2403787+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F43","Output":"--- PASS: TestDemonstrationFeatures/F43 (0.00s)\n"}
+{"Time":"2026-12-04T01:47:08.2403787+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F43","Elapsed":0}
+{"Time":"2026-12-04T01:47:08.2403787+03:00","Action":"run","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F44"}
+{"Time":"2026-12-04T01:47:08.2403787+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F44","Output":"=== RUN   TestDemonstrationFeatures/F44\n"}
+{"Time":"2026-12-04T01:47:08.2423774+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F44","Output":"--- PASS: TestDemonstrationFeatures/F44 (0.00s)\n"}
+{"Time":"2026-12-04T01:47:08.2423774+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F44","Elapsed":0}
+{"Time":"2026-12-04T01:47:08.2423774+03:00","Action":"run","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F45"}
+{"Time":"2026-12-04T01:47:08.2423774+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F45","Output":"=== RUN   TestDemonstrationFeatures/F45\n"}
+{"Time":"2026-12-04T01:47:08.2433776+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F45","Output":"--- PASS: TestDemonstrationFeatures/F45 (0.00s)\n"}
+{"Time":"2026-12-04T01:47:08.2453799+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F45","Elapsed":0}
+{"Time":"2026-12-04T01:47:08.2453799+03:00","Action":"run","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F46"}
+{"Time":"2026-12-04T01:47:08.2453799+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F46","Output":"=== RUN   TestDemonstrationFeatures/F46\n"}
+{"Time":"2026-12-04T01:47:08.2453799+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F46","Output":"--- PASS: TestDemonstrationFeatures/F46 (0.00s)\n"}
+{"Time":"2026-12-04T01:47:08.2453799+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F46","Elapsed":0}
+{"Time":"2026-12-04T01:47:08.2453799+03:00","Action":"run","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A02"}
+{"Time":"2026-12-04T01:47:08.2453799+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A02","Output":"=== RUN   TestDemonstrationFeatures/A02\n"}
+{"Time":"2026-12-04T01:47:08.2463784+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A02","Output":"--- PASS: TestDemonstrationFeatures/A02 (0.00s)\n"}
+{"Time":"2026-12-04T01:47:08.2463784+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A02","Elapsed":0}
+{"Time":"2026-12-04T01:47:08.2463784+03:00","Action":"run","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A03"}
+{"Time":"2026-12-04T01:47:08.2463784+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A03","Output":"=== RUN   TestDemonstrationFeatures/A03\n"}
+{"Time":"2026-12-04T01:47:08.2513786+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A03","Output":"--- PASS: TestDemonstrationFeatures/A03 (0.00s)\n"}
+{"Time":"2026-12-04T01:47:08.2513786+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A03","Elapsed":0}
+{"Time":"2026-12-04T01:47:08.2513786+03:00","Action":"run","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/X02"}
+{"Time":"2026-12-04T01:47:08.2513786+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/X02","Output":"=== RUN   TestDemonstrationFeatures/X02\n"}
+{"Time":"2026-12-04T01:47:08.2513786+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/X02","Output":"--- PASS: TestDemonstrationFeatures/X02 (0.00s)\n"}
+{"Time":"2026-12-04T01:47:08.2513786+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/X02","Elapsed":0}
+{"Time":"2026-12-04T01:47:08.2513786+03:00","Action":"run","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A04"}
+{"Time":"2026-12-04T01:47:08.2513786+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A04","Output":"=== RUN   TestDemonstrationFeatures/A04\n"}
+{"Time":"2026-12-04T01:47:08.2533781+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A04","Output":"--- PASS: TestDemonstrationFeatures/A04 (0.00s)\n"}
+{"Time":"2026-12-04T01:47:08.2533781+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A04","Elapsed":0}
+{"Time":"2026-12-04T01:47:08.2533781+03:00","Action":"run","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A05"}
+{"Time":"2026-12-04T01:47:08.2533781+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A05","Output":"=== RUN   TestDemonstrationFeatures/A05\n"}
+{"Time":"2026-12-04T01:47:08.2553796+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A05","Output":"--- PASS: TestDemonstrationFeatures/A05 (0.00s)\n"}
+{"Time":"2026-12-04T01:47:08.2553796+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A05","Elapsed":0}
+{"Time":"2026-12-04T01:47:08.2559056+03:00","Action":"run","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A06"}
+{"Time":"2026-12-04T01:47:08.2559056+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A06","Output":"=== RUN   TestDemonstrationFeatures/A06\n"}
+{"Time":"2026-12-04T01:47:08.2559056+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A06","Output":"--- PASS: TestDemonstrationFeatures/A06 (0.00s)\n"}
+{"Time":"2026-12-04T01:47:08.2559056+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A06","Elapsed":0}
+{"Time":"2026-12-04T01:47:08.2559056+03:00","Action":"run","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A07"}
+{"Time":"2026-12-04T01:47:08.2559056+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A07","Output":"=== RUN   TestDemonstrationFeatures/A07\n"}
+{"Time":"2026-12-04T01:47:08.2563998+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A07","Output":"--- PASS: TestDemonstrationFeatures/A07 (0.00s)\n"}
+{"Time":"2026-12-04T01:47:08.2563998+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A07","Elapsed":0}
+{"Time":"2026-12-04T01:47:08.2569196+03:00","Action":"run","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A08"}
+{"Time":"2026-12-04T01:47:08.2569196+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A08","Output":"=== RUN   TestDemonstrationFeatures/A08\n"}
+{"Time":"2026-12-04T01:47:08.2569196+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A08","Output":"--- PASS: TestDemonstrationFeatures/A08 (0.00s)\n"}
+{"Time":"2026-12-04T01:47:08.2569196+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A08","Elapsed":0}
+{"Time":"2026-12-04T01:47:08.2569196+03:00","Action":"run","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A09"}
+{"Time":"2026-12-04T01:47:08.2569196+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A09","Output":"=== RUN   TestDemonstrationFeatures/A09\n"}
+{"Time":"2026-12-04T01:47:08.259357+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A09","Output":"--- PASS: TestDemonstrationFeatures/A09 (0.00s)\n"}
+{"Time":"2026-12-04T01:47:08.259357+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A09","Elapsed":0}
+{"Time":"2026-12-04T01:47:08.259357+03:00","Action":"run","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A14"}
+{"Time":"2026-12-04T01:47:08.259357+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A14","Output":"=== RUN   TestDemonstrationFeatures/A14\n"}
+{"Time":"2026-12-04T01:47:08.259357+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A14","Output":"--- PASS: TestDemonstrationFeatures/A14 (0.00s)\n"}
+{"Time":"2026-12-04T01:47:08.259357+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A14","Elapsed":0}
+{"Time":"2026-12-04T01:47:08.259357+03:00","Action":"run","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A15"}
+{"Time":"2026-12-04T01:47:08.2603547+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A15","Output":"=== RUN   TestDemonstrationFeatures/A15\n"}
+{"Time":"2026-12-04T01:47:08.261356+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A15","Output":"--- PASS: TestDemonstrationFeatures/A15 (0.00s)\n"}
+{"Time":"2026-12-04T01:47:08.261356+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A15","Elapsed":0}
+{"Time":"2026-12-04T01:47:08.261356+03:00","Action":"run","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A10"}
+{"Time":"2026-12-04T01:47:08.261356+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A10","Output":"=== RUN   TestDemonstrationFeatures/A10\n"}
+{"Time":"2026-12-04T01:47:08.2623549+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A10","Output":"--- PASS: TestDemonstrationFeatures/A10 (0.00s)\n"}
+{"Time":"2026-12-04T01:47:08.2623549+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/A10","Elapsed":0}
+{"Time":"2026-12-04T01:47:08.2660405+03:00","Action":"run","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F47"}
+{"Time":"2026-12-04T01:47:08.2660405+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F47","Output":"=== RUN   TestDemonstrationFeatures/F47\n"}
+{"Time":"2026-12-04T01:47:08.2672204+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F47","Output":"--- PASS: TestDemonstrationFeatures/F47 (0.00s)\n"}
+{"Time":"2026-12-04T01:47:08.2672204+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/F47","Elapsed":0}
+{"Time":"2026-12-04T01:47:08.2677458+03:00","Action":"run","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/X04"}
+{"Time":"2026-12-04T01:47:08.2679414+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/X04","Output":"=== RUN   TestDemonstrationFeatures/X04\n"}
+{"Time":"2026-12-04T01:47:08.2679414+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/X04","Output":"--- PASS: TestDemonstrationFeatures/X04 (0.00s)\n"}
+{"Time":"2026-12-04T01:47:08.2679414+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestDemonstrationFeatures/X04","Elapsed":0}
+{"Time":"2026-12-04T01:47:08.2679414+03:00","Action":"output","Package":"complex/internal/model","Test":"TestDemonstrationFeatures","Output":"--- PASS: TestDemonstrationFeatures (0.06s)\n"}
+{"Time":"2026-12-04T01:47:08.2679414+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestDemonstrationFeatures","Elapsed":0.06}
+{"Time":"2026-12-04T01:47:08.2684489+03:00","Action":"run","Package":"complex/internal/model","Test":"TestTimersAndNegativeValues"}
+{"Time":"2026-12-04T01:47:08.2684489+03:00","Action":"output","Package":"complex/internal/model","Test":"TestTimersAndNegativeValues","Output":"=== RUN   TestTimersAndNegativeValues\n"}
+{"Time":"2026-12-04T01:47:08.2787731+03:00","Action":"output","Package":"complex/internal/model","Test":"TestTimersAndNegativeValues","Output":"--- PASS: TestTimersAndNegativeValues (0.01s)\n"}
+{"Time":"2026-12-04T01:47:08.2787731+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestTimersAndNegativeValues","Elapsed":0.01}
+{"Time":"2026-12-04T01:47:08.2787731+03:00","Action":"run","Package":"complex/internal/model","Test":"TestLegacyAdditionalViewItems"}
+{"Time":"2026-12-04T01:47:08.2787731+03:00","Action":"output","Package":"complex/internal/model","Test":"TestLegacyAdditionalViewItems","Output":"=== RUN   TestLegacyAdditionalViewItems\n"}
+{"Time":"2026-12-04T01:47:08.2787731+03:00","Action":"run","Package":"complex/internal/model","Test":"TestLegacyAdditionalViewItems/X05"}
+{"Time":"2026-12-04T01:47:08.2787731+03:00","Action":"output","Package":"complex/internal/model","Test":"TestLegacyAdditionalViewItems/X05","Output":"=== RUN   TestLegacyAdditionalViewItems/X05\n"}
+{"Time":"2026-12-04T01:47:08.2792987+03:00","Action":"output","Package":"complex/internal/model","Test":"TestLegacyAdditionalViewItems/X05","Output":"--- PASS: TestLegacyAdditionalViewItems/X05 (0.00s)\n"}
+{"Time":"2026-12-04T01:47:08.2808229+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestLegacyAdditionalViewItems/X05","Elapsed":0}
+{"Time":"2026-12-04T01:47:08.2808229+03:00","Action":"run","Package":"complex/internal/model","Test":"TestLegacyAdditionalViewItems/X06"}
+{"Time":"2026-12-04T01:47:08.2808229+03:00","Action":"output","Package":"complex/internal/model","Test":"TestLegacyAdditionalViewItems/X06","Output":"=== RUN   TestLegacyAdditionalViewItems/X06\n"}
+{"Time":"2026-12-04T01:47:08.2808229+03:00","Action":"output","Package":"complex/internal/model","Test":"TestLegacyAdditionalViewItems/X06","Output":"--- PASS: TestLegacyAdditionalViewItems/X06 (0.00s)\n"}
+{"Time":"2026-12-04T01:47:08.2808229+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestLegacyAdditionalViewItems/X06","Elapsed":0}
+{"Time":"2026-12-04T01:47:08.2808229+03:00","Action":"output","Package":"complex/internal/model","Test":"TestLegacyAdditionalViewItems","Output":"--- PASS: TestLegacyAdditionalViewItems (0.00s)\n"}
+{"Time":"2026-12-04T01:47:08.2808229+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestLegacyAdditionalViewItems","Elapsed":0}
+{"Time":"2026-12-04T01:47:08.2808229+03:00","Action":"run","Package":"complex/internal/model","Test":"TestLaboratoryRestrictions"}
+{"Time":"2026-12-04T01:47:08.2808229+03:00","Action":"output","Package":"complex/internal/model","Test":"TestLaboratoryRestrictions","Output":"=== RUN   TestLaboratoryRestrictions\n"}
+{"Time":"2026-12-04T01:47:08.2818259+03:00","Action":"output","Package":"complex/internal/model","Test":"TestLaboratoryRestrictions","Output":"--- PASS: TestLaboratoryRestrictions (0.00s)\n"}
+{"Time":"2026-12-04T01:47:08.2818259+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestLaboratoryRestrictions","Elapsed":0}
+{"Time":"2026-12-04T01:47:08.2818259+03:00","Action":"run","Package":"complex/internal/model","Test":"TestResourceFeatures"}
+{"Time":"2026-12-04T01:47:08.2818259+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures","Output":"=== RUN   TestResourceFeatures\n"}
+{"Time":"2026-12-04T01:47:08.3057124+03:00","Action":"run","Package":"complex/internal/model","Test":"TestResourceFeatures/N01"}
+{"Time":"2026-12-04T01:47:08.3057124+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/N01","Output":"=== RUN   TestResourceFeatures/N01\n"}
+{"Time":"2026-12-04T01:47:08.3057124+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/N01","Output":"--- PASS: TestResourceFeatures/N01 (0.00s)\n"}
+{"Time":"2026-12-04T01:47:08.3057124+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestResourceFeatures/N01","Elapsed":0}
+{"Time":"2026-12-04T01:47:08.3057124+03:00","Action":"run","Package":"complex/internal/model","Test":"TestResourceFeatures/F01"}
+{"Time":"2026-12-04T01:47:08.3057124+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/F01","Output":"=== RUN   TestResourceFeatures/F01\n"}
+{"Time":"2026-12-04T01:47:08.3067153+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/F01","Output":"--- PASS: TestResourceFeatures/F01 (0.00s)\n"}
+{"Time":"2026-12-04T01:47:08.3067153+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestResourceFeatures/F01","Elapsed":0}
+{"Time":"2026-12-04T01:47:08.3067153+03:00","Action":"run","Package":"complex/internal/model","Test":"TestResourceFeatures/F03"}
+{"Time":"2026-12-04T01:47:08.3067153+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/F03","Output":"=== RUN   TestResourceFeatures/F03\n"}
+{"Time":"2026-12-04T01:47:08.3067153+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/F03","Output":"--- PASS: TestResourceFeatures/F03 (0.00s)\n"}
+{"Time":"2026-12-04T01:47:08.3067153+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestResourceFeatures/F03","Elapsed":0}
+{"Time":"2026-12-04T01:47:08.3067153+03:00","Action":"run","Package":"complex/internal/model","Test":"TestResourceFeatures/X03"}
+{"Time":"2026-12-04T01:47:08.3067153+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/X03","Output":"=== RUN   TestResourceFeatures/X03\n"}
+{"Time":"2026-12-04T01:47:08.3067153+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/X03","Output":"--- PASS: TestResourceFeatures/X03 (0.00s)\n"}
+{"Time":"2026-12-04T01:47:08.3067153+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestResourceFeatures/X03","Elapsed":0}
+{"Time":"2026-12-04T01:47:08.3067153+03:00","Action":"run","Package":"complex/internal/model","Test":"TestResourceFeatures/F02"}
+{"Time":"2026-12-04T01:47:08.3067153+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/F02","Output":"=== RUN   TestResourceFeatures/F02\n"}
+{"Time":"2026-12-04T01:47:08.3067153+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/F02","Output":"--- PASS: TestResourceFeatures/F02 (0.00s)\n"}
+{"Time":"2026-12-04T01:47:08.3067153+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestResourceFeatures/F02","Elapsed":0}
+{"Time":"2026-12-04T01:47:08.3067153+03:00","Action":"run","Package":"complex/internal/model","Test":"TestResourceFeatures/F05"}
+{"Time":"2026-12-04T01:47:08.3067153+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/F05","Output":"=== RUN   TestResourceFeatures/F05\n"}
+{"Time":"2026-12-04T01:47:08.3067153+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/F05","Output":"--- PASS: TestResourceFeatures/F05 (0.00s)\n"}
+{"Time":"2026-12-04T01:47:08.3067153+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestResourceFeatures/F05","Elapsed":0}
+{"Time":"2026-12-04T01:47:08.3067153+03:00","Action":"run","Package":"complex/internal/model","Test":"TestResourceFeatures/F07"}
+{"Time":"2026-12-04T01:47:08.3067153+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/F07","Output":"=== RUN   TestResourceFeatures/F07\n"}
+{"Time":"2026-12-04T01:47:08.3067153+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/F07","Output":"--- PASS: TestResourceFeatures/F07 (0.00s)\n"}
+{"Time":"2026-12-04T01:47:08.3067153+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestResourceFeatures/F07","Elapsed":0}
+{"Time":"2026-12-04T01:47:08.3067153+03:00","Action":"run","Package":"complex/internal/model","Test":"TestResourceFeatures/F08"}
+{"Time":"2026-12-04T01:47:08.3067153+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/F08","Output":"=== RUN   TestResourceFeatures/F08\n"}
+{"Time":"2026-12-04T01:47:08.3077141+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/F08","Output":"--- PASS: TestResourceFeatures/F08 (0.00s)\n"}
+{"Time":"2026-12-04T01:47:08.3077141+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestResourceFeatures/F08","Elapsed":0}
+{"Time":"2026-12-04T01:47:08.3077141+03:00","Action":"run","Package":"complex/internal/model","Test":"TestResourceFeatures/F09"}
+{"Time":"2026-12-04T01:47:08.3077141+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/F09","Output":"=== RUN   TestResourceFeatures/F09\n"}
+{"Time":"2026-12-04T01:47:08.3077141+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/F09","Output":"--- PASS: TestResourceFeatures/F09 (0.00s)\n"}
+{"Time":"2026-12-04T01:47:08.3077141+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestResourceFeatures/F09","Elapsed":0}
+{"Time":"2026-12-04T01:47:08.3077141+03:00","Action":"run","Package":"complex/internal/model","Test":"TestResourceFeatures/F15"}
+{"Time":"2026-12-04T01:47:08.3077141+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/F15","Output":"=== RUN   TestResourceFeatures/F15\n"}
+{"Time":"2026-12-04T01:47:08.3107147+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/F15","Output":"--- PASS: TestResourceFeatures/F15 (0.00s)\n"}
+{"Time":"2026-12-04T01:47:08.3107147+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestResourceFeatures/F15","Elapsed":0}
+{"Time":"2026-12-04T01:47:08.3107147+03:00","Action":"run","Package":"complex/internal/model","Test":"TestResourceFeatures/F16"}
+{"Time":"2026-12-04T01:47:08.3107147+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/F16","Output":"=== RUN   TestResourceFeatures/F16\n"}
+{"Time":"2026-12-04T01:47:08.3107147+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/F16","Output":"--- PASS: TestResourceFeatures/F16 (0.00s)\n"}
+{"Time":"2026-12-04T01:47:08.3107147+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestResourceFeatures/F16","Elapsed":0}
+{"Time":"2026-12-04T01:47:08.3107147+03:00","Action":"run","Package":"complex/internal/model","Test":"TestResourceFeatures/F19"}
+{"Time":"2026-12-04T01:47:08.3107147+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/F19","Output":"=== RUN   TestResourceFeatures/F19\n"}
+{"Time":"2026-12-04T01:47:08.3167146+03:00","Action":"output","Package":"complex/internal/helper","Test":"TestOwnedLifecycle","Output":"--- PASS: TestOwnedLifecycle (0.34s)\n"}
+{"Time":"2026-12-04T01:47:08.3167146+03:00","Action":"pass","Package":"complex/internal/helper","Test":"TestOwnedLifecycle","Elapsed":0.34}
+{"Time":"2026-12-04T01:47:08.3177147+03:00","Action":"output","Package":"complex/internal/helper","Output":"PASS\n"}
+{"Time":"2026-12-04T01:47:08.3206809+03:00","Action":"output","Package":"complex/internal/helper","Output":"ok  \tcomplex/internal/helper\t1.498s\n"}
+{"Time":"2026-12-04T01:47:08.3206809+03:00","Action":"pass","Package":"complex/internal/helper","Elapsed":1.498}
+{"Time":"2026-12-04T01:47:08.325689+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/F19","Output":"--- PASS: TestResourceFeatures/F19 (0.01s)\n"}
+{"Time":"2026-12-04T01:47:08.3262146+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestResourceFeatures/F19","Elapsed":0.01}
+{"Time":"2026-12-04T01:47:08.3262146+03:00","Action":"run","Package":"complex/internal/model","Test":"TestResourceFeatures/F20"}
+{"Time":"2026-12-04T01:47:08.3262146+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/F20","Output":"=== RUN   TestResourceFeatures/F20\n"}
+{"Time":"2026-12-04T01:47:08.326813+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/F20","Output":"--- PASS: TestResourceFeatures/F20 (0.00s)\n"}
+{"Time":"2026-12-04T01:47:08.326813+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestResourceFeatures/F20","Elapsed":0}
+{"Time":"2026-12-04T01:47:08.326813+03:00","Action":"run","Package":"complex/internal/model","Test":"TestResourceFeatures/F21"}
+{"Time":"2026-12-04T01:47:08.326813+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/F21","Output":"=== RUN   TestResourceFeatures/F21\n"}
+{"Time":"2026-12-04T01:47:08.3278129+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/F21","Output":"--- PASS: TestResourceFeatures/F21 (0.00s)\n"}
+{"Time":"2026-12-04T01:47:08.3278129+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestResourceFeatures/F21","Elapsed":0}
+{"Time":"2026-12-04T01:47:08.3278129+03:00","Action":"run","Package":"complex/internal/model","Test":"TestResourceFeatures/A01"}
+{"Time":"2026-12-04T01:47:08.3278129+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/A01","Output":"=== RUN   TestResourceFeatures/A01\n"}
+{"Time":"2026-12-04T01:47:08.3421532+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/A01","Output":"--- PASS: TestResourceFeatures/A01 (0.01s)\n"}
+{"Time":"2026-12-04T01:47:08.3427049+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestResourceFeatures/A01","Elapsed":0.01}
+{"Time":"2026-12-04T01:47:08.3427049+03:00","Action":"run","Package":"complex/internal/model","Test":"TestResourceFeatures/F22"}
+{"Time":"2026-12-04T01:47:08.3427049+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/F22","Output":"=== RUN   TestResourceFeatures/F22\n"}
+{"Time":"2026-12-04T01:47:08.3442927+03:00","Action":"run","Package":"complex/cmd/labcert","Test":"TestCertificateFilesOnly"}
+{"Time":"2026-12-04T01:47:08.3448281+03:00","Action":"output","Package":"complex/cmd/labcert","Test":"TestCertificateFilesOnly","Output":"=== RUN   TestCertificateFilesOnly\n"}
+{"Time":"2026-12-04T01:47:08.3570448+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/F22","Output":"--- PASS: TestResourceFeatures/F22 (0.01s)\n"}
+{"Time":"2026-12-04T01:47:08.3570448+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestResourceFeatures/F22","Elapsed":0.01}
+{"Time":"2026-12-04T01:47:08.3570448+03:00","Action":"run","Package":"complex/internal/model","Test":"TestResourceFeatures/F23"}
+{"Time":"2026-12-04T01:47:08.3570448+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/F23","Output":"=== RUN   TestResourceFeatures/F23\n"}
+{"Time":"2026-12-04T01:47:08.3610436+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/F23","Output":"--- PASS: TestResourceFeatures/F23 (0.00s)\n"}
+{"Time":"2026-12-04T01:47:08.3610436+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestResourceFeatures/F23","Elapsed":0}
+{"Time":"2026-12-04T01:47:08.3610436+03:00","Action":"run","Package":"complex/internal/model","Test":"TestResourceFeatures/A11"}
+{"Time":"2026-12-04T01:47:08.3610436+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/A11","Output":"=== RUN   TestResourceFeatures/A11\n"}
+{"Time":"2026-12-04T01:47:08.3630434+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/A11","Output":"--- PASS: TestResourceFeatures/A11 (0.00s)\n"}
+{"Time":"2026-12-04T01:47:08.3630434+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestResourceFeatures/A11","Elapsed":0}
+{"Time":"2026-12-04T01:47:08.3630434+03:00","Action":"run","Package":"complex/internal/model","Test":"TestResourceFeatures/A12"}
+{"Time":"2026-12-04T01:47:08.3650446+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/A12","Output":"=== RUN   TestResourceFeatures/A12\n"}
+{"Time":"2026-12-04T01:47:08.3650446+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/A12","Output":"--- PASS: TestResourceFeatures/A12 (0.00s)\n"}
+{"Time":"2026-12-04T01:47:08.3650446+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestResourceFeatures/A12","Elapsed":0}
+{"Time":"2026-12-04T01:47:08.3650446+03:00","Action":"run","Package":"complex/internal/model","Test":"TestResourceFeatures/A13"}
+{"Time":"2026-12-04T01:47:08.3650446+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/A13","Output":"=== RUN   TestResourceFeatures/A13\n"}
+{"Time":"2026-12-04T01:47:08.3650446+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures/A13","Output":"--- PASS: TestResourceFeatures/A13 (0.00s)\n"}
+{"Time":"2026-12-04T01:47:08.3650446+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestResourceFeatures/A13","Elapsed":0}
+{"Time":"2026-12-04T01:47:08.3720463+03:00","Action":"output","Package":"complex/internal/model","Test":"TestResourceFeatures","Output":"--- PASS: TestResourceFeatures (0.09s)\n"}
+{"Time":"2026-12-04T01:47:08.3720463+03:00","Action":"pass","Package":"complex/internal/model","Test":"TestResourceFeatures","Elapsed":0.09}
+{"Time":"2026-12-04T01:47:08.3720463+03:00","Action":"output","Package":"complex/internal/model","Output":"PASS\n"}
+{"Time":"2026-12-04T01:47:08.3760438+03:00","Action":"output","Package":"complex/internal/model","Output":"ok  \tcomplex/internal/model\t1.553s\n"}
+{"Time":"2026-12-04T01:47:08.3760438+03:00","Action":"pass","Package":"complex/internal/model","Elapsed":1.553}
+{"Time":"2026-12-04T01:47:08.48502+03:00","Action":"run","Package":"complex/tests/traceability","Test":"TestMatrixIntegrity"}
+{"Time":"2026-12-04T01:47:08.48502+03:00","Action":"output","Package":"complex/tests/traceability","Test":"TestMatrixIntegrity","Output":"=== RUN   TestMatrixIntegrity\n"}
+{"Time":"2026-12-04T01:47:08.6446532+03:00","Action":"output","Package":"complex/internal/sandbox","Test":"TestObjectLimit","Output":"--- PASS: TestObjectLimit (0.64s)\n"}
+{"Time":"2026-12-04T01:47:08.6456511+03:00","Action":"pass","Package":"complex/internal/sandbox","Test":"TestObjectLimit","Elapsed":0.64}
+{"Time":"2026-12-04T01:47:08.6456511+03:00","Action":"run","Package":"complex/internal/sandbox","Test":"TestJunctionBoundary"}
+{"Time":"2026-12-04T01:47:08.6456511+03:00","Action":"output","Package":"complex/internal/sandbox","Test":"TestJunctionBoundary","Output":"=== RUN   TestJunctionBoundary\n"}
+{"Time":"2026-12-04T01:47:08.6456511+03:00","Action":"output","Package":"complex/tests/traceability","Test":"TestMatrixIntegrity","Output":"--- PASS: TestMatrixIntegrity (0.16s)\n"}
+{"Time":"2026-12-04T01:47:08.6456511+03:00","Action":"pass","Package":"complex/tests/traceability","Test":"TestMatrixIntegrity","Elapsed":0.16}
+{"Time":"2026-12-04T01:47:08.6456511+03:00","Action":"output","Package":"complex/tests/traceability","Output":"PASS\n"}
+{"Time":"2026-12-04T01:47:08.6506515+03:00","Action":"output","Package":"complex/tests/traceability","Output":"ok  \tcomplex/tests/traceability\t1.468s\n"}
+{"Time":"2026-12-04T01:47:08.6506515+03:00","Action":"pass","Package":"complex/tests/traceability","Elapsed":1.468}
+{"Time":"2026-12-04T01:47:08.6706521+03:00","Action":"output","Package":"complex/internal/sandbox","Test":"TestJunctionBoundary","Output":"--- PASS: TestJunctionBoundary (0.03s)\n"}
+{"Time":"2026-12-04T01:47:08.6706521+03:00","Action":"pass","Package":"complex/internal/sandbox","Test":"TestJunctionBoundary","Elapsed":0.03}
+{"Time":"2026-12-04T01:47:08.6706521+03:00","Action":"run","Package":"complex/internal/sandbox","Test":"TestWriteFailuresCleanup"}
+{"Time":"2026-12-04T01:47:08.6706521+03:00","Action":"output","Package":"complex/internal/sandbox","Test":"TestWriteFailuresCleanup","Output":"=== RUN   TestWriteFailuresCleanup\n"}
+{"Time":"2026-12-04T01:47:08.6706521+03:00","Action":"run","Package":"complex/internal/sandbox","Test":"TestWriteFailuresCleanup/disk_full"}
+{"Time":"2026-12-04T01:47:08.6706521+03:00","Action":"output","Package":"complex/internal/sandbox","Test":"TestWriteFailuresCleanup/disk_full","Output":"=== RUN   TestWriteFailuresCleanup/disk_full\n"}
+{"Time":"2026-12-04T01:47:08.6916518+03:00","Action":"output","Package":"complex/internal/sandbox","Test":"TestWriteFailuresCleanup/disk_full","Output":"--- PASS: TestWriteFailuresCleanup/disk_full (0.02s)\n"}
+{"Time":"2026-12-04T01:47:08.6916518+03:00","Action":"pass","Package":"complex/internal/sandbox","Test":"TestWriteFailuresCleanup/disk_full","Elapsed":0.02}
+{"Time":"2026-12-04T01:47:08.6916518+03:00","Action":"run","Package":"complex/internal/sandbox","Test":"TestWriteFailuresCleanup/access_denied"}
+{"Time":"2026-12-04T01:47:08.6916518+03:00","Action":"output","Package":"complex/internal/sandbox","Test":"TestWriteFailuresCleanup/access_denied","Output":"=== RUN   TestWriteFailuresCleanup/access_denied\n"}
+{"Time":"2026-12-04T01:47:08.7206501+03:00","Action":"output","Package":"complex/internal/sandbox","Test":"TestWriteFailuresCleanup/access_denied","Output":"--- PASS: TestWriteFailuresCleanup/access_denied (0.03s)\n"}
+{"Time":"2026-12-04T01:47:08.7206501+03:00","Action":"pass","Package":"complex/internal/sandbox","Test":"TestWriteFailuresCleanup/access_denied","Elapsed":0.03}
+{"Time":"2026-12-04T01:47:08.7206501+03:00","Action":"run","Package":"complex/internal/sandbox","Test":"TestWriteFailuresCleanup/short_write"}
+{"Time":"2026-12-04T01:47:08.7206501+03:00","Action":"output","Package":"complex/internal/sandbox","Test":"TestWriteFailuresCleanup/short_write","Output":"=== RUN   TestWriteFailuresCleanup/short_write\n"}
+{"Time":"2026-12-04T01:47:08.7446528+03:00","Action":"output","Package":"complex/internal/sandbox","Test":"TestWriteFailuresCleanup/short_write","Output":"--- PASS: TestWriteFailuresCleanup/short_write (0.02s)\n"}
+{"Time":"2026-12-04T01:47:08.7456518+03:00","Action":"pass","Package":"complex/internal/sandbox","Test":"TestWriteFailuresCleanup/short_write","Elapsed":0.02}
+{"Time":"2026-12-04T01:47:08.7456518+03:00","Action":"run","Package":"complex/internal/sandbox","Test":"TestWriteFailuresCleanup/close_error"}
+{"Time":"2026-12-04T01:47:08.7456518+03:00","Action":"output","Package":"complex/internal/sandbox","Test":"TestWriteFailuresCleanup/close_error","Output":"=== RUN   TestWriteFailuresCleanup/close_error\n"}
+{"Time":"2026-12-04T01:47:08.7716521+03:00","Action":"output","Package":"complex/internal/sandbox","Test":"TestWriteFailuresCleanup/close_error","Output":"--- PASS: TestWriteFailuresCleanup/close_error (0.03s)\n"}
+{"Time":"2026-12-04T01:47:08.7716521+03:00","Action":"pass","Package":"complex/internal/sandbox","Test":"TestWriteFailuresCleanup/close_error","Elapsed":0.03}
+{"Time":"2026-12-04T01:47:08.7716521+03:00","Action":"output","Package":"complex/internal/sandbox","Test":"TestWriteFailuresCleanup","Output":"--- PASS: TestWriteFailuresCleanup (0.10s)\n"}
+{"Time":"2026-12-04T01:47:08.7716521+03:00","Action":"pass","Package":"complex/internal/sandbox","Test":"TestWriteFailuresCleanup","Elapsed":0.1}
+{"Time":"2026-12-04T01:47:08.7716521+03:00","Action":"output","Package":"complex/internal/sandbox","Output":"PASS\n"}
+{"Time":"2026-12-04T01:47:08.7746511+03:00","Action":"output","Package":"complex/internal/sandbox","Output":"ok  \tcomplex/internal/sandbox\t1.952s\n"}
+{"Time":"2026-12-04T01:47:08.7746511+03:00","Action":"pass","Package":"complex/internal/sandbox","Elapsed":1.952}
+{"Time":"2026-12-04T01:47:08.8116503+03:00","Action":"run","Package":"complex/tests/integration","Test":"TestSeparateProcesses"}
+{"Time":"2026-12-04T01:47:08.8116503+03:00","Action":"output","Package":"complex/tests/integration","Test":"TestSeparateProcesses","Output":"=== RUN   TestSeparateProcesses\n"}
+{"Time":"2026-12-04T01:47:08.8136519+03:00","Action":"run","Package":"complex/internal/transport","Test":"TestMutualTLSRegisteredPeer"}
+{"Time":"2026-12-04T01:47:08.8136519+03:00","Action":"output","Package":"complex/internal/transport","Test":"TestMutualTLSRegisteredPeer","Output":"=== RUN   TestMutualTLSRegisteredPeer\n"}
+{"Time":"2026-12-04T01:47:08.841654+03:00","Action":"output","Package":"complex/cmd/labcert","Test":"TestCertificateFilesOnly","Output":"--- PASS: TestCertificateFilesOnly (0.50s)\n"}
+{"Time":"2026-12-04T01:47:08.8426524+03:00","Action":"pass","Package":"complex/cmd/labcert","Test":"TestCertificateFilesOnly","Elapsed":0.5}
+{"Time":"2026-12-04T01:47:08.8426524+03:00","Action":"output","Package":"complex/cmd/labcert","Output":"PASS\n"}
+{"Time":"2026-12-04T01:47:08.8526516+03:00","Action":"run","Package":"complex/internal/client","Test":"TestRegistryPersistenceDiscovery"}
+{"Time":"2026-12-04T01:47:08.8526516+03:00","Action":"output","Package":"complex/internal/client","Test":"TestRegistryPersistenceDiscovery","Output":"=== RUN   TestRegistryPersistenceDiscovery\n"}
+{"Time":"2026-12-04T01:47:08.8608726+03:00","Action":"output","Package":"complex/cmd/labcert","Output":"ok  \tcomplex/cmd/labcert\t2.041s\n"}
+{"Time":"2026-12-04T01:47:08.8608726+03:00","Action":"pass","Package":"complex/cmd/labcert","Elapsed":2.041}
+{"Time":"2026-12-04T01:47:08.9448861+03:00","Action":"output","Package":"complex/internal/transport","Test":"TestMutualTLSRegisteredPeer","Output":"--- PASS: TestMutualTLSRegisteredPeer (0.13s)\n"}
+{"Time":"2026-12-04T01:47:08.9448861+03:00","Action":"pass","Package":"complex/internal/transport","Test":"TestMutualTLSRegisteredPeer","Elapsed":0.13}
+{"Time":"2026-12-04T01:47:08.9448861+03:00","Action":"run","Package":"complex/internal/transport","Test":"TestProtocol"}
+{"Time":"2026-12-04T01:47:08.9448861+03:00","Action":"output","Package":"complex/internal/transport","Test":"TestProtocol","Output":"=== RUN   TestProtocol\n"}
+{"Time":"2026-12-04T01:47:08.9518406+03:00","Action":"run","Package":"complex/internal/transport","Test":"TestProtocol/unknown"}
+{"Time":"2026-12-04T01:47:08.9518406+03:00","Action":"output","Package":"complex/internal/transport","Test":"TestProtocol/unknown","Output":"=== RUN   TestProtocol/unknown\n"}
+{"Time":"2026-12-04T01:47:08.9529338+03:00","Action":"output","Package":"complex/internal/transport","Test":"TestProtocol/unknown","Output":"--- PASS: TestProtocol/unknown (0.00s)\n"}
+{"Time":"2026-12-04T01:47:08.9529338+03:00","Action":"pass","Package":"complex/internal/transport","Test":"TestProtocol/unknown","Elapsed":0}
+{"Time":"2026-12-04T01:47:08.9529338+03:00","Action":"run","Package":"complex/internal/transport","Test":"TestProtocol/untrusted"}
+{"Time":"2026-12-04T01:47:08.9529338+03:00","Action":"output","Package":"complex/internal/transport","Test":"TestProtocol/untrusted","Output":"=== RUN   TestProtocol/untrusted\n"}
+{"Time":"2026-12-04T01:47:08.9547828+03:00","Action":"output","Package":"complex/internal/transport","Test":"TestProtocol/untrusted","Output":"--- PASS: TestProtocol/untrusted (0.00s)\n"}
+{"Time":"2026-12-04T01:47:08.9547828+03:00","Action":"pass","Package":"complex/internal/transport","Test":"TestProtocol/untrusted","Elapsed":0}
+{"Time":"2026-12-04T01:47:08.9547828+03:00","Action":"run","Package":"complex/internal/transport","Test":"TestProtocol/version"}
+{"Time":"2026-12-04T01:47:08.9547828+03:00","Action":"output","Package":"complex/internal/transport","Test":"TestProtocol/version","Output":"=== RUN   TestProtocol/version\n"}
+{"Time":"2026-12-04T01:47:08.9571465+03:00","Action":"output","Package":"complex/internal/transport","Test":"TestProtocol/version","Output":"--- PASS: TestProtocol/version (0.00s)\n"}
+{"Time":"2026-12-04T01:47:08.9571465+03:00","Action":"pass","Package":"complex/internal/transport","Test":"TestProtocol/version","Elapsed":0}
+{"Time":"2026-12-04T01:47:08.9610952+03:00","Action":"output","Package":"complex/internal/transport","Test":"TestProtocol","Output":"--- PASS: TestProtocol (0.02s)\n"}
+{"Time":"2026-12-04T01:47:08.9610952+03:00","Action":"pass","Package":"complex/internal/transport","Test":"TestProtocol","Elapsed":0.02}
+{"Time":"2026-12-04T01:47:08.9610952+03:00","Action":"run","Package":"complex/internal/transport","Test":"TestBoundsCancellation"}
+{"Time":"2026-12-04T01:47:08.9610952+03:00","Action":"output","Package":"complex/internal/transport","Test":"TestBoundsCancellation","Output":"=== RUN   TestBoundsCancellation\n"}
+{"Time":"2026-12-04T01:47:08.9703367+03:00","Action":"output","Package":"complex/internal/transport","Test":"TestBoundsCancellation","Output":"--- PASS: TestBoundsCancellation (0.01s)\n"}
+{"Time":"2026-12-04T01:47:08.9703367+03:00","Action":"pass","Package":"complex/internal/transport","Test":"TestBoundsCancellation","Elapsed":0.01}
+{"Time":"2026-12-04T01:47:08.9703367+03:00","Action":"run","Package":"complex/internal/transport","Test":"TestTokenFile"}
+{"Time":"2026-12-04T01:47:08.9703367+03:00","Action":"output","Package":"complex/internal/transport","Test":"TestTokenFile","Output":"=== RUN   TestTokenFile\n"}
+{"Time":"2026-12-04T01:47:08.997201+03:00","Action":"output","Package":"complex/internal/transport","Test":"TestTokenFile","Output":"--- PASS: TestTokenFile (0.03s)\n"}
+{"Time":"2026-12-04T01:47:08.9982021+03:00","Action":"pass","Package":"complex/internal/transport","Test":"TestTokenFile","Elapsed":0.03}
+{"Time":"2026-12-04T01:47:08.9982021+03:00","Action":"output","Package":"complex/internal/transport","Output":"PASS\n"}
+{"Time":"2026-12-04T01:47:09.0012038+03:00","Action":"output","Package":"complex/internal/transport","Output":"ok  \tcomplex/internal/transport\t2.179s\n"}
+{"Time":"2026-12-04T01:47:09.0012038+03:00","Action":"pass","Package":"complex/internal/transport","Elapsed":2.179}
+{"Time":"2026-12-04T01:47:09.0022036+03:00","Action":"run","Package":"complex/internal/ui","Test":"TestSections"}
+{"Time":"2026-12-04T01:47:09.0022036+03:00","Action":"output","Package":"complex/internal/ui","Test":"TestSections","Output":"=== RUN   TestSections\n"}
+{"Time":"2026-12-04T01:47:09.0022036+03:00","Action":"output","Package":"complex/internal/ui","Test":"TestSections","Output":"--- PASS: TestSections (0.00s)\n"}
+{"Time":"2026-12-04T01:47:09.0022036+03:00","Action":"pass","Package":"complex/internal/ui","Test":"TestSections","Elapsed":0}
+{"Time":"2026-12-04T01:47:09.0022036+03:00","Action":"run","Package":"complex/internal/ui","Test":"TestEveryFeatureHasPresentation"}
+{"Time":"2026-12-04T01:47:09.0022036+03:00","Action":"output","Package":"complex/internal/ui","Test":"TestEveryFeatureHasPresentation","Output":"=== RUN   TestEveryFeatureHasPresentation\n"}
+{"Time":"2026-12-04T01:47:09.0182012+03:00","Action":"output","Package":"complex/internal/ui","Test":"TestEveryFeatureHasPresentation","Output":"--- PASS: TestEveryFeatureHasPresentation (0.02s)\n"}
+{"Time":"2026-12-04T01:47:09.0182012+03:00","Action":"pass","Package":"complex/internal/ui","Test":"TestEveryFeatureHasPresentation","Elapsed":0.02}
+{"Time":"2026-12-04T01:47:09.0182012+03:00","Action":"run","Package":"complex/internal/ui","Test":"TestFormsAndGroupedTargets"}
+{"Time":"2026-12-04T01:47:09.0182012+03:00","Action":"output","Package":"complex/internal/ui","Test":"TestFormsAndGroupedTargets","Output":"=== RUN   TestFormsAndGroupedTargets\n"}
+{"Time":"2026-12-04T01:47:09.0202029+03:00","Action":"output","Package":"complex/internal/ui","Test":"TestFormsAndGroupedTargets","Output":"--- PASS: TestFormsAndGroupedTargets (0.00s)\n"}
+{"Time":"2026-12-04T01:47:09.0202029+03:00","Action":"pass","Package":"complex/internal/ui","Test":"TestFormsAndGroupedTargets","Elapsed":0}
+{"Time":"2026-12-04T01:47:09.0202029+03:00","Action":"run","Package":"complex/internal/ui","Test":"TestResultsUnicodeEmptyAndIndependentState"}
+{"Time":"2026-12-04T01:47:09.0202029+03:00","Action":"output","Package":"complex/internal/ui","Test":"TestResultsUnicodeEmptyAndIndependentState","Output":"=== RUN   TestResultsUnicodeEmptyAndIndependentState\n"}
+{"Time":"2026-12-04T01:47:09.2552031+03:00","Action":"output","Package":"complex/internal/client","Test":"TestRegistryPersistenceDiscovery","Output":"--- PASS: TestRegistryPersistenceDiscovery (0.40s)\n"}
+{"Time":"2026-12-04T01:47:09.2552031+03:00","Action":"pass","Package":"complex/internal/client","Test":"TestRegistryPersistenceDiscovery","Elapsed":0.4}
+{"Time":"2026-12-04T01:47:09.2552031+03:00","Action":"output","Package":"complex/internal/client","Output":"PASS\n"}
+{"Time":"2026-12-04T01:47:09.2582033+03:00","Action":"output","Package":"complex/internal/client","Output":"ok  \tcomplex/internal/client\t2.435s\n"}
+{"Time":"2026-12-04T01:47:09.2582033+03:00","Action":"pass","Package":"complex/internal/client","Elapsed":2.436}
+{"Time":"2026-12-04T01:47:09.3022031+03:00","Action":"output","Package":"complex/internal/ui","Test":"TestResultsUnicodeEmptyAndIndependentState","Output":"--- PASS: TestResultsUnicodeEmptyAndIndependentState (0.28s)\n"}
+{"Time":"2026-12-04T01:47:09.3022031+03:00","Action":"pass","Package":"complex/internal/ui","Test":"TestResultsUnicodeEmptyAndIndependentState","Elapsed":0.28}
+{"Time":"2026-12-04T01:47:09.3022031+03:00","Action":"run","Package":"complex/internal/ui","Test":"TestFileHierarchy"}
+{"Time":"2026-12-04T01:47:09.3022031+03:00","Action":"output","Package":"complex/internal/ui","Test":"TestFileHierarchy","Output":"=== RUN   TestFileHierarchy\n"}
+{"Time":"2026-12-04T01:47:09.3022031+03:00","Action":"output","Package":"complex/internal/ui","Test":"TestFileHierarchy","Output":"--- PASS: TestFileHierarchy (0.00s)\n"}
+{"Time":"2026-12-04T01:47:09.3032012+03:00","Action":"pass","Package":"complex/internal/ui","Test":"TestFileHierarchy","Elapsed":0}
+{"Time":"2026-12-04T01:47:09.3032012+03:00","Action":"output","Package":"complex/internal/ui","Output":"PASS\n"}
+{"Time":"2026-12-04T01:47:09.3052016+03:00","Action":"output","Package":"complex/internal/ui","Output":"ok  \tcomplex/internal/ui\t2.125s\n"}
+{"Time":"2026-12-04T01:47:09.3052016+03:00","Action":"pass","Package":"complex/internal/ui","Elapsed":2.125}
+{"Time":"2026-12-04T01:47:17.9408292+03:00","Action":"run","Package":"complex/tests/integration","Test":"TestSeparateProcesses/F18"}
+{"Time":"2026-12-04T01:47:17.9408292+03:00","Action":"output","Package":"complex/tests/integration","Test":"TestSeparateProcesses/F18","Output":"=== RUN   TestSeparateProcesses/F18\n"}
+{"Time":"2026-12-04T01:47:17.9508268+03:00","Action":"output","Package":"complex/tests/integration","Test":"TestSeparateProcesses/F18","Output":"--- PASS: TestSeparateProcesses/F18 (0.01s)\n"}
+{"Time":"2026-12-04T01:47:17.9508268+03:00","Action":"pass","Package":"complex/tests/integration","Test":"TestSeparateProcesses/F18","Elapsed":0.01}
+{"Time":"2026-12-04T01:47:17.9508268+03:00","Action":"run","Package":"complex/tests/integration","Test":"TestSeparateProcesses/F16"}
+{"Time":"2026-12-04T01:47:17.9508268+03:00","Action":"output","Package":"complex/tests/integration","Test":"TestSeparateProcesses/F16","Output":"=== RUN   TestSeparateProcesses/F16\n"}
+{"Time":"2026-12-04T01:47:17.9518271+03:00","Action":"output","Package":"complex/tests/integration","Test":"TestSeparateProcesses/F16","Output":"--- PASS: TestSeparateProcesses/F16 (0.00s)\n"}
+{"Time":"2026-12-04T01:47:17.9518271+03:00","Action":"pass","Package":"complex/tests/integration","Test":"TestSeparateProcesses/F16","Elapsed":0}
+{"Time":"2026-12-04T01:47:17.9518271+03:00","Action":"run","Package":"complex/tests/integration","Test":"TestSeparateProcesses/F17"}
+{"Time":"2026-12-04T01:47:17.9518271+03:00","Action":"output","Package":"complex/tests/integration","Test":"TestSeparateProcesses/F17","Output":"=== RUN   TestSeparateProcesses/F17\n"}
+{"Time":"2026-12-04T01:47:17.9548298+03:00","Action":"output","Package":"complex/tests/integration","Test":"TestSeparateProcesses/F17","Output":"--- PASS: TestSeparateProcesses/F17 (0.00s)\n"}
+{"Time":"2026-12-04T01:47:17.9548298+03:00","Action":"pass","Package":"complex/tests/integration","Test":"TestSeparateProcesses/F17","Elapsed":0}
+{"Time":"2026-12-04T01:47:17.9828274+03:00","Action":"run","Package":"complex/tests/integration","Test":"TestSeparateProcesses/TLSProcessFlags"}
+{"Time":"2026-12-04T01:47:17.9828274+03:00","Action":"output","Package":"complex/tests/integration","Test":"TestSeparateProcesses/TLSProcessFlags","Output":"=== RUN   TestSeparateProcesses/TLSProcessFlags\n"}
+{"Time":"2026-12-04T01:47:20.9964885+03:00","Action":"output","Package":"complex/tests/integration","Test":"TestSeparateProcesses/TLSProcessFlags","Output":"--- PASS: TestSeparateProcesses/TLSProcessFlags (3.01s)\n"}
+{"Time":"2026-12-04T01:47:20.9964885+03:00","Action":"pass","Package":"complex/tests/integration","Test":"TestSeparateProcesses/TLSProcessFlags","Elapsed":3.01}
+{"Time":"2026-12-04T01:47:21.0164869+03:00","Action":"output","Package":"complex/tests/integration","Test":"TestSeparateProcesses","Output":"--- PASS: TestSeparateProcesses (12.20s)\n"}
+{"Time":"2026-12-04T01:47:21.0164869+03:00","Action":"pass","Package":"complex/tests/integration","Test":"TestSeparateProcesses","Elapsed":12.2}
+{"Time":"2026-12-04T01:47:21.0164869+03:00","Action":"output","Package":"complex/tests/integration","Output":"PASS\n"}
+{"Time":"2026-12-04T01:47:21.0184857+03:00","Action":"output","Package":"complex/tests/integration","Output":"ok  \tcomplex/tests/integration\t13.837s\n"}
+{"Time":"2026-12-04T01:47:21.0184857+03:00","Action":"pass","Package":"complex/tests/integration","Elapsed":13.837}

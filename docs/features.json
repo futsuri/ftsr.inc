@@ -27,7 +27,7 @@
     "verified_scope": "Контроллер/данные состояния и модель представления, без управления окнами",
     "ui_status": "not_verified_interactive",
     "test_report": "docs/evidence/tests.jsonl",
-    "build_id": "e9822ec7dd8e1473",
+    "build_id": "339dd84854a8dcdd",
     "two_vm_status": "not_run"
   },
   {
@@ -58,7 +58,7 @@
     "verified_scope": "Контроллер/данные состояния и модель представления, без управления окнами",
     "ui_status": "not_verified_interactive",
     "test_report": "docs/evidence/tests.jsonl",
-    "build_id": "e9822ec7dd8e1473",
+    "build_id": "339dd84854a8dcdd",
     "two_vm_status": "not_run"
   },
   {
@@ -89,7 +89,7 @@
     "verified_scope": "Контроллер/данные состояния и модель представления, без управления окнами",
     "ui_status": "not_verified_interactive",
     "test_report": "docs/evidence/tests.jsonl",
-    "build_id": "e9822ec7dd8e1473",
+    "build_id": "339dd84854a8dcdd",
     "two_vm_status": "not_run"
   },
   {
@@ -120,7 +120,7 @@
     "verified_scope": "Контроллер/данные состояния и модель представления, без управления окнами",
     "ui_status": "not_verified_interactive",
     "test_report": "docs/evidence/tests.jsonl",
-    "build_id": "e9822ec7dd8e1473",
+    "build_id": "339dd84854a8dcdd",
     "two_vm_status": "not_run"
   },
   {
@@ -151,7 +151,7 @@
     "verified_scope": "Контроллер/данные состояния и модель представления, без управления окнами",
     "ui_status": "not_verified_interactive",
     "test_report": "docs/evidence/tests.jsonl",
-    "build_id": "e9822ec7dd8e1473",
+    "build_id": "339dd84854a8dcdd",
     "two_vm_status": "not_run"
   },
   {
@@ -182,7 +182,7 @@
     "verified_scope": "Контроллер/данные состояния и модель представления, без управления окнами",
     "ui_status": "not_verified_interactive",
     "test_report": "docs/evidence/tests.jsonl",
-    "build_id": "e9822ec7dd8e1473",
+    "build_id": "339dd84854a8dcdd",
     "two_vm_status": "not_run"
   },
   {
@@ -213,7 +213,7 @@
     "verified_scope": "Контроллер/данные состояния и модель представления, без управления окнами",
     "ui_status": "not_verified_interactive",
     "test_report": "docs/evidence/tests.jsonl",
-    "build_id": "e9822ec7dd8e1473",
+    "build_id": "339dd84854a8dcdd",
     "two_vm_status": "not_run"
   },
   {
@@ -244,7 +244,7 @@
     "verified_scope": "Контроллер/данные состояния и модель представления, без управления окнами",
     "ui_status": "not_verified_interactive",
     "test_report": "docs/evidence/tests.jsonl",
-    "build_id": "e9822ec7dd8e1473",
+    "build_id": "339dd84854a8dcdd",
     "two_vm_status": "not_run"
   },
   {
@@ -276,7 +276,7 @@
     "verified_scope": "Контроллер/данные состояния и модель представления, без управления окнами",
     "ui_status": "not_verified_interactive",
     "test_report": "docs/evidence/tests.jsonl",
-    "build_id": "e9822ec7dd8e1473",
+    "build_id": "339dd84854a8dcdd",
     "two_vm_status": "not_run"
   },
   {
@@ -307,7 +307,7 @@
     "verified_scope": "Контроллер/данные состояния и модель представления, без управления окнами",
     "ui_status": "not_verified_interactive",
     "test_report": "docs/evidence/tests.jsonl",
-    "build_id": "e9822ec7dd8e1473",
+    "build_id": "339dd84854a8dcdd",
     "two_vm_status": "not_run"
   },
   {
@@ -338,7 +338,7 @@
     "verified_scope": "Контроллер/данные состояния и модель представления, без управления окнами",
     "ui_status": "not_verified_interactive",
     "test_report": "docs/evidence/tests.jsonl",
-    "build_id": "e9822ec7dd8e1473",
+    "build_id": "339dd84854a8dcdd",
     "two_vm_status": "not_run"
   },
   {
@@ -370,7 +370,7 @@
     "verified_scope": "Контроллер/данные состояния и модель представления, без управления окнами",
     "ui_status": "not_verified_interactive",
     "test_report": "docs/evidence/tests.jsonl",
-    "build_id": "e9822ec7dd8e1473",
+    "build_id": "339dd84854a8dcdd",
     "two_vm_status": "not_run"
   },
   {
@@ -401,7 +401,7 @@
     "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
     "ui_status": "not_verified_interactive",
     "test_report": "docs/evidence/tests.jsonl",
-    "build_id": "e9822ec7dd8e1473",
+    "build_id": "339dd84854a8dcdd",
     "two_vm_status": "not_run"
   },
   {
@@ -431,7 +431,7 @@
     "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
     "ui_status": "not_verified_interactive",
     "test_report": "docs/evidence/tests.jsonl",
-    "build_id": "e9822ec7dd8e1473",
+    "build_id": "339dd84854a8dcdd",
     "two_vm_status": "not_run"
   },
   {
@@ -446,22 +446,24 @@
     "implementation": "internal/model/resources.go",
     "tests": [
       "internal/ui/presentation_test.go",
-      "internal/model/resources_test.go"
+      "internal/model/resources_test.go",
+      "internal/sandbox/junction_windows_test.go"
     ],
     "status": "implemented",
     "evidence": "docs/evidence/validation.json",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены. TestSymlinkBoundary skipped: нет права создания symlink; junction/reparse динамически не проверены.",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены. TestSymlinkBoundary skipped: нет права создания symlink; Настоящий junction/reparse проверен; отдельный symlink остаётся skipped.",
     "differs_from_original": true,
     "two_vm": false,
     "proof_tests": [
       "complex/internal/model/TestResourceFeatures/F03",
-      "complex/internal/ui/TestEveryFeatureHasPresentation"
+      "complex/internal/ui/TestEveryFeatureHasPresentation",
+      "complex/internal/sandbox/TestJunctionBoundary"
     ],
     "backend_status": "verified_local",
-    "verified_scope": "Модель/API: синтетические байты, обычные пути, traversal, конфликты; без динамической проверки symlink/junction и реального окна",
+    "verified_scope": "Синтетические байты/API, обычные пути, traversal, конфликты и настоящий junction; без создания привилегированного symlink и проверки окна",
     "ui_status": "not_verified_interactive",
     "test_report": "docs/evidence/tests.jsonl",
-    "build_id": "e9822ec7dd8e1473",
+    "build_id": "339dd84854a8dcdd",
     "two_vm_status": "not_run"
   },
   {
@@ -491,7 +493,7 @@
     "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
     "ui_status": "not_verified_interactive",
     "test_report": "docs/evidence/tests.jsonl",
-    "build_id": "e9822ec7dd8e1473",
+    "build_id": "339dd84854a8dcdd",
     "two_vm_status": "not_run"
   },
   {
@@ -522,7 +524,7 @@
     "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
     "ui_status": "not_verified_interactive",
     "test_report": "docs/evidence/tests.jsonl",
-    "build_id": "e9822ec7dd8e1473",
+    "build_id": "339dd84854a8dcdd",
     "two_vm_status": "not_run"
   },
   {
@@ -552,7 +554,7 @@
     "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
     "ui_status": "not_verified_interactive",
     "test_report": "docs/evidence/tests.jsonl",
-    "build_id": "e9822ec7dd8e1473",
+    "build_id": "339dd84854a8dcdd",
     "two_vm_status": "not_run"
   },
   {
@@ -582,7 +584,7 @@
     "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
     "ui_status": "not_verified_interactive",
     "test_report": "docs/evidence/tests.jsonl",
-    "build_id": "e9822ec7dd8e1473",
+    "build_id": "339dd84854a8dcdd",
     "two_vm_status": "not_run"
   },
   {
@@ -612,7 +614,7 @@
     "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
     "ui_status": "not_verified_interactive",
     "test_report": "docs/evidence/tests.jsonl",
-    "build_id": "e9822ec7dd8e1473",
+    "build_id": "339dd84854a8dcdd",
     "two_vm_status": "not_run"
   },
   {
@@ -643,7 +645,7 @@
     "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
     "ui_status": "not_verified_interactive",
     "test_report": "docs/evidence/tests.jsonl",
-    "build_id": "e9822ec7dd8e1473",
+    "build_id": "339dd84854a8dcdd",
     "two_vm_status": "not_run"
   },
   {
@@ -674,7 +676,7 @@
     "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
     "ui_status": "not_verified_interactive",
     "test_report": "docs/evidence/tests.jsonl",
-    "build_id": "e9822ec7dd8e1473",
+    "build_id": "339dd84854a8dcdd",
     "two_vm_status": "not_run"
   },
   {
@@ -705,7 +707,7 @@
     "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
     "ui_status": "not_verified_interactive",
     "test_report": "docs/evidence/tests.jsonl",
-    "build_id": "e9822ec7dd8e1473",
+    "build_id": "339dd84854a8dcdd",
     "two_vm_status": "not_run"
   },
   {
@@ -736,7 +738,7 @@
     "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
     "ui_status": "not_verified_interactive",
     "test_report": "docs/evidence/tests.jsonl",
-    "build_id": "e9822ec7dd8e1473",
+    "build_id": "339dd84854a8dcdd",
     "two_vm_status": "not_run"
   },
   {
@@ -767,7 +769,7 @@
     "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
     "ui_status": "not_verified_interactive",
     "test_report": "docs/evidence/tests.jsonl",
-    "build_id": "e9822ec7dd8e1473",
+    "build_id": "339dd84854a8dcdd",
     "two_vm_status": "not_run"
   },
   {
@@ -798,7 +800,7 @@
     "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
     "ui_status": "not_verified_interactive",
     "test_report": "docs/evidence/tests.jsonl",
-    "build_id": "e9822ec7dd8e1473",
+    "build_id": "339dd84854a8dcdd",
     "two_vm_status": "not_run"
   },
   {
@@ -829,7 +831,7 @@
     "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
     "ui_status": "not_verified_interactive",
     "test_report": "docs/evidence/tests.jsonl",
-    "build_id": "e9822ec7dd8e1473",
+    "build_id": "339dd84854a8dcdd",
     "two_vm_status": "not_run"
   },
   {
@@ -862,7 +864,7 @@
     "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
     "ui_status": "not_verified_interactive",
     "test_report": "docs/evidence/tests.jsonl",
-    "build_id": "e9822ec7dd8e1473",
+    "build_id": "339dd84854a8dcdd",
     "two_vm_status": "not_run"
   },
   {
@@ -894,7 +896,7 @@
     "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
     "ui_status": "not_verified_interactive",
     "test_report": "docs/evidence/tests.jsonl",
-    "build_id": "e9822ec7dd8e1473",
+    "build_id": "339dd84854a8dcdd",
     "two_vm_status": "not_run"
   },
   {
@@ -909,22 +911,24 @@
     "implementation": "internal/model/resources.go",
     "tests": [
       "internal/ui/presentation_test.go",
-      "internal/model/resources_test.go"
+      "internal/model/resources_test.go",
+      "internal/sandbox/junction_windows_test.go"
     ],
     "status": "implemented",
     "evidence": "docs/evidence/validation.json",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены. TestSymlinkBoundary skipped: нет права создания symlink; junction/reparse динамически не проверены.",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены. TestSymlinkBoundary skipped: нет права создания symlink; Настоящий junction/reparse проверен; отдельный symlink остаётся skipped.",
     "differs_from_original": true,
     "two_vm": false,
     "proof_tests": [
       "complex/internal/model/TestResourceFeatures/F19",
-      "complex/internal/ui/TestEveryFeatureHasPresentation"
+      "complex/internal/ui/TestEveryFeatureHasPresentation",
+      "complex/internal/sandbox/TestJunctionBoundary"
     ],
     "backend_status": "verified_local",
-    "verified_scope": "Модель/API: синтетические байты, обычные пути, traversal, конфликты; без динамической проверки symlink/junction и реального окна",
+    "verified_scope": "Синтетические байты/API, обычные пути, traversal, конфликты и настоящий junction; без создания привилегированного symlink и проверки окна",
     "ui_status": "not_verified_interactive",
     "test_report": "docs/evidence/tests.jsonl",
-    "build_id": "e9822ec7dd8e1473",
+    "build_id": "339dd84854a8dcdd",
     "two_vm_status": "not_run"
   },
   {
@@ -939,22 +943,26 @@
     "implementation": "internal/model/resources.go",
     "tests": [
       "internal/ui/presentation_test.go",
-      "internal/model/resources_test.go"
+      "internal/model/resources_test.go",
+      "internal/sandbox/junction_windows_test.go",
+      "internal/sandbox/write_failure_windows_test.go"
     ],
     "status": "implemented",
     "evidence": "docs/evidence/validation.json",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены. TestSymlinkBoundary skipped: нет права создания symlink; junction/reparse динамически не проверены.",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены. TestSymlinkBoundary skipped: нет права создания symlink; Настоящий junction/reparse проверен; отдельный symlink остаётся skipped.",
     "differs_from_original": true,
     "two_vm": true,
     "proof_tests": [
       "complex/internal/model/TestResourceFeatures/F20",
-      "complex/internal/ui/TestEveryFeatureHasPresentation"
+      "complex/internal/ui/TestEveryFeatureHasPresentation",
+      "complex/internal/sandbox/TestJunctionBoundary",
+      "complex/internal/sandbox/TestWriteFailuresCleanup"
     ],
     "backend_status": "verified_local",
-    "verified_scope": "Модель/API: синтетические байты, обычные пути, traversal, конфликты; без динамической проверки symlink/junction и реального окна",
+    "verified_scope": "Синтетические байты/API, обычные пути, traversal, конфликты и настоящий junction; без создания привилегированного symlink и проверки окна",
     "ui_status": "not_verified_interactive",
     "test_report": "docs/evidence/tests.jsonl",
-    "build_id": "e9822ec7dd8e1473",
+    "build_id": "339dd84854a8dcdd",
     "two_vm_status": "not_run"
   },
   {
@@ -969,22 +977,24 @@
     "implementation": "internal/model/resources.go",
     "tests": [
       "internal/ui/presentation_test.go",
-      "internal/model/resources_test.go"
+      "internal/model/resources_test.go",
+      "internal/sandbox/junction_windows_test.go"
     ],
     "status": "implemented",
     "evidence": "docs/evidence/validation.json",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены. TestSymlinkBoundary skipped: нет права создания symlink; junction/reparse динамически не проверены.",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены. TestSymlinkBoundary skipped: нет права создания symlink; Настоящий junction/reparse проверен; отдельный symlink остаётся skipped.",
     "differs_from_original": true,
     "two_vm": false,
     "proof_tests": [
       "complex/internal/model/TestResourceFeatures/F21",
-      "complex/internal/ui/TestEveryFeatureHasPresentation"
+      "complex/internal/ui/TestEveryFeatureHasPresentation",
+      "complex/internal/sandbox/TestJunctionBoundary"
     ],
     "backend_status": "verified_local",
-    "verified_scope": "Модель/API: синтетические байты, обычные пути, traversal, конфликты; без динамической проверки symlink/junction и реального окна",
+    "verified_scope": "Синтетические байты/API, обычные пути, traversal, конфликты и настоящий junction; без создания привилегированного symlink и проверки окна",
     "ui_status": "not_verified_interactive",
     "test_report": "docs/evidence/tests.jsonl",
-    "build_id": "e9822ec7dd8e1473",
+    "build_id": "339dd84854a8dcdd",
     "two_vm_status": "not_run"
   },
   {
@@ -999,22 +1009,24 @@
     "implementation": "internal/model/resources.go",
     "tests": [
       "internal/ui/presentation_test.go",
-      "internal/model/resources_test.go"
+      "internal/model/resources_test.go",
+      "internal/sandbox/junction_windows_test.go"
     ],
     "status": "implemented",
     "evidence": "docs/evidence/validation.json",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены. TestSymlinkBoundary skipped: нет права создания symlink; junction/reparse динамически не проверены.",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены. TestSymlinkBoundary skipped: нет права создания symlink; Настоящий junction/reparse проверен; отдельный symlink остаётся skipped.",
     "differs_from_original": true,
     "two_vm": false,
     "proof_tests": [
       "complex/internal/model/TestResourceFeatures/F22",
-      "complex/internal/ui/TestEveryFeatureHasPresentation"
+      "complex/internal/ui/TestEveryFeatureHasPresentation",
+      "complex/internal/sandbox/TestJunctionBoundary"
     ],
     "backend_status": "verified_local",
-    "verified_scope": "Модель/API: синтетические байты, обычные пути, traversal, конфликты; без динамической проверки symlink/junction и реального окна",
+    "verified_scope": "Синтетические байты/API, обычные пути, traversal, конфликты и настоящий junction; без создания привилегированного symlink и проверки окна",
     "ui_status": "not_verified_interactive",
     "test_report": "docs/evidence/tests.jsonl",
-    "build_id": "e9822ec7dd8e1473",
+    "build_id": "339dd84854a8dcdd",
     "two_vm_status": "not_run"
   },
   {
@@ -1029,22 +1041,24 @@
     "implementation": "internal/model/resources.go",
     "tests": [
       "internal/ui/presentation_test.go",
-      "internal/model/resources_test.go"
+      "internal/model/resources_test.go",
+      "internal/sandbox/junction_windows_test.go"
     ],
     "status": "implemented",
     "evidence": "docs/evidence/validation.json",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены. TestSymlinkBoundary skipped: нет права создания symlink; junction/reparse динамически не проверены.",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены. TestSymlinkBoundary skipped: нет права создания symlink; Настоящий junction/reparse проверен; отдельный symlink остаётся skipped.",
     "differs_from_original": true,
     "two_vm": false,
     "proof_tests": [
       "complex/internal/model/TestResourceFeatures/F23",
-      "complex/internal/ui/TestEveryFeatureHasPresentation"
+      "complex/internal/ui/TestEveryFeatureHasPresentation",
+      "complex/internal/sandbox/TestJunctionBoundary"
     ],
     "backend_status": "verified_local",
-    "verified_scope": "Модель/API: синтетические байты, обычные пути, traversal, конфликты; без динамической проверки symlink/junction и реального окна",
+    "verified_scope": "Синтетические байты/API, обычные пути, traversal, конфликты и настоящий junction; без создания привилегированного symlink и проверки окна",
     "ui_status": "not_verified_interactive",
     "test_report": "docs/evidence/tests.jsonl",
-    "build_id": "e9822ec7dd8e1473",
+    "build_id": "339dd84854a8dcdd",
     "two_vm_status": "not_run"
   },
   {
@@ -1075,7 +1089,7 @@
     "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
     "ui_status": "not_verified_interactive",
     "test_report": "docs/evidence/tests.jsonl",
-    "build_id": "e9822ec7dd8e1473",
+    "build_id": "339dd84854a8dcdd",
     "two_vm_status": "not_run"
   },
   {
@@ -1106,7 +1120,7 @@
     "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
     "ui_status": "not_verified_interactive",
     "test_report": "docs/evidence/tests.jsonl",
-    "build_id": "e9822ec7dd8e1473",
+    "build_id": "339dd84854a8dcdd",
     "two_vm_status": "not_run"
   },
   {
@@ -1137,7 +1151,7 @@
     "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
     "ui_status": "not_verified_interactive",
     "test_report": "docs/evidence/tests.jsonl",
-    "build_id": "e9822ec7dd8e1473",
+    "build_id": "339dd84854a8dcdd",
     "two_vm_status": "not_run"
   },
   {
@@ -1168,7 +1182,7 @@
     "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
     "ui_status": "not_verified_interactive",
     "test_report": "docs/evidence/tests.jsonl",
-    "build_id": "e9822ec7dd8e1473",
+    "build_id": "339dd84854a8dcdd",
     "two_vm_status": "not_run"
   },
   {
@@ -1200,7 +1214,7 @@
     "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
     "ui_status": "not_verified_interactive",
     "test_report": "docs/evidence/tests.jsonl",
-    "build_id": "e9822ec7dd8e1473",
+    "build_id": "339dd84854a8dcdd",
     "two_vm_status": "not_run"
   },
   {
@@ -1231,7 +1245,7 @@
     "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
     "ui_status": "not_verified_interactive",
     "test_report": "docs/evidence/tests.jsonl",
-    "build_id": "e9822ec7dd8e1473",
+    "build_id": "339dd84854a8dcdd",
     "two_vm_status": "not_run"
   },
   {
@@ -1261,7 +1275,7 @@
     "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
     "ui_status": "not_verified_interactive",
     "test_report": "docs/evidence/tests.jsonl",
-    "build_id": "e9822ec7dd8e1473",
+    "build_id": "339dd84854a8dcdd",
     "two_vm_status": "not_run"
   },
   {
@@ -1292,7 +1306,7 @@
     "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
     "ui_status": "not_verified_interactive",
     "test_report": "docs/evidence/tests.jsonl",
-    "build_id": "e9822ec7dd8e1473",
+    "build_id": "339dd84854a8dcdd",
     "two_vm_status": "not_run"
   },
   {
@@ -1323,7 +1337,7 @@
     "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
     "ui_status": "not_verified_interactive",
     "test_report": "docs/evidence/tests.jsonl",
-    "build_id": "e9822ec7dd8e1473",
+    "build_id": "339dd84854a8dcdd",
     "two_vm_status": "not_run"
   },
   {
@@ -1354,7 +1368,7 @@
     "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
     "ui_status": "not_verified_interactive",
     "test_report": "docs/evidence/tests.jsonl",
-    "build_id": "e9822ec7dd8e1473",
+    "build_id": "339dd84854a8dcdd",
     "two_vm_status": "not_run"
   },
   {
@@ -1385,7 +1399,7 @@
     "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
     "ui_status": "not_verified_interactive",
     "test_report": "docs/evidence/tests.jsonl",
-    "build_id": "e9822ec7dd8e1473",
+    "build_id": "339dd84854a8dcdd",
     "two_vm_status": "not_run"
   },
   {
@@ -1416,7 +1430,7 @@
     "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
     "ui_status": "not_verified_interactive",
     "test_report": "docs/evidence/tests.jsonl",
-    "build_id": "e9822ec7dd8e1473",
+    "build_id": "339dd84854a8dcdd",
     "two_vm_status": "not_run"
   },
   {
@@ -1447,7 +1461,7 @@
     "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
     "ui_status": "not_verified_interactive",
     "test_report": "docs/evidence/tests.jsonl",
-    "build_id": "e9822ec7dd8e1473",
+    "build_id": "339dd84854a8dcdd",
     "two_vm_status": "not_run"
   },
   {
@@ -1478,7 +1492,7 @@
     "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
     "ui_status": "not_verified_interactive",
     "test_report": "docs/evidence/tests.jsonl",
-    "build_id": "e9822ec7dd8e1473",
+    "build_id": "339dd84854a8dcdd",
     "two_vm_status": "not_run"
   },
   {
@@ -1509,7 +1523,7 @@
     "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
     "ui_status": "not_verified_interactive",
     "test_report": "docs/evidence/tests.jsonl",
-    "build_id": "e9822ec7dd8e1473",
+    "build_id": "339dd84854a8dcdd",
     "two_vm_status": "not_run"
   },
   {
@@ -1540,7 +1554,7 @@
     "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
     "ui_status": "not_verified_interactive",
     "test_report": "docs/evidence/tests.jsonl",
-    "build_id": "e9822ec7dd8e1473",
+    "build_id": "339dd84854a8dcdd",
     "two_vm_status": "not_run"
   },
   {
@@ -1571,7 +1585,7 @@
     "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
     "ui_status": "not_verified_interactive",
     "test_report": "docs/evidence/tests.jsonl",
-    "build_id": "e9822ec7dd8e1473",
+    "build_id": "339dd84854a8dcdd",
     "two_vm_status": "not_run"
   },
   {
@@ -1586,22 +1600,26 @@
     "implementation": "internal/model/resources.go",
     "tests": [
       "internal/ui/presentation_test.go",
-      "internal/model/resources_test.go"
+      "internal/model/resources_test.go",
+      "internal/sandbox/junction_windows_test.go",
+      "internal/sandbox/write_failure_windows_test.go"
     ],
     "status": "implemented",
     "evidence": "docs/evidence/validation.json",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены. TestSymlinkBoundary skipped: нет права создания symlink; junction/reparse динамически не проверены.",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. Интерактивная GUI-приёмка и буквальная эквивалентность не подтверждены. TestSymlinkBoundary skipped: нет права создания symlink; Настоящий junction/reparse проверен; отдельный symlink остаётся skipped.",
     "differs_from_original": true,
     "two_vm": true,
     "proof_tests": [
       "complex/internal/model/TestResourceFeatures/A01",
-      "complex/internal/ui/TestEveryFeatureHasPresentation"
+      "complex/internal/ui/TestEveryFeatureHasPresentation",
+      "complex/internal/sandbox/TestJunctionBoundary",
+      "complex/internal/sandbox/TestWriteFailuresCleanup"
     ],
     "backend_status": "verified_local",
-    "verified_scope": "Модель/API: синтетические байты, обычные пути, traversal, конфликты; без динамической проверки symlink/junction и реального окна",
+    "verified_scope": "Синтетические байты/API, обычные пути, traversal, конфликты и настоящий junction; без создания привилегированного symlink и проверки окна",
     "ui_status": "not_verified_interactive",
     "test_report": "docs/evidence/tests.jsonl",
-    "build_id": "e9822ec7dd8e1473",
+    "build_id": "339dd84854a8dcdd",
     "two_vm_status": "not_run"
   },
   {
@@ -1632,7 +1650,7 @@
     "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
     "ui_status": "not_verified_interactive",
     "test_report": "docs/evidence/tests.jsonl",
-    "build_id": "e9822ec7dd8e1473",
+    "build_id": "339dd84854a8dcdd",
     "two_vm_status": "not_run"
   },
   {
@@ -1663,7 +1681,7 @@
     "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
     "ui_status": "not_verified_interactive",
     "test_report": "docs/evidence/tests.jsonl",
-    "build_id": "e9822ec7dd8e1473",
+    "build_id": "339dd84854a8dcdd",
     "two_vm_status": "not_run"
   },
   {
@@ -1694,7 +1712,7 @@
     "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
     "ui_status": "not_verified_interactive",
     "test_report": "docs/evidence/tests.jsonl",
-    "build_id": "e9822ec7dd8e1473",
+    "build_id": "339dd84854a8dcdd",
     "two_vm_status": "not_run"
   },
   {
@@ -1725,7 +1743,7 @@
     "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
     "ui_status": "not_verified_interactive",
     "test_report": "docs/evidence/tests.jsonl",
-    "build_id": "e9822ec7dd8e1473",
+    "build_id": "339dd84854a8dcdd",
     "two_vm_status": "not_run"
   },
   {
@@ -1756,7 +1774,7 @@
     "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
     "ui_status": "not_verified_interactive",
     "test_report": "docs/evidence/tests.jsonl",
-    "build_id": "e9822ec7dd8e1473",
+    "build_id": "339dd84854a8dcdd",
     "two_vm_status": "not_run"
   },
   {
@@ -1787,7 +1805,7 @@
     "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
     "ui_status": "not_verified_interactive",
     "test_report": "docs/evidence/tests.jsonl",
-    "build_id": "e9822ec7dd8e1473",
+    "build_id": "339dd84854a8dcdd",
     "two_vm_status": "not_run"
   },
   {
@@ -1818,7 +1836,7 @@
     "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
     "ui_status": "not_verified_interactive",
     "test_report": "docs/evidence/tests.jsonl",
-    "build_id": "e9822ec7dd8e1473",
+    "build_id": "339dd84854a8dcdd",
     "two_vm_status": "not_run"
   },
   {
@@ -1849,7 +1867,7 @@
     "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
     "ui_status": "not_verified_interactive",
     "test_report": "docs/evidence/tests.jsonl",
-    "build_id": "e9822ec7dd8e1473",
+    "build_id": "339dd84854a8dcdd",
     "two_vm_status": "not_run"
   },
   {
@@ -1880,7 +1898,7 @@
     "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
     "ui_status": "not_verified_interactive",
     "test_report": "docs/evidence/tests.jsonl",
-    "build_id": "e9822ec7dd8e1473",
+    "build_id": "339dd84854a8dcdd",
     "two_vm_status": "not_run"
   },
   {
@@ -1911,7 +1929,7 @@
     "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
     "ui_status": "not_verified_interactive",
     "test_report": "docs/evidence/tests.jsonl",
-    "build_id": "e9822ec7dd8e1473",
+    "build_id": "339dd84854a8dcdd",
     "two_vm_status": "not_run"
   },
   {
@@ -1942,7 +1960,7 @@
     "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
     "ui_status": "not_verified_interactive",
     "test_report": "docs/evidence/tests.jsonl",
-    "build_id": "e9822ec7dd8e1473",
+    "build_id": "339dd84854a8dcdd",
     "two_vm_status": "not_run"
   },
   {
@@ -1973,7 +1991,7 @@
     "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
     "ui_status": "not_verified_interactive",
     "test_report": "docs/evidence/tests.jsonl",
-    "build_id": "e9822ec7dd8e1473",
+    "build_id": "339dd84854a8dcdd",
     "two_vm_status": "not_run"
   },
   {
@@ -2004,7 +2022,7 @@
     "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
     "ui_status": "not_verified_interactive",
     "test_report": "docs/evidence/tests.jsonl",
-    "build_id": "e9822ec7dd8e1473",
+    "build_id": "339dd84854a8dcdd",
     "two_vm_status": "not_run"
   },
   {
@@ -2034,7 +2052,7 @@
     "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
     "ui_status": "not_verified_interactive",
     "test_report": "docs/evidence/tests.jsonl",
-    "build_id": "e9822ec7dd8e1473",
+    "build_id": "339dd84854a8dcdd",
     "two_vm_status": "not_run"
   },
   {
@@ -2064,7 +2082,7 @@
     "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
     "ui_status": "not_verified_interactive",
     "test_report": "docs/evidence/tests.jsonl",
-    "build_id": "e9822ec7dd8e1473",
+    "build_id": "339dd84854a8dcdd",
     "two_vm_status": "not_run"
   },
   {
@@ -2094,7 +2112,7 @@
     "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
     "ui_status": "not_verified_interactive",
     "test_report": "docs/evidence/tests.jsonl",
-    "build_id": "e9822ec7dd8e1473",
+    "build_id": "339dd84854a8dcdd",
     "two_vm_status": "not_run"
   },
   {
@@ -2125,7 +2143,7 @@
     "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
     "ui_status": "not_verified_interactive",
     "test_report": "docs/evidence/tests.jsonl",
-    "build_id": "e9822ec7dd8e1473",
+    "build_id": "339dd84854a8dcdd",
     "two_vm_status": "not_run"
   },
   {
@@ -2155,7 +2173,7 @@
     "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
     "ui_status": "not_verified_interactive",
     "test_report": "docs/evidence/tests.jsonl",
-    "build_id": "e9822ec7dd8e1473",
+    "build_id": "339dd84854a8dcdd",
     "two_vm_status": "not_run"
   },
   {
@@ -2185,7 +2203,7 @@
     "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
     "ui_status": "not_verified_interactive",
     "test_report": "docs/evidence/tests.jsonl",
-    "build_id": "e9822ec7dd8e1473",
+    "build_id": "339dd84854a8dcdd",
     "two_vm_status": "not_run"
   },
   {
@@ -2215,7 +2233,7 @@
     "verified_scope": "Модель/API в безопасных границах и форма представления, без проверки реального окна",
     "ui_status": "not_verified_interactive",
     "test_report": "docs/evidence/tests.jsonl",
-    "build_id": "e9822ec7dd8e1473",
+    "build_id": "339dd84854a8dcdd",
     "two_vm_status": "not_run"
   }
 ]

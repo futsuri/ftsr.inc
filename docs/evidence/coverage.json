@@ -1,5 +1,5 @@
 {
-  "build_id": "e9822ec7dd8e1473",
+  "build_id": "339dd84854a8dcdd",
   "requirements": 72,
   "modes": {
     "R": 9,
@@ -20,5 +20,7 @@
       "package": "complex/internal/sandbox",
       "test": "TestSymlinkBoundary"
     }
-  ]
+  ],
+  "junction_verified": true,
+  "write_fault_injection_verified": true
 }
