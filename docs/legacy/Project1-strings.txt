@@ -1,0 +1,71 @@
+TCDirectoryOutline *
+Cdiroutl::TCDirectoryOutline
+TCDirectoryOutlineм
+DefaultMonitor0cJ
+TMonitor
+TDefaultMonitor
+TMonitorђђђhњD
+ГиОяяя;Cpu'є
+GetMonitorInfoA
+MonitorFromRect
+MonitorFromWindow
+MonitorFromPoint
+GetMonitorInfo
+GetMonitorInfoA
+GetMonitorInfoW
+EnumDisplayMonitors
+TCustomMemoryStreamH
+TMemoryStreamђђД
+EOutOfMemoryђђђ@iI
+EVariantOutOfMemoryErrorђђђpЮI
+Запускаемый файл
+Directory not empty
+TCDirectoryOutlineђђђ
+hrdir_b.c: FATAL!!! memory has been allocated prior to heap redirector hook!
+No such file or directory
+Memory arena trashed
+Not enough memory
+Invalid memory block address
+No such device
+Attempted to remove current directory
+Not same device
+Cross-device link
+No space left on device
+No such device or address
+Block device required
+Not a directory
+Is a directory
+Directory not empty
+Out of memory in _setargv0
+Could not allocate memory for environment block
+GetCurrentDirectoryA
+SetCurrentDirectoryA
+CreateBrushIndirect
+CreateFontIndirectA
+CreatePenIndirect
+GetDeviceCaps
+@$xp$27Cdiroutl@TCDirectoryOutline
+@Cdiroutl@TCDirectoryOutline@
+@Cdiroutl@TCDirectoryOutline@$bctr$qqrp18Classes@TComponent
+@Cdiroutl@TCDirectoryOutline@APointer
+@Cdiroutl@TCDirectoryOutline@AssignCaseProc$qqrv
+@Cdiroutl@TCDirectoryOutline@BuildOneLevel$qqrl
+@Cdiroutl@TCDirectoryOutline@BuildSubTree$qqrl
+@Cdiroutl@TCDirectoryOutline@BuildTree$qqrv
+@Cdiroutl@TCDirectoryOutline@Change$qqrv
+@Cdiroutl@TCDirectoryOutline@Click$qqrv
+@Cdiroutl@TCDirectoryOutline@CreateWnd$qqrv
+@Cdiroutl@TCDirectoryOutline@CurDir$qv
+@Cdiroutl@TCDirectoryOutline@DriveToInt$qqrc
+@Cdiroutl@TCDirectoryOutline@Expand$qqri
+@Cdiroutl@TCDirectoryOutline@ForceCase$qqrrx17System@AnsiString
+@Cdiroutl@TCDirectoryOutline@GetChildNamed$qqrrx17System@AnsiStringl
+@Cdiroutl@TCDirectoryOutline@InvalidIndex
+@Cdiroutl@TCDirectoryOutline@Loaded$qqrv
+@Cdiroutl@TCDirectoryOutline@RootIndex
+@Cdiroutl@TCDirectoryOutline@SetDirectory$qqr17System@AnsiString
+@Cdiroutl@TCDirectoryOutline@SetDrive$qqrc
+@Cdiroutl@TCDirectoryOutline@SetTextCase$qqr18Cdiroutl@TTextCase
+@Cdiroutl@TCDirectoryOutline@WalkTree$qqrrx17System@AnsiString
+1280 С
+ЦNРфммыыылЧЧмтмыШЩчЬнмммммммтЩЩЩтфщмЧмббц

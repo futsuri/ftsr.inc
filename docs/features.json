@@ -1,0 +1,1250 @@
+[
+  {
+    "id": "N01",
+    "name": "Имя и адрес локального узла",
+    "expected": "R: отображается корректная локальная информация; без передачи личных сведений наружу.",
+    "mode": "R",
+    "source": [
+      "docs/requirements.md",
+      "docs/legacy/Admin-Unit1.cpp.txt"
+    ],
+    "original_evidence": "client_source",
+    "implementation": "",
+    "tests": [],
+    "status": "not_started",
+    "evidence": "",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "differs_from_original": true,
+    "two_vm": false
+  },
+  {
+    "id": "N02",
+    "name": "Широковещательный поиск",
+    "expected": "L: демонстрация обнаружения только зарегистрированных тестовых узлов; повторные ответы не создают дубликаты.",
+    "mode": "L",
+    "source": [
+      "docs/requirements.md",
+      "docs/legacy/Admin-Unit1.cpp.txt"
+    ],
+    "original_evidence": "client_source",
+    "implementation": "",
+    "tests": [],
+    "status": "not_started",
+    "evidence": "",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "differs_from_original": true,
+    "two_vm": false
+  },
+  {
+    "id": "N03",
+    "name": "Поиск по диапазону IPv4",
+    "expected": "L: поиск по синтетическому списку адресов, проверка границ/ошибок; без реального перебора сети.",
+    "mode": "L",
+    "source": [
+      "docs/requirements.md",
+      "docs/legacy/Admin-Unit1.cpp.txt"
+    ],
+    "original_evidence": "client_source",
+    "implementation": "",
+    "tests": [],
+    "status": "not_started",
+    "evidence": "",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "differs_from_original": true,
+    "two_vm": false
+  },
+  {
+    "id": "N04",
+    "name": "Ручное начало, остановка, прогресс поиска",
+    "expected": "R: запуск/отмена, отзывчивый UI, корректное состояние после завершения.",
+    "mode": "R",
+    "source": [
+      "docs/requirements.md",
+      "docs/legacy/Admin-Unit1.cpp.txt"
+    ],
+    "original_evidence": "client_source",
+    "implementation": "",
+    "tests": [],
+    "status": "not_started",
+    "evidence": "",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "differs_from_original": true,
+    "two_vm": false
+  },
+  {
+    "id": "N05",
+    "name": "Периодический поиск",
+    "expected": "L: на локальных тестовых узлах; интервал меняется и опрос останавливается.",
+    "mode": "L",
+    "source": [
+      "docs/requirements.md",
+      "docs/legacy/Admin-Unit1.cpp.txt"
+    ],
+    "original_evidence": "client_source",
+    "implementation": "",
+    "tests": [],
+    "status": "not_started",
+    "evidence": "",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "differs_from_original": true,
+    "two_vm": false
+  },
+  {
+    "id": "N06",
+    "name": "Доступность, появление/потеря станции",
+    "expected": "R: два состояния и переходы при запуске/остановке зарегистрированного экземпляра.",
+    "mode": "R",
+    "source": [
+      "docs/requirements.md",
+      "docs/legacy/Admin-Unit1.cpp.txt"
+    ],
+    "original_evidence": "client_source",
+    "implementation": "",
+    "tests": [],
+    "status": "not_started",
+    "evidence": "",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "differs_from_original": true,
+    "two_vm": false
+  },
+  {
+    "id": "N07",
+    "name": "Имя, адрес, ресурсы, подключения, время отклика",
+    "expected": "R/L: реальные время ответа и доступность, остальные данные по безопасному профилю; единицы и источники видимы.",
+    "mode": "R/L",
+    "source": [
+      "docs/requirements.md",
+      "docs/legacy/Admin-Unit1.cpp.txt"
+    ],
+    "original_evidence": "client_source",
+    "implementation": "",
+    "tests": [],
+    "status": "not_started",
+    "evidence": "",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "differs_from_original": true,
+    "two_vm": false
+  },
+  {
+    "id": "N08",
+    "name": "Уведомление о появлении/потере узла, звуковой сигнал",
+    "expected": "R: журнал, уведомление в UI и отключаемый звук.",
+    "mode": "R",
+    "source": [
+      "docs/requirements.md",
+      "docs/legacy/Admin-Unit1.cpp.txt"
+    ],
+    "original_evidence": "client_source",
+    "implementation": "",
+    "tests": [],
+    "status": "not_started",
+    "evidence": "",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "differs_from_original": true,
+    "two_vm": false
+  },
+  {
+    "id": "N09",
+    "name": "Одиночный и групповой выбор",
+    "expected": "R: выбор тестовых узлов, результаты по каждому; групповые действия не затрагивают ОС.",
+    "mode": "R",
+    "source": [
+      "docs/requirements.md",
+      "docs/legacy/Admin-Unit1.cpp.txt"
+    ],
+    "original_evidence": "client_source",
+    "implementation": "",
+    "tests": [],
+    "status": "not_started",
+    "evidence": "",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "differs_from_original": true,
+    "two_vm": false
+  },
+  {
+    "id": "N10",
+    "name": "Сохранение настроек и списка узлов",
+    "expected": "R: корректное сохранение/повторное чтение; настройки не раскрывают секреты.",
+    "mode": "R",
+    "source": [
+      "docs/requirements.md",
+      "docs/legacy/Admin-Unit1.cpp.txt"
+    ],
+    "original_evidence": "client_source",
+    "implementation": "",
+    "tests": [],
+    "status": "not_started",
+    "evidence": "",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "differs_from_original": true,
+    "two_vm": false
+  },
+  {
+    "id": "N11",
+    "name": "Журнал событий",
+    "expected": "R: время, узел, действие и результат; фильтр/просмотр; корректная запись при перезапуске.",
+    "mode": "R",
+    "source": [
+      "docs/requirements.md",
+      "docs/legacy/Admin-Unit1.cpp.txt"
+    ],
+    "original_evidence": "client_source",
+    "implementation": "",
+    "tests": [],
+    "status": "not_started",
+    "evidence": "",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "differs_from_original": true,
+    "two_vm": false
+  },
+  {
+    "id": "N12",
+    "name": "Подробное окно, статус и обновление сведений",
+    "expected": "R: выбранный узел, актуальность, ошибка, обновление; состояние не смешивается между узлами.",
+    "mode": "R",
+    "source": [
+      "docs/requirements.md",
+      "docs/legacy/Admin-Unit1.cpp.txt"
+    ],
+    "original_evidence": "client_source",
+    "implementation": "",
+    "tests": [],
+    "status": "not_started",
+    "evidence": "",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "differs_from_original": true,
+    "two_vm": false
+  },
+  {
+    "id": "F01",
+    "name": "Перечень общих ресурсов",
+    "expected": "L: список демонстрационных ресурсов с именем и путём.",
+    "mode": "L",
+    "source": [
+      "docs/legacy/Admin-Unit2.cpp.txt:36",
+      "docs/legacy/Admin-Unit2.cpp.txt:112"
+    ],
+    "original_evidence": "client_request_only",
+    "implementation": "",
+    "tests": [],
+    "status": "not_started",
+    "evidence": "",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "differs_from_original": true,
+    "two_vm": false
+  },
+  {
+    "id": "F02",
+    "name": "Удаление общего ресурса",
+    "expected": "L: выбранная виртуальная публикация исчезает; другие записи неизменны.",
+    "mode": "L",
+    "source": [
+      "docs/legacy/Admin-Unit2.cpp.txt:118"
+    ],
+    "original_evidence": "client_request_only",
+    "implementation": "",
+    "tests": [],
+    "status": "not_started",
+    "evidence": "",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "differs_from_original": true,
+    "two_vm": false
+  },
+  {
+    "id": "F03",
+    "name": "Создание общего ресурса",
+    "expected": "L: новая виртуальная публикация с уникальным именем и путём тестового каталога; ошибка дубликата.",
+    "mode": "L",
+    "source": [
+      "docs/legacy/Admin-Unit2.cpp.txt:127"
+    ],
+    "original_evidence": "client_request_only",
+    "implementation": "",
+    "tests": [],
+    "status": "not_started",
+    "evidence": "",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "differs_from_original": true,
+    "two_vm": false
+  },
+  {
+    "id": "F04",
+    "name": "Снимок экрана и обновление",
+    "expected": "L: получение кадров отдельного демонстрационного окна или синтетического экрана, запуск/остановка просмотра; без съёмки реального рабочего стола.",
+    "mode": "L",
+    "source": [
+      "docs/legacy/Admin-Unit3.cpp.txt:35"
+    ],
+    "original_evidence": "client_request_only",
+    "implementation": "",
+    "tests": [],
+    "status": "not_started",
+    "evidence": "",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "differs_from_original": true,
+    "two_vm": false
+  },
+  {
+    "id": "F05",
+    "name": "Сетевая статистика",
+    "expected": "R/L: локальная статистика интерфейсов (только локально) или тестовые счётчики; имена, MAC в демонстрационных данных, байты RX/TX, периодическое обновление.",
+    "mode": "R/L",
+    "source": [
+      "docs/legacy/Admin-Unit2.cpp.txt:140",
+      "docs/legacy/Admin-Unit2.cpp.txt:148"
+    ],
+    "original_evidence": "client_request_only",
+    "implementation": "",
+    "tests": [],
+    "status": "not_started",
+    "evidence": "",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "differs_from_original": true,
+    "two_vm": false
+  },
+  {
+    "id": "F07",
+    "name": "Сетевые сеансы",
+    "expected": "L: демонстрационные компьютер/пользователь, количество открытых ресурсов и время активности.",
+    "mode": "L",
+    "source": [
+      "docs/legacy/Admin-Unit2.cpp.txt:155"
+    ],
+    "original_evidence": "client_request_only",
+    "implementation": "",
+    "tests": [],
+    "status": "not_started",
+    "evidence": "",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "differs_from_original": true,
+    "two_vm": false
+  },
+  {
+    "id": "F08",
+    "name": "Открытые сетевые файлы",
+    "expected": "L: демонстрационные ID, путь, пользователь.",
+    "mode": "L",
+    "source": [
+      "docs/legacy/Admin-Unit2.cpp.txt:170"
+    ],
+    "original_evidence": "client_request_only",
+    "implementation": "",
+    "tests": [],
+    "status": "not_started",
+    "evidence": "",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "differs_from_original": true,
+    "two_vm": false
+  },
+  {
+    "id": "F09",
+    "name": "Закрытие сетевого файла",
+    "expected": "L: удаление/закрытие выбранного виртуального дескриптора по ID, без влияния на чужие SMB-сеансы.",
+    "mode": "L",
+    "source": [
+      "docs/legacy/Admin-Unit2.cpp.txt:164"
+    ],
+    "original_evidence": "client_request_only",
+    "implementation": "",
+    "tests": [],
+    "status": "not_started",
+    "evidence": "",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "differs_from_original": true,
+    "two_vm": false
+  },
+  {
+    "id": "F10",
+    "name": "Отключение монитора",
+    "expected": "D: виртуальный экран темнеет и возвращается в исходное состояние; реальный монитор не отключается.",
+    "mode": "D",
+    "source": [
+      "docs/legacy/Admin-Unit1.cpp.txt:553",
+      "docs/legacy/Admin-Unit1.cpp.txt:555"
+    ],
+    "original_evidence": "client_request_only",
+    "implementation": "",
+    "tests": [],
+    "status": "not_started",
+    "evidence": "",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "differs_from_original": true,
+    "two_vm": false
+  },
+  {
+    "id": "F11",
+    "name": "Блокировка клавиатуры",
+    "expected": "D: только демонстрационная область показывает состояние ограничения; управление компьютером и аварийная остановка доступны.",
+    "mode": "D",
+    "source": [
+      "docs/legacy/Admin-Unit1.cpp.txt:561",
+      "docs/legacy/Admin-Unit1.cpp.txt:563"
+    ],
+    "original_evidence": "client_request_only",
+    "implementation": "",
+    "tests": [],
+    "status": "not_started",
+    "evidence": "",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "differs_from_original": true,
+    "two_vm": false
+  },
+  {
+    "id": "F12",
+    "name": "Блокировка мыши",
+    "expected": "D: аналогичное отдельное состояние мыши.",
+    "mode": "D",
+    "source": [
+      "docs/legacy/Admin-Unit1.cpp.txt:569",
+      "docs/legacy/Admin-Unit1.cpp.txt:571"
+    ],
+    "original_evidence": "client_request_only",
+    "implementation": "",
+    "tests": [],
+    "status": "not_started",
+    "evidence": "",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "differs_from_original": true,
+    "two_vm": false
+  },
+  {
+    "id": "F13",
+    "name": "Открытие CD-ROM",
+    "expected": "D: виртуальный привод переходит в состояние открытого лотка. Реальное оборудование отсутствует или не проверено.",
+    "mode": "D",
+    "source": [
+      "docs/legacy/Admin-Unit1.cpp.txt:577",
+      "docs/legacy/Admin-Unit1.cpp.txt:579"
+    ],
+    "original_evidence": "client_request_only",
+    "implementation": "",
+    "tests": [],
+    "status": "not_started",
+    "evidence": "",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "differs_from_original": true,
+    "two_vm": false
+  },
+  {
+    "id": "F14",
+    "name": "Закрытие CD-ROM",
+    "expected": "D: обратный переход виртуального привода.",
+    "mode": "D",
+    "source": [
+      "docs/legacy/Admin-Unit1.cpp.txt:585",
+      "docs/legacy/Admin-Unit1.cpp.txt:587"
+    ],
+    "original_evidence": "client_request_only",
+    "implementation": "",
+    "tests": [],
+    "status": "not_started",
+    "evidence": "",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "differs_from_original": true,
+    "two_vm": false
+  },
+  {
+    "id": "F15",
+    "name": "Сообщение пользователю",
+    "expected": "R: текст отображается в видимом окне агента, подтверждение доставки; без подмены системных диалогов.",
+    "mode": "R",
+    "source": [
+      "docs/legacy/Admin-Unit1.cpp.txt:593",
+      "docs/legacy/Admin-Unit1.cpp.txt:595"
+    ],
+    "original_evidence": "client_request_only",
+    "implementation": "",
+    "tests": [],
+    "status": "not_started",
+    "evidence": "",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "differs_from_original": true,
+    "two_vm": false
+  },
+  {
+    "id": "F16",
+    "name": "Список процессов",
+    "expected": "L: перечисление собственных тестовых процессов/синтетических записей; локальная read-only системная диагностика допустима отдельно, не удалённая выгрузка.",
+    "mode": "L",
+    "source": [
+      "docs/legacy/Admin-Unit1.cpp.txt:601",
+      "docs/legacy/Admin-Unit1.cpp.txt:603"
+    ],
+    "original_evidence": "client_request_only",
+    "implementation": "",
+    "tests": [],
+    "status": "not_started",
+    "evidence": "",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "differs_from_original": true,
+    "two_vm": false
+  },
+  {
+    "id": "F17",
+    "name": "Завершение процесса",
+    "expected": "L: остановка только явно созданного приложением безопасного тестового процесса; прочие процессы недоступны.",
+    "mode": "L",
+    "source": [
+      "docs/legacy/Admin-Unit1.cpp.txt:610",
+      "docs/legacy/Admin-Unit1.cpp.txt:612"
+    ],
+    "original_evidence": "client_request_only",
+    "implementation": "",
+    "tests": [],
+    "status": "not_started",
+    "evidence": "",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "differs_from_original": true,
+    "two_vm": false
+  },
+  {
+    "id": "F18",
+    "name": "Запуск процесса",
+    "expected": "L: запуск локально утверждённого встроенного тестового помощника; произвольные пути, команды и аргументы не принимаются; в сетевом режиме только виртуальное состояние.",
+    "mode": "L",
+    "source": [
+      "docs/legacy/Admin-Unit1.cpp.txt:620"
+    ],
+    "original_evidence": "client_request_only",
+    "implementation": "",
+    "tests": [],
+    "status": "not_started",
+    "evidence": "",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "differs_from_original": true,
+    "two_vm": false
+  },
+  {
+    "id": "F19",
+    "name": "Дерево каталогов",
+    "expected": "L: дерево выделенной тестовой области, без выхода за её границы.",
+    "mode": "L",
+    "source": [
+      "docs/legacy/Admin-Unit1.cpp.txt:626"
+    ],
+    "original_evidence": "client_request_only",
+    "implementation": "",
+    "tests": [],
+    "status": "not_started",
+    "evidence": "",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "differs_from_original": true,
+    "two_vm": false
+  },
+  {
+    "id": "F20",
+    "name": "Копирование файла с агента",
+    "expected": "L: только заранее созданные синтетические файлы тестовой области; проверка содержимого и ошибок.",
+    "mode": "L",
+    "source": [
+      "docs/legacy/Admin-Unit1.cpp.txt:658"
+    ],
+    "original_evidence": "client_request_only",
+    "implementation": "",
+    "tests": [],
+    "status": "not_started",
+    "evidence": "",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "differs_from_original": true,
+    "two_vm": false
+  },
+  {
+    "id": "F21",
+    "name": "Содержимое каталога",
+    "expected": "L: корректный список тестовых файлов, в том числе пустой каталог.",
+    "mode": "L",
+    "source": [
+      "docs/legacy/Admin-Unit1.cpp.txt:666"
+    ],
+    "original_evidence": "client_request_only",
+    "implementation": "",
+    "tests": [],
+    "status": "not_started",
+    "evidence": "",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "differs_from_original": true,
+    "two_vm": false
+  },
+  {
+    "id": "F22",
+    "name": "Переименование файла",
+    "expected": "L: переименование тестового файла; проверка конфликта имён, запрещённого пути.",
+    "mode": "L",
+    "source": [
+      "docs/legacy/Admin-Unit1.cpp.txt:675"
+    ],
+    "original_evidence": "client_request_only",
+    "implementation": "",
+    "tests": [],
+    "status": "not_started",
+    "evidence": "",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "differs_from_original": true,
+    "two_vm": false
+  },
+  {
+    "id": "F23",
+    "name": "Удаление файла",
+    "expected": "L: удаление только тестового объекта; проверить отсутствие влияния на данные вне тестовой области.",
+    "mode": "L",
+    "source": [
+      "docs/legacy/Admin-Unit1.cpp.txt:683"
+    ],
+    "original_evidence": "client_request_only",
+    "implementation": "",
+    "tests": [],
+    "status": "not_started",
+    "evidence": "",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "differs_from_original": true,
+    "two_vm": false
+  },
+  {
+    "id": "F30",
+    "name": "Ждущий режим",
+    "expected": "D: виртуальный узел меняет состояние на «сон», предусмотрено пробуждение модели.",
+    "mode": "D",
+    "source": [
+      "docs/legacy/Admin-Unit1.cpp.txt:736",
+      "docs/legacy/Admin-Unit1.cpp.txt:738"
+    ],
+    "original_evidence": "client_request_only",
+    "implementation": "",
+    "tests": [],
+    "status": "not_started",
+    "evidence": "",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "differs_from_original": true,
+    "two_vm": false
+  },
+  {
+    "id": "F31",
+    "name": "Выключение",
+    "expected": "D: виртуальный узел выключен; реальная ВМ продолжает работу.",
+    "mode": "D",
+    "source": [
+      "docs/legacy/Admin-Unit1.cpp.txt:744",
+      "docs/legacy/Admin-Unit1.cpp.txt:746"
+    ],
+    "original_evidence": "client_request_only",
+    "implementation": "",
+    "tests": [],
+    "status": "not_started",
+    "evidence": "",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "differs_from_original": true,
+    "two_vm": false
+  },
+  {
+    "id": "F32",
+    "name": "Перезагрузка",
+    "expected": "D: последовательность состояний виртуального узла с восстановлением доступности.",
+    "mode": "D",
+    "source": [
+      "docs/legacy/Admin-Unit1.cpp.txt:752",
+      "docs/legacy/Admin-Unit1.cpp.txt:754"
+    ],
+    "original_evidence": "client_request_only",
+    "implementation": "",
+    "tests": [],
+    "status": "not_started",
+    "evidence": "",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "differs_from_original": true,
+    "two_vm": false
+  },
+  {
+    "id": "F33",
+    "name": "Разрешение 1280×1024",
+    "expected": "D: изменение размера виртуального экрана, без изменения режима ОС.",
+    "mode": "D",
+    "source": [
+      "docs/legacy/Admin-Unit1.cpp.txt:762",
+      "docs/legacy/Admin-Unit1.cpp.txt:769"
+    ],
+    "original_evidence": "client_request_only",
+    "implementation": "",
+    "tests": [],
+    "status": "not_started",
+    "evidence": "",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "differs_from_original": true,
+    "two_vm": false
+  },
+  {
+    "id": "F34",
+    "name": "Разрешение 1152×864",
+    "expected": "D: аналогичная проверка выбранного режима.",
+    "mode": "D",
+    "source": [
+      "docs/legacy/Admin-Unit1.cpp.txt:763",
+      "docs/legacy/Admin-Unit1.cpp.txt:764",
+      "docs/legacy/Admin-Unit1.cpp.txt:770"
+    ],
+    "original_evidence": "client_request_only",
+    "implementation": "",
+    "tests": [],
+    "status": "not_started",
+    "evidence": "",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "differs_from_original": true,
+    "two_vm": false
+  },
+  {
+    "id": "F35",
+    "name": "Разрешение 1024×768",
+    "expected": "D: аналогичная проверка выбранного режима.",
+    "mode": "D",
+    "source": [
+      "docs/legacy/Admin-Unit1.cpp.txt:765",
+      "docs/legacy/Admin-Unit1.cpp.txt:771"
+    ],
+    "original_evidence": "client_request_only",
+    "implementation": "",
+    "tests": [],
+    "status": "not_started",
+    "evidence": "",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "differs_from_original": true,
+    "two_vm": false
+  },
+  {
+    "id": "F36",
+    "name": "Разрешение 800×600",
+    "expected": "D: аналогичная проверка выбранного режима.",
+    "mode": "D",
+    "source": [
+      "docs/legacy/Admin-Unit1.cpp.txt:772"
+    ],
+    "original_evidence": "client_request_only",
+    "implementation": "",
+    "tests": [],
+    "status": "not_started",
+    "evidence": "",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "differs_from_original": true,
+    "two_vm": false
+  },
+  {
+    "id": "F37",
+    "name": "Блокировка рабочей станции",
+    "expected": "D: модель блокировки в демонстрационном окне; возврат без блокировки реальной сессии.",
+    "mode": "D",
+    "source": [
+      "docs/legacy/Admin-Unit1.cpp.txt:779",
+      "docs/legacy/Admin-Unit1.cpp.txt:781"
+    ],
+    "original_evidence": "client_request_only",
+    "implementation": "",
+    "tests": [],
+    "status": "not_started",
+    "evidence": "",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "differs_from_original": true,
+    "two_vm": false
+  },
+  {
+    "id": "F38",
+    "name": "Ограничение курсора",
+    "expected": "D: виртуальное состояние/индикация в демонстрационной области; физический курсор не захватывается.",
+    "mode": "D",
+    "source": [
+      "docs/legacy/Admin-Unit1.cpp.txt:787",
+      "docs/legacy/Admin-Unit1.cpp.txt:789"
+    ],
+    "original_evidence": "client_request_only",
+    "implementation": "",
+    "tests": [],
+    "status": "not_started",
+    "evidence": "",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "differs_from_original": true,
+    "two_vm": false
+  },
+  {
+    "id": "F39",
+    "name": "Снятие ограничения курсора",
+    "expected": "D: отмена виртуального ограничения.",
+    "mode": "D",
+    "source": [
+      "docs/legacy/Admin-Unit1.cpp.txt:795",
+      "docs/legacy/Admin-Unit1.cpp.txt:797"
+    ],
+    "original_evidence": "client_request_only",
+    "implementation": "",
+    "tests": [],
+    "status": "not_started",
+    "evidence": "",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "differs_from_original": true,
+    "two_vm": false
+  },
+  {
+    "id": "F40",
+    "name": "Блокировка клавиатуры и мыши",
+    "expected": "D: совместное виртуальное состояние двух устройств.",
+    "mode": "D",
+    "source": [
+      "docs/legacy/Admin-Unit1.cpp.txt:803",
+      "docs/legacy/Admin-Unit1.cpp.txt:805"
+    ],
+    "original_evidence": "client_request_only",
+    "implementation": "",
+    "tests": [],
+    "status": "not_started",
+    "evidence": "",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "differs_from_original": true,
+    "two_vm": false
+  },
+  {
+    "id": "F42",
+    "name": "Выключение «Анти диспетчера»",
+    "expected": "D: снятие виртуального ограничения, реальный диспетчер задач всегда доступен.",
+    "mode": "D",
+    "source": [
+      "docs/legacy/Admin-Unit1.cpp.txt:822",
+      "docs/legacy/Admin-Unit1.cpp.txt:824"
+    ],
+    "original_evidence": "client_request_only",
+    "implementation": "",
+    "tests": [],
+    "status": "not_started",
+    "evidence": "",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "differs_from_original": true,
+    "two_vm": false
+  },
+  {
+    "id": "F43",
+    "name": "Включение «Анти диспетчера»",
+    "expected": "D: индикация виртуального ограничения; никаких изменений политик/реестра/процессов ОС.",
+    "mode": "D",
+    "source": [
+      "docs/legacy/Admin-Unit1.cpp.txt:814",
+      "docs/legacy/Admin-Unit1.cpp.txt:816"
+    ],
+    "original_evidence": "client_request_only",
+    "implementation": "",
+    "tests": [],
+    "status": "not_started",
+    "evidence": "",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "differs_from_original": true,
+    "two_vm": false
+  },
+  {
+    "id": "F44",
+    "name": "Разблокировка ввода",
+    "expected": "D: сброс виртуальных состояний клавиатуры и мыши.",
+    "mode": "D",
+    "source": [
+      "docs/legacy/Admin-Unit1.cpp.txt:830",
+      "docs/legacy/Admin-Unit1.cpp.txt:832"
+    ],
+    "original_evidence": "client_request_only",
+    "implementation": "",
+    "tests": [],
+    "status": "not_started",
+    "evidence": "",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "differs_from_original": true,
+    "two_vm": false
+  },
+  {
+    "id": "F45",
+    "name": "Загрузка процессора",
+    "expected": "D: график синтетической нагрузки, без искусственного потребления CPU.",
+    "mode": "D",
+    "source": [
+      "docs/legacy/Admin-Unit1.cpp.txt:838",
+      "docs/legacy/Admin-Unit1.cpp.txt:840"
+    ],
+    "original_evidence": "client_request_only",
+    "implementation": "",
+    "tests": [],
+    "status": "not_started",
+    "evidence": "",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "differs_from_original": true,
+    "two_vm": false
+  },
+  {
+    "id": "F46",
+    "name": "Постоянная загрузка процессора",
+    "expected": "D: продолжительная синтетическая нагрузка, остановка и сброс.",
+    "mode": "D",
+    "source": [
+      "docs/legacy/Admin-Unit1.cpp.txt:854",
+      "docs/legacy/Admin-Unit1.cpp.txt:856"
+    ],
+    "original_evidence": "client_request_only",
+    "implementation": "",
+    "tests": [],
+    "status": "not_started",
+    "evidence": "",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "differs_from_original": true,
+    "two_vm": false
+  },
+  {
+    "id": "F47",
+    "name": "«Послать вирус»",
+    "expected": "U/D: неизвестная семантика оригинала; видимый безвредный учебный сценарий события с текстовым результатом; никаких payload, распространения, исполнения или передачи исполняемого содержимого.",
+    "mode": "U/D",
+    "source": [
+      "docs/legacy/Admin-Unit1.cpp.txt:846",
+      "docs/legacy/Admin-Unit1.cpp.txt:848"
+    ],
+    "original_evidence": "client_request_only",
+    "implementation": "",
+    "tests": [],
+    "status": "not_started",
+    "evidence": "",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "differs_from_original": true,
+    "two_vm": false
+  },
+  {
+    "id": "A01",
+    "name": "Копирование файла на агент (отдельный поток в оригинале)",
+    "expected": "L: перенос только заранее определённых синтетических данных в тестовую область; совпадение содержимого, ошибка конфликта.",
+    "mode": "L",
+    "source": [
+      "docs/requirements.md",
+      "docs/legacy/Client-strings.txt"
+    ],
+    "original_evidence": "ui_strings_only",
+    "implementation": "",
+    "tests": [],
+    "status": "not_started",
+    "evidence": "",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "differs_from_original": true,
+    "two_vm": false
+  },
+  {
+    "id": "A02",
+    "name": "Блокировка периферии",
+    "expected": "D: виртуальный переключатель периферии с отменой; устройства ОС не затрагиваются.",
+    "mode": "D",
+    "source": [
+      "docs/requirements.md",
+      "docs/legacy/Client-strings.txt"
+    ],
+    "original_evidence": "ui_strings_only",
+    "implementation": "",
+    "tests": [],
+    "status": "not_started",
+    "evidence": "",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "differs_from_original": true,
+    "two_vm": false
+  },
+  {
+    "id": "A03",
+    "name": "Открытие меню «Пуск»",
+    "expected": "D: открытие макета меню в демонстрационном рабочем столе.",
+    "mode": "D",
+    "source": [
+      "docs/requirements.md",
+      "docs/legacy/Client-strings.txt"
+    ],
+    "original_evidence": "ui_strings_only",
+    "implementation": "",
+    "tests": [],
+    "status": "not_started",
+    "evidence": "",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "differs_from_original": true,
+    "two_vm": false
+  },
+  {
+    "id": "A04",
+    "name": "Скрытие/возврат трея",
+    "expected": "D: изменение видимости виртуальной области уведомлений.",
+    "mode": "D",
+    "source": [
+      "docs/requirements.md",
+      "docs/legacy/Client-strings.txt"
+    ],
+    "original_evidence": "ui_strings_only",
+    "implementation": "",
+    "tests": [],
+    "status": "not_started",
+    "evidence": "",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "differs_from_original": true,
+    "two_vm": false
+  },
+  {
+    "id": "A05",
+    "name": "Скрытие/возврат панели задач",
+    "expected": "D: изменение видимости виртуальной панели.",
+    "mode": "D",
+    "source": [
+      "docs/requirements.md",
+      "docs/legacy/Client-strings.txt"
+    ],
+    "original_evidence": "ui_strings_only",
+    "implementation": "",
+    "tests": [],
+    "status": "not_started",
+    "evidence": "",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "differs_from_original": true,
+    "two_vm": false
+  },
+  {
+    "id": "A06",
+    "name": "Скрытие/возврат рабочего стола",
+    "expected": "D: изменение видимости элементов виртуального рабочего стола.",
+    "mode": "D",
+    "source": [
+      "docs/requirements.md",
+      "docs/legacy/Client-strings.txt"
+    ],
+    "original_evidence": "ui_strings_only",
+    "implementation": "",
+    "tests": [],
+    "status": "not_started",
+    "evidence": "",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "differs_from_original": true,
+    "two_vm": false
+  },
+  {
+    "id": "A07",
+    "name": "Блокировка/разблокировка горячих клавиш",
+    "expected": "D: модель флага; системные сочетания клавиш неизменны.",
+    "mode": "D",
+    "source": [
+      "docs/requirements.md",
+      "docs/legacy/Client-strings.txt"
+    ],
+    "original_evidence": "ui_strings_only",
+    "implementation": "",
+    "tests": [],
+    "status": "not_started",
+    "evidence": "",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "differs_from_original": true,
+    "two_vm": false
+  },
+  {
+    "id": "A08",
+    "name": "Завершение сеанса пользователя",
+    "expected": "D: виртуальная сессия закрыта, реальный пользователь остаётся в системе.",
+    "mode": "D",
+    "source": [
+      "docs/requirements.md",
+      "docs/legacy/Client-strings.txt"
+    ],
+    "original_evidence": "ui_strings_only",
+    "implementation": "",
+    "tests": [],
+    "status": "not_started",
+    "evidence": "",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "differs_from_original": true,
+    "two_vm": false
+  },
+  {
+    "id": "A09",
+    "name": "Частота обновления дисплея",
+    "expected": "D: изменение параметра виртуального режима; не путать с интервалом просмотра кадров.",
+    "mode": "D",
+    "source": [
+      "docs/requirements.md",
+      "docs/legacy/Client-strings.txt"
+    ],
+    "original_evidence": "ui_strings_only",
+    "implementation": "",
+    "tests": [],
+    "status": "not_started",
+    "evidence": "",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "differs_from_original": true,
+    "two_vm": false
+  },
+  {
+    "id": "A10",
+    "name": "Разрешения 1280×720, 1366×768, 1920×1080 (также 800×600 из F36)",
+    "expected": "D: каждый режим проверяется отдельно в виртуальном экране.",
+    "mode": "D",
+    "source": [
+      "docs/requirements.md",
+      "docs/legacy/Client-strings.txt"
+    ],
+    "original_evidence": "ui_strings_only",
+    "implementation": "",
+    "tests": [],
+    "status": "not_started",
+    "evidence": "",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "differs_from_original": true,
+    "two_vm": false
+  },
+  {
+    "id": "A11",
+    "name": "Сведения о мониторе",
+    "expected": "R/L: локальная read-only информация о дисплее или набор синтетических характеристик для сетевого режима, с обозначением источника.",
+    "mode": "R/L",
+    "source": [
+      "docs/requirements.md",
+      "docs/legacy/Client-strings.txt"
+    ],
+    "original_evidence": "ui_strings_only",
+    "implementation": "",
+    "tests": [],
+    "status": "not_started",
+    "evidence": "",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "differs_from_original": true,
+    "two_vm": false
+  },
+  {
+    "id": "A12",
+    "name": "Информация о системе",
+    "expected": "R/L: локальная read-only сводка ОС, архитектуры, CPU, RAM; по сети только обезличенный демонстрационный профиль.",
+    "mode": "R/L",
+    "source": [
+      "docs/requirements.md",
+      "docs/legacy/Client-strings.txt"
+    ],
+    "original_evidence": "ui_strings_only",
+    "implementation": "",
+    "tests": [],
+    "status": "not_started",
+    "evidence": "",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "differs_from_original": true,
+    "two_vm": false
+  },
+  {
+    "id": "A13",
+    "name": "Установленные устройства",
+    "expected": "R/L: локальный read-only просмотр или синтетический список для сети; никаких операций над устройствами.",
+    "mode": "R/L",
+    "source": [
+      "docs/requirements.md",
+      "docs/legacy/Client-strings.txt"
+    ],
+    "original_evidence": "ui_strings_only",
+    "implementation": "",
+    "tests": [],
+    "status": "not_started",
+    "evidence": "",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "differs_from_original": true,
+    "two_vm": false
+  },
+  {
+    "id": "A14",
+    "name": "Наблюдение за системой",
+    "expected": "R/L: периодическое обновление разрешённых показателей, старт/стоп, отметка времени и недоступности.",
+    "mode": "R/L",
+    "source": [
+      "docs/requirements.md",
+      "docs/legacy/Client-strings.txt"
+    ],
+    "original_evidence": "ui_strings_only",
+    "implementation": "",
+    "tests": [],
+    "status": "not_started",
+    "evidence": "",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "differs_from_original": true,
+    "two_vm": false
+  },
+  {
+    "id": "A15",
+    "name": "Частота обновления изображения/просмотра",
+    "expected": "L: изменение интервала выдачи кадров виртуального экрана, управление нагрузкой и остановка.",
+    "mode": "L",
+    "source": [
+      "docs/requirements.md",
+      "docs/legacy/Client-strings.txt"
+    ],
+    "original_evidence": "ui_strings_only",
+    "implementation": "",
+    "tests": [],
+    "status": "not_started",
+    "evidence": "",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "differs_from_original": true,
+    "two_vm": false
+  },
+  {
+    "id": "X01",
+    "name": "Возврат виртуального монитора",
+    "expected": "D: обратимое виртуальное действие",
+    "mode": "D",
+    "source": [
+      "docs/legacy/Client-strings.txt",
+      "Включить монитор"
+    ],
+    "original_evidence": "ui_only",
+    "implementation": "",
+    "tests": [],
+    "status": "not_started",
+    "evidence": "",
+    "limitation": "Только учебная область",
+    "differs_from_original": true,
+    "two_vm": false
+  },
+  {
+    "id": "X02",
+    "name": "Закрытие макета меню Пуск",
+    "expected": "D: обратимое виртуальное действие",
+    "mode": "D",
+    "source": [
+      "docs/legacy/Client-strings.txt",
+      "Закрыть меню Пуск"
+    ],
+    "original_evidence": "ui_only",
+    "implementation": "",
+    "tests": [],
+    "status": "not_started",
+    "evidence": "",
+    "limitation": "Только учебная область",
+    "differs_from_original": true,
+    "two_vm": false
+  },
+  {
+    "id": "X03",
+    "name": "Свойства виртуального ресурса",
+    "expected": "D: обратимое виртуальное действие",
+    "mode": "D",
+    "source": [
+      "docs/legacy/Client-strings.txt",
+      "Admin-Unit2.cpp.txt:103"
+    ],
+    "original_evidence": "ui_only",
+    "implementation": "",
+    "tests": [],
+    "status": "not_started",
+    "evidence": "",
+    "limitation": "Только учебная область",
+    "differs_from_original": true,
+    "two_vm": false
+  },
+  {
+    "id": "X04",
+    "name": "Сброс учебного состояния",
+    "expected": "D: обратимое виртуальное действие",
+    "mode": "D",
+    "source": [
+      "docs/legacy/Client-strings.txt",
+      "Локальный сброс из ТЗ"
+    ],
+    "original_evidence": "new_requirement",
+    "implementation": "",
+    "tests": [],
+    "status": "not_started",
+    "evidence": "",
+    "limitation": "Только учебная область",
+    "differs_from_original": true,
+    "two_vm": false
+  }
+]

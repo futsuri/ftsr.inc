@@ -1,0 +1,61 @@
+DefaultMonitor
+TMonitorЂnB
+TDefaultMonitor
+TMonitorђђђШnB
+ГиОяяя;Cpu'є
+GetMonitorInfoA
+MonitorFromRect
+MonitorFromWindow
+MonitorFromPoint
+GetMonitorInfo
+GetMonitorInfoA
+GetMonitorInfoW
+EnumDisplayMonitors
+TCustomMemoryStreampxD
+TMemoryStreamђђмxD
+EOutOfMemoryђђђьFE
+EVariantOutOfMemoryErrorђђђФЈE
+[Информация о мониторе]
+Частота развертки: %i Герц
+Размер экрана монитора по горизонтали: %i мм
+Размер экрана монитора по вертикали: %i мм
+Размер монитора по диагонали: %i Дюймов
+c:\DeviceInfo.log
+Не удалось создать файл DeviceInfo.log !
+c:\DeviceInfo.log
+DeviceInfo
+c:\DeviceInfo.log
+Directory not empty
+MonitorFromWindow
+MonitorFromRect
+MonitorFromPoint
+EnumDisplayMonitors
+GetMonitorInfoA
+EnumDisplayDevicesA
+hrdir_b.c: FATAL!!! memory has been allocated prior to heap redirector hook!
+No such file or directory
+Memory arena trashed
+Not enough memory
+Invalid memory block address
+No such device
+Attempted to remove current directory
+Not same device
+Cross-device link
+No space left on device
+No such device or address
+Block device required
+Not a directory
+Is a directory
+Directory not empty
+Out of memory in _setargv0
+Could not allocate memory for environment block
+SetupDiDestroyDeviceInfoList
+SetupDiEnumDeviceInfo
+SetupDiGetDeviceRegistryPropertyA
+GlobalMemoryStatusEx
+SetCurrentDirectoryA
+CreateBrushIndirect
+CreateFontIndirectA
+CreatePenIndirect
+GetDeviceCaps
+ЦNРфммыыылЧЧмтмыШЩчЬнмммммммтЩЩЩтфщмЧмббц
