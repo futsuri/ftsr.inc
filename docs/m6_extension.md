@@ -7,4 +7,4 @@
 - TestSymlinkBoundary по-прежнему skipped из-за права создания symlink; это отдельный тип проверки, не приписан к passed junction.
 - Совместимый компилятор для race не обнаружен в PATH и обычных каталогах. Попытка получить переносной компилятор из официального GitHub API упёрлась в HTTPS Authentication failed; evidence/compiler_probe.txt. Защита и проверка TLS не отключались.
 
-Чистая сборка этой дополнительной ревизии и обновлённый комплект проверяются следующим шагом; прежние отчёты чистого checkout относятся к предыдущей безопасной ревизии и не подменяют эту проверку.
+Чистый checkout 017aa1ea65bd52624aa877ff584ffb84dc66d2d8 прошёл Debug/Release, gofmt/vet/test, включая обе дополнительные проверки. Его source_dirty=false; evidence/clean_checkout.json.

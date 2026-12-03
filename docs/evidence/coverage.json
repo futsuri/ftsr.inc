@@ -22,5 +22,6 @@
     }
   ],
   "junction_verified": true,
-  "write_fault_injection_verified": true
+  "write_fault_injection_verified": true,
+  "passed_test_events": 107
 }
