@@ -1,0 +1,6 @@
+. "$PSScriptRoot/env.ps1"
+$GoFiles = @(Get-ChildItem cmd,internal,tests -Filter *.go -Recurse -File -ErrorAction SilentlyContinue)
+$Unformatted = & gofmt -l @($GoFiles.FullName)
+if ($LASTEXITCODE -ne 0 -or $Unformatted) { throw "gofmt: $Unformatted" }
+Invoke-Go vet ./...
+Invoke-Go test -count=1 -timeout=90s ./...
