@@ -1,6 +1,8 @@
 package model
 
 import (
+	"complex/internal/helper"
+	"complex/internal/sandbox"
 	"context"
 	_ "embed"
 	"encoding/json"
@@ -109,8 +111,10 @@ type State struct {
 
 // Engine владеет состоянием одного агента. Snapshot всегда возвращает копию.
 type Engine struct {
-	mu    sync.Mutex
-	state State
+	mu     sync.Mutex
+	state  State
+	box    *sandbox.Box
+	helper *helper.Process
 }
 
 // New создаёт независимый экземпляр модели.
@@ -154,8 +158,12 @@ func (e *Engine) Execute(ctx context.Context, r Request) Response {
 	case "X04":
 		e.reset(e.state.Name)
 	default:
-		out.Error = "операция ещё не реализована"
-		return out
+		data, err := e.resources(r)
+		if err != nil {
+			out.Error = err.Error()
+			return out
+		}
+		out.Data = data
 	}
 	e.state.Updated = time.Now().UTC()
 	s := e.snapshot()
@@ -173,6 +181,29 @@ func ValidateAddress(address string) error {
 	ip := net.ParseIP(host)
 	if ip == nil || !ip.IsLoopback() || ip.To4() == nil {
 		return errors.New("разрешён только IPv4 loopback")
+	}
+	return nil
+}
+
+// Attach назначает принадлежащие экземпляру ресурсы до начала обслуживания.
+func (e *Engine) Attach(box *sandbox.Box, h *helper.Process) {
+	e.mu.Lock()
+	defer e.mu.Unlock()
+	e.box = box
+	e.helper = h
+}
+
+// Close прекращает собственный помощник и освобождает собственную песочницу.
+func (e *Engine) Close() error {
+	e.mu.Lock()
+	defer e.mu.Unlock()
+	if e.helper != nil {
+		if err := e.helper.Stop(); err != nil {
+			return err
+		}
+	}
+	if e.box != nil {
+		return e.box.Close()
 	}
 	return nil
 }

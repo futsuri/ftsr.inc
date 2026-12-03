@@ -1,7 +1,9 @@
 package app
 
 import (
+	"complex/internal/helper"
 	"complex/internal/model"
+	"complex/internal/sandbox"
 	"complex/internal/transport"
 	"complex/internal/ui"
 	"context"
@@ -20,6 +22,7 @@ import (
 // Run запускает GUI по умолчанию; headless предназначен только для проверок разработчика.
 func Run(role string, args []string, stdout io.Writer) error {
 	flags := flag.NewFlagSet(role, flag.ContinueOnError)
+	demoHelper := flags.Bool("demo-helper", false, "Встроенный безопасный помощник")
 	headless := flags.Bool("headless", false, "Проверки без GUI")
 	data := flags.String("data", filepath.Join("data", role), "Собственный каталог состояния")
 	address := flags.String("address", "127.0.0.1:0", "Явный IPv4 loopback endpoint")
@@ -34,6 +37,12 @@ func Run(role string, args []string, stdout io.Writer) error {
 	}
 	if flags.NArg() != 0 {
 		return errors.New("неожиданные аргументы")
+	}
+	if *demoHelper {
+		timer := time.NewTimer(60 * time.Second)
+		defer timer.Stop()
+		<-timer.C
+		return nil
 	}
 	ctx, cancel := signal.NotifyContext(context.Background(), os.Interrupt)
 	defer cancel()
@@ -86,6 +95,17 @@ func Run(role string, args []string, stdout io.Writer) error {
 		return err
 	}
 	engine := model.New(*name)
+	box, err := sandbox.New(*data)
+	if err != nil {
+		return err
+	}
+	h, err := helper.New()
+	if err != nil {
+		_ = box.Close()
+		return err
+	}
+	engine.Attach(box, h)
+	defer engine.Close()
 	listener, err := net.Listen("tcp4", *address)
 	if err != nil {
 		return err

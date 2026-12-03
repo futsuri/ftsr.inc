@@ -77,4 +77,27 @@ func TestSeparateProcesses(t *testing.T) {
 	if err != nil || out.OK {
 		t.Fatal("cross-profile trust allowed")
 	}
+	token0, err := transport.ReadToken(tokens[0])
+	if err != nil {
+		t.Fatal(err)
+	}
+	t.Run("F18", func(t *testing.T) {
+		out, err := transport.Call(context.Background(), addresses[0], token0, "F18", model.Args{})
+		if err != nil || !out.OK || out.State.Processes["owned-helper"] == "" {
+			t.Fatalf("helper %+v %v", out, err)
+		}
+	})
+	t.Run("F16", func(t *testing.T) {
+		out, err := transport.Call(context.Background(), addresses[0], token0, "F16", model.Args{})
+		if err != nil || !out.OK || out.State.Processes["owned-helper"] == "" {
+			t.Fatalf("process list %+v %v", out, err)
+		}
+	})
+	t.Run("F17", func(t *testing.T) {
+		out, err := transport.Call(context.Background(), addresses[0], token0, "F17", model.Args{Name: "owned-helper"})
+		if err != nil || !out.OK || len(out.State.Processes) != 0 {
+			t.Fatalf("stop %+v %v", out, err)
+		}
+	})
+
 }

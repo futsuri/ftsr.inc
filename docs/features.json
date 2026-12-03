@@ -273,10 +273,12 @@
       "docs/legacy/Admin-Unit2.cpp.txt:112"
     ],
     "original_evidence": "client_request_only",
-    "implementation": "",
-    "tests": [],
-    "status": "not_started",
-    "evidence": "",
+    "implementation": "internal/model/resources.go",
+    "tests": [
+      "internal/model/resources_test.go"
+    ],
+    "status": "implemented",
+    "evidence": "docs/m3_validation.md",
     "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
     "differs_from_original": true,
     "two_vm": false
@@ -290,10 +292,12 @@
       "docs/legacy/Admin-Unit2.cpp.txt:118"
     ],
     "original_evidence": "client_request_only",
-    "implementation": "",
-    "tests": [],
-    "status": "not_started",
-    "evidence": "",
+    "implementation": "internal/model/resources.go",
+    "tests": [
+      "internal/model/resources_test.go"
+    ],
+    "status": "implemented",
+    "evidence": "docs/m3_validation.md",
     "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
     "differs_from_original": true,
     "two_vm": false
@@ -307,10 +311,12 @@
       "docs/legacy/Admin-Unit2.cpp.txt:127"
     ],
     "original_evidence": "client_request_only",
-    "implementation": "",
-    "tests": [],
-    "status": "not_started",
-    "evidence": "",
+    "implementation": "internal/model/resources.go",
+    "tests": [
+      "internal/model/resources_test.go"
+    ],
+    "status": "implemented",
+    "evidence": "docs/m3_validation.md",
     "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
     "differs_from_original": true,
     "two_vm": false
@@ -342,10 +348,12 @@
       "docs/legacy/Admin-Unit2.cpp.txt:148"
     ],
     "original_evidence": "client_request_only",
-    "implementation": "",
-    "tests": [],
-    "status": "not_started",
-    "evidence": "",
+    "implementation": "internal/model/resources.go",
+    "tests": [
+      "internal/model/resources_test.go"
+    ],
+    "status": "implemented",
+    "evidence": "docs/m3_validation.md",
     "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
     "differs_from_original": true,
     "two_vm": false
@@ -359,10 +367,12 @@
       "docs/legacy/Admin-Unit2.cpp.txt:155"
     ],
     "original_evidence": "client_request_only",
-    "implementation": "",
-    "tests": [],
-    "status": "not_started",
-    "evidence": "",
+    "implementation": "internal/model/resources.go",
+    "tests": [
+      "internal/model/resources_test.go"
+    ],
+    "status": "implemented",
+    "evidence": "docs/m3_validation.md",
     "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
     "differs_from_original": true,
     "two_vm": false
@@ -376,10 +386,12 @@
       "docs/legacy/Admin-Unit2.cpp.txt:170"
     ],
     "original_evidence": "client_request_only",
-    "implementation": "",
-    "tests": [],
-    "status": "not_started",
-    "evidence": "",
+    "implementation": "internal/model/resources.go",
+    "tests": [
+      "internal/model/resources_test.go"
+    ],
+    "status": "implemented",
+    "evidence": "docs/m3_validation.md",
     "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
     "differs_from_original": true,
     "two_vm": false
@@ -393,10 +405,12 @@
       "docs/legacy/Admin-Unit2.cpp.txt:164"
     ],
     "original_evidence": "client_request_only",
-    "implementation": "",
-    "tests": [],
-    "status": "not_started",
-    "evidence": "",
+    "implementation": "internal/model/resources.go",
+    "tests": [
+      "internal/model/resources_test.go"
+    ],
+    "status": "implemented",
+    "evidence": "docs/m3_validation.md",
     "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
     "differs_from_original": true,
     "two_vm": false
@@ -501,10 +515,12 @@
       "docs/legacy/Admin-Unit1.cpp.txt:595"
     ],
     "original_evidence": "client_request_only",
-    "implementation": "",
-    "tests": [],
-    "status": "not_started",
-    "evidence": "",
+    "implementation": "internal/model/resources.go",
+    "tests": [
+      "internal/model/resources_test.go"
+    ],
+    "status": "implemented",
+    "evidence": "docs/m3_validation.md",
     "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
     "differs_from_original": true,
     "two_vm": false
@@ -519,10 +535,12 @@
       "docs/legacy/Admin-Unit1.cpp.txt:603"
     ],
     "original_evidence": "client_request_only",
-    "implementation": "",
-    "tests": [],
-    "status": "not_started",
-    "evidence": "",
+    "implementation": "internal/model/resources.go",
+    "tests": [
+      "internal/model/resources_test.go"
+    ],
+    "status": "implemented",
+    "evidence": "docs/m3_validation.md",
     "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
     "differs_from_original": true,
     "two_vm": false
@@ -537,10 +555,12 @@
       "docs/legacy/Admin-Unit1.cpp.txt:612"
     ],
     "original_evidence": "client_request_only",
-    "implementation": "",
-    "tests": [],
-    "status": "not_started",
-    "evidence": "",
+    "implementation": "internal/model/resources.go",
+    "tests": [
+      "tests/integration/process_test.go"
+    ],
+    "status": "implemented",
+    "evidence": "docs/m3_validation.md",
     "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
     "differs_from_original": true,
     "two_vm": false
@@ -554,10 +574,12 @@
       "docs/legacy/Admin-Unit1.cpp.txt:620"
     ],
     "original_evidence": "client_request_only",
-    "implementation": "",
-    "tests": [],
-    "status": "not_started",
-    "evidence": "",
+    "implementation": "internal/model/resources.go",
+    "tests": [
+      "tests/integration/process_test.go"
+    ],
+    "status": "implemented",
+    "evidence": "docs/m3_validation.md",
     "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
     "differs_from_original": true,
     "two_vm": false
@@ -571,10 +593,12 @@
       "docs/legacy/Admin-Unit1.cpp.txt:626"
     ],
     "original_evidence": "client_request_only",
-    "implementation": "",
-    "tests": [],
-    "status": "not_started",
-    "evidence": "",
+    "implementation": "internal/model/resources.go",
+    "tests": [
+      "internal/model/resources_test.go"
+    ],
+    "status": "implemented",
+    "evidence": "docs/m3_validation.md",
     "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
     "differs_from_original": true,
     "two_vm": false
@@ -588,10 +612,12 @@
       "docs/legacy/Admin-Unit1.cpp.txt:658"
     ],
     "original_evidence": "client_request_only",
-    "implementation": "",
-    "tests": [],
-    "status": "not_started",
-    "evidence": "",
+    "implementation": "internal/model/resources.go",
+    "tests": [
+      "internal/model/resources_test.go"
+    ],
+    "status": "implemented",
+    "evidence": "docs/m3_validation.md",
     "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
     "differs_from_original": true,
     "two_vm": false
@@ -605,10 +631,12 @@
       "docs/legacy/Admin-Unit1.cpp.txt:666"
     ],
     "original_evidence": "client_request_only",
-    "implementation": "",
-    "tests": [],
-    "status": "not_started",
-    "evidence": "",
+    "implementation": "internal/model/resources.go",
+    "tests": [
+      "internal/model/resources_test.go"
+    ],
+    "status": "implemented",
+    "evidence": "docs/m3_validation.md",
     "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
     "differs_from_original": true,
     "two_vm": false
@@ -622,10 +650,12 @@
       "docs/legacy/Admin-Unit1.cpp.txt:675"
     ],
     "original_evidence": "client_request_only",
-    "implementation": "",
-    "tests": [],
-    "status": "not_started",
-    "evidence": "",
+    "implementation": "internal/model/resources.go",
+    "tests": [
+      "internal/model/resources_test.go"
+    ],
+    "status": "implemented",
+    "evidence": "docs/m3_validation.md",
     "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
     "differs_from_original": true,
     "two_vm": false
@@ -639,10 +669,12 @@
       "docs/legacy/Admin-Unit1.cpp.txt:683"
     ],
     "original_evidence": "client_request_only",
-    "implementation": "",
-    "tests": [],
-    "status": "not_started",
-    "evidence": "",
+    "implementation": "internal/model/resources.go",
+    "tests": [
+      "internal/model/resources_test.go"
+    ],
+    "status": "implemented",
+    "evidence": "docs/m3_validation.md",
     "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
     "differs_from_original": true,
     "two_vm": false
@@ -963,10 +995,12 @@
       "docs/legacy/Client-strings.txt"
     ],
     "original_evidence": "ui_strings_only",
-    "implementation": "",
-    "tests": [],
-    "status": "not_started",
-    "evidence": "",
+    "implementation": "internal/model/resources.go",
+    "tests": [
+      "internal/model/resources_test.go"
+    ],
+    "status": "implemented",
+    "evidence": "docs/m3_validation.md",
     "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
     "differs_from_original": true,
     "two_vm": false
@@ -1143,10 +1177,12 @@
       "docs/legacy/Client-strings.txt"
     ],
     "original_evidence": "ui_strings_only",
-    "implementation": "",
-    "tests": [],
-    "status": "not_started",
-    "evidence": "",
+    "implementation": "internal/model/resources.go",
+    "tests": [
+      "internal/model/resources_test.go"
+    ],
+    "status": "implemented",
+    "evidence": "docs/m3_validation.md",
     "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
     "differs_from_original": true,
     "two_vm": false
@@ -1161,10 +1197,12 @@
       "docs/legacy/Client-strings.txt"
     ],
     "original_evidence": "ui_strings_only",
-    "implementation": "",
-    "tests": [],
-    "status": "not_started",
-    "evidence": "",
+    "implementation": "internal/model/resources.go",
+    "tests": [
+      "internal/model/resources_test.go"
+    ],
+    "status": "implemented",
+    "evidence": "docs/m3_validation.md",
     "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
     "differs_from_original": true,
     "two_vm": false
@@ -1179,10 +1217,12 @@
       "docs/legacy/Client-strings.txt"
     ],
     "original_evidence": "ui_strings_only",
-    "implementation": "",
-    "tests": [],
-    "status": "not_started",
-    "evidence": "",
+    "implementation": "internal/model/resources.go",
+    "tests": [
+      "internal/model/resources_test.go"
+    ],
+    "status": "implemented",
+    "evidence": "docs/m3_validation.md",
     "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
     "differs_from_original": true,
     "two_vm": false
@@ -1269,10 +1309,12 @@
       "Admin-Unit2.cpp.txt:103"
     ],
     "original_evidence": "ui_only",
-    "implementation": "",
-    "tests": [],
-    "status": "not_started",
-    "evidence": "",
+    "implementation": "internal/model/resources.go",
+    "tests": [
+      "internal/model/resources_test.go"
+    ],
+    "status": "implemented",
+    "evidence": "docs/m3_validation.md",
     "limitation": "Только учебная область",
     "differs_from_original": true,
     "two_vm": false
