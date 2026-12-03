@@ -1,0 +1,17 @@
+{
+  "source_sha256": "e9822ec7dd8e147375f1b4023cd4d22ab20d7cc27ac2850357159cb8b0b310fb",
+  "build_id": "e9822ec7dd8e1473",
+  "git_revision": "427ccbff521315e4f89d23d8383a3464e9751123",
+  "source_dirty": false,
+  "go_version": "go1.25.6",
+  "target": "windows/amd64",
+  "gui": "Walk",
+  "interactive_ui_verified": false,
+  "gofmt": "pass",
+  "vet": "pass",
+  "tests": "pass",
+  "race": "not_available: CGO=0; C compiler absent",
+  "checkout": "427ccbff521315e4f89d23d8383a3464e9751123",
+  "result": "Debug/Release/gofmt/vet/test passed from a new local checkout",
+  "line_endings": "canonical LF as checked out under .gitattributes"
+}
