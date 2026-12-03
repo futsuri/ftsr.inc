@@ -27,3 +27,21 @@ func TestServerLifecycleAndCleanup(t *testing.T) {
 		t.Fatal("ready I/O error ignored")
 	}
 }
+
+func TestNonInteractiveModes(t *testing.T) {
+	for _, tc := range []struct {
+		args []string
+		want bool
+	}{{nil, false}, {[]string{"--headless"}, true}, {[]string{"--headless=false"}, false}, {[]string{"--headless", "--headless=false"}, false}, {[]string{"--bad", "--headless"}, true}, {[]string{"--demo-helper"}, true}, {[]string{"--version"}, true}, {[]string{"--", "--headless"}, false}} {
+		if got := NonInteractive(tc.args); got != tc.want {
+			t.Fatal(tc.args, got)
+		}
+	}
+}
+func TestInvalidAgentName(t *testing.T) {
+	for _, name := range []string{" ", "bad\x00name"} {
+		if err := Run("Server", []string{"--headless", "--name", name, "--data", t.TempDir(), "--lifetime", "150ms"}, io.Discard); err == nil {
+			t.Fatal("invalid name accepted")
+		}
+	}
+}

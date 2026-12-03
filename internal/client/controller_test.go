@@ -5,10 +5,12 @@ import (
 	"complex/internal/sandbox"
 	"complex/internal/transport"
 	"context"
+	"encoding/json"
 	"net"
 	"os"
 	"path/filepath"
 	"strings"
+	"sync/atomic"
 	"testing"
 	"time"
 )
@@ -121,5 +123,154 @@ func TestRegistryPersistenceDiscovery(t *testing.T) {
 	}
 	if c.Nodes()[0].Online || len(c.Events("потерян")) != 1 {
 		t.Fatal("offline transition")
+	}
+}
+
+func TestLivePollingInterval(t *testing.T) {
+	c, err := New(t.TempDir())
+	if err != nil {
+		t.Fatal(err)
+	}
+	defer c.Close()
+	c.SetPreferences(false, 5000)
+	ctx, cancel := context.WithTimeout(context.Background(), time.Second)
+	defer cancel()
+	done := make(chan error, 1)
+	go func() { done <- c.WaitInterval(ctx) }()
+	time.Sleep(50 * time.Millisecond)
+	changed := time.Now()
+	c.SetPreferences(false, 100)
+	select {
+	case err := <-done:
+		if err != nil || time.Since(changed) > 500*time.Millisecond {
+			t.Fatal("interval did not update", err)
+		}
+	case <-ctx.Done():
+		t.Fatal("old interval still active")
+	}
+	c.SetPreferences(false, 5000)
+	cancelled, stop := context.WithCancel(context.Background())
+	stop()
+	if err = c.WaitInterval(cancelled); err == nil {
+		t.Fatal("wait cancellation ignored")
+	}
+}
+func TestRejectNulProfiles(t *testing.T) {
+	c, err := New(t.TempDir())
+	if err != nil {
+		t.Fatal(err)
+	}
+	defer c.Close()
+	for _, n := range []Node{{Name: "bad\x00name", Address: "127.0.0.1:1", TokenFile: "token"}, {Name: "name", Address: "127.0.0.1:1", TokenFile: "bad\x00token"}} {
+		if err = c.Register(n); err == nil {
+			t.Fatal("NUL profile accepted")
+		}
+	}
+	if len(c.Nodes()) != 0 {
+		t.Fatal("invalid profile registered")
+	}
+}
+
+func TestJournalCorruptionVisible(t *testing.T) {
+	directory := t.TempDir()
+	valid, _ := json.Marshal(Event{time.Now().UTC(), "Узел", "N12", "успех"})
+	nul, _ := json.Marshal(Event{time.Now().UTC(), "bad\x00node", "N12", "успех"})
+	data := append([]byte("{broken}\n"), nul...)
+	data = append(data, '\n')
+	data = append(data, valid...)
+	data = append(data, '\n')
+	if err := os.WriteFile(filepath.Join(directory, "events.jsonl"), data, 0600); err != nil {
+		t.Fatal(err)
+	}
+	c, err := New(directory)
+	if err != nil {
+		t.Fatal(err)
+	}
+	defer c.Close()
+	if len(c.Events("повреждённых")) != 1 || len(c.Events("Узел")) != 1 || len(c.Events("bad")) != 0 {
+		t.Fatal("corruption hidden or unsafe text retained", c.Events(""))
+	}
+}
+func TestOversizedJournalRejected(t *testing.T) {
+	directory := t.TempDir()
+	f, err := os.Create(filepath.Join(directory, "events.jsonl"))
+	if err != nil {
+		t.Fatal(err)
+	}
+	if err = f.Truncate(2*1024*1024 + 1); err != nil {
+		f.Close()
+		t.Fatal(err)
+	}
+	if err = f.Close(); err != nil {
+		t.Fatal(err)
+	}
+	if c, err := New(directory); err == nil {
+		c.Close()
+		t.Fatal("unbounded journal accepted")
+	}
+}
+
+func TestCancelledProbeKeepsAvailability(t *testing.T) {
+	directory := t.TempDir()
+	c, err := New(directory)
+	if err != nil {
+		t.Fatal(err)
+	}
+	defer c.Close()
+	tokenPath := filepath.Join(directory, "token")
+	token, err := transport.CreateToken(tokenPath)
+	if err != nil {
+		t.Fatal(err)
+	}
+	listener, err := net.Listen("tcp4", "127.0.0.1:0")
+	if err != nil {
+		t.Fatal(err)
+	}
+	serverCtx, stopServer := context.WithCancel(context.Background())
+	serverDone := make(chan error, 1)
+	entered := make(chan struct{})
+	release := make(chan struct{})
+	var slow atomic.Bool
+	engine := model.New("TEST")
+	server := transport.New(listener, token, func(ctx context.Context, r model.Request) model.Response {
+		if slow.Load() {
+			close(entered)
+			<-release
+		}
+		return engine.Execute(ctx, r)
+	})
+	go func() { serverDone <- server.Serve(serverCtx) }()
+	defer func() { stopServer(); <-serverDone }()
+	address := listener.Addr().String()
+	if err = c.Register(Node{Name: "TEST", Address: address, TokenFile: tokenPath}); err != nil {
+		t.Fatal(err)
+	}
+	if out, err := c.Action(context.Background(), address, "N12", model.Args{}); err != nil || !out.OK {
+		t.Fatal(err)
+	}
+	before := c.Nodes()[0]
+	slow.Store(true)
+	requestCtx, cancel := context.WithCancel(context.Background())
+	done := make(chan error, 1)
+	go func() { _, err := c.Action(requestCtx, address, "N12", model.Args{}); done <- err }()
+	select {
+	case <-entered:
+	case <-time.After(time.Second):
+		close(release)
+		t.Fatal("probe did not start")
+	}
+	cancel()
+	close(release)
+	select {
+	case err := <-done:
+		if err == nil {
+			t.Fatal("cancellation ignored")
+		}
+	case <-time.After(time.Second):
+		t.Fatal("cancelled call leaked")
+	}
+	after := c.Nodes()[0]
+	if !after.Online || !after.Updated.Equal(before.Updated) || len(c.Events("потерян")) != 0 || len(c.Events("отменено")) != 1 {
+		t.Fatal("user cancellation became a false node-loss event")
 	}
 }

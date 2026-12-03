@@ -1,5 +1,5 @@
 {
-  "build_id": "339dd84854a8dcdd",
+  "build_id": "0a6a8dcd287c021f",
   "requirements": 72,
   "modes": {
     "R": 9,
@@ -23,5 +23,9 @@
   ],
   "junction_verified": true,
   "write_fault_injection_verified": true,
-  "passed_test_events": 107
+  "passed_test_events": 117,
+  "notification_policy_verified": true,
+  "live_interval_verified": true,
+  "cancel_keeps_availability_verified": true,
+  "journal_recovery_verified": true
 }

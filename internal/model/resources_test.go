@@ -154,3 +154,17 @@ func TestResourceFeatures(t *testing.T) {
 		}
 	}
 }
+
+func TestRejectNulArguments(t *testing.T) {
+	e := fixture(t)
+	for _, r := range []Request{{Operation: "F15", Args: Args{Text: "bad\x00message"}}, {Operation: "F03", Args: Args{Name: "bad\x00share", Path: "empty"}}, {Operation: "A15", Args: Args{Value: "100\x00"}}} {
+		out := e.Execute(context.Background(), r)
+		if out.OK {
+			t.Fatal("NUL argument accepted", r.Operation)
+		}
+	}
+	s := e.Snapshot()
+	if s.Message != "" || len(s.Shares) != 1 {
+		t.Fatal("invalid input mutated state")
+	}
+}

@@ -44,6 +44,9 @@ func Run(role string, args []string, stdout io.Writer) (runErr error) {
 	name := flags.String("name", "УЧЕБНЫЙ УЗЕЛ", "Имя учебного агента")
 	lifetime := flags.Duration("lifetime", 0, "Ограничение времени тестового процесса")
 	if err := flags.Parse(args); err != nil {
+		if errors.Is(err, flag.ErrHelp) {
+			return nil
+		}
 		return err
 	}
 	if flags.NArg() != 0 {
@@ -58,6 +61,9 @@ func Run(role string, args []string, stdout io.Writer) (runErr error) {
 		defer timer.Stop()
 		<-timer.C
 		return nil
+	}
+	if strings.TrimSpace(*name) == "" || len(*name) > 80 || strings.IndexByte(*name, 0) >= 0 {
+		return errors.New("неправильное имя учебного узла")
 	}
 	ctx, cancel := signal.NotifyContext(context.Background(), os.Interrupt)
 	defer cancel()

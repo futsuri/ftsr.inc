@@ -82,7 +82,7 @@ func runClient(config Config) error {
 	var scanCancel context.CancelFunc
 	generation := 0
 	busy := false
-	lastSound := time.Time{}
+	notifications := newNotificationCursor(time.Now().UTC())
 	currentID := func() string {
 		if actionCombo == nil {
 			return ""
@@ -167,18 +167,11 @@ func runClient(config Config) error {
 		}
 		showDetail()
 		refreshJournal()
-		if sound.Checked() {
-			events := c.Events("доступность")
-			if len(events) > 0 {
-				last := events[len(events)-1].Time
-				if last.After(lastSound) {
-					if !lastSound.IsZero() {
-						win.MessageBeep(0x40)
-					}
-					lastSound = last
-				}
-			}
+
+		if notifications.consumeEvents(c.Events(""), sound.Checked()) {
+			win.MessageBeep(0x40)
 		}
+
 	}
 	updateForm := func() {
 		if notice == nil {
@@ -247,7 +240,7 @@ func runClient(config Config) error {
 			status.SetText(err.Error())
 			return
 		}
-		delay := time.Duration(interval.Value()) * time.Millisecond
+		c.SetPreferences(sound.Checked(), int(interval.Value()))
 		repeat := periodic.Checked()
 		scanCtx, stop := context.WithCancel(ctx)
 		scanCancel = stop
@@ -273,13 +266,7 @@ func runClient(config Config) error {
 				if err != nil || !repeat {
 					break
 				}
-				timer := time.NewTimer(delay)
-				select {
-				case <-scanCtx.Done():
-					timer.Stop()
-					err = scanCtx.Err()
-				case <-timer.C:
-				}
+				err = c.WaitInterval(scanCtx)
 				if err != nil {
 					break
 				}
@@ -323,11 +310,15 @@ func runClient(config Config) error {
 			defer workers.Done()
 			rows := [][]string{}
 			trees := []*ValueNode{}
+			var expanded *model.State
 			for _, n := range targets {
 				if ctx.Err() != nil {
 					break
 				}
 				out, err := c.Action(ctx, n.Address, id, args)
+				if id == "X05" && out.OK && expanded == nil {
+					expanded = out.State
+				}
 				result := "Выполнено"
 				if err != nil {
 					result = err.Error()
@@ -350,9 +341,9 @@ func runClient(config Config) error {
 				tree.reset(trees)
 				busy = false
 				status.SetText("Завершено · результаты по каждому узлу ниже")
-				if id == "X05" {
-					if n := currentNode(); n != nil && n.State != nil {
-						showExpanded(w, n.State)
+				if expanded != nil {
+					if err := showExpanded(w, expanded); err != nil {
+						status.SetText("Не удалось открыть учебный экран: " + err.Error())
 					}
 				}
 				refresh()
@@ -380,7 +371,11 @@ func runClient(config Config) error {
 				refresh()
 			}
 		}}}},
-		d.GroupBox{Title: "Поиск по учебному реестру", Layout: d.VBox{}, Children: []d.Widget{d.ComboBox{AssignTo: &discoveryMode, Model: []string{"Широковещательная модель: зарегистрированные узлы", "Поиск в учебном диапазоне IPv4"}, CurrentIndex: 0}, d.Label{Text: "Фильтр IPv4. Реальная сеть не перебирается."}, d.LineEdit{AssignTo: &startAddress, Text: "127.0.0.1"}, d.LineEdit{AssignTo: &endAddress, Text: "127.255.255.254"}, d.CheckBox{AssignTo: &periodic, Text: "Периодический поиск"}, d.NumberEdit{AssignTo: &interval, MinValue: 100, MaxValue: 60000, Value: 1000, Suffix: " мс"}, d.CheckBox{AssignTo: &sound, Text: "Звук появления / потери узла", OnCheckedChanged: func() {
+		d.GroupBox{Title: "Поиск по учебному реестру", Layout: d.VBox{}, Children: []d.Widget{d.ComboBox{AssignTo: &discoveryMode, Model: []string{"Широковещательная модель: зарегистрированные узлы", "Поиск в учебном диапазоне IPv4"}, CurrentIndex: 0}, d.Label{Text: "Фильтр IPv4. Реальная сеть не перебирается."}, d.LineEdit{AssignTo: &startAddress, Text: "127.0.0.1"}, d.LineEdit{AssignTo: &endAddress, Text: "127.255.255.254"}, d.CheckBox{AssignTo: &periodic, Text: "Периодический поиск"}, d.NumberEdit{AssignTo: &interval, MinValue: 100, MaxValue: 60000, Value: 1000, Suffix: " мс", OnValueChanged: func() {
+			if interval != nil && sound != nil {
+				c.SetPreferences(sound.Checked(), int(interval.Value()))
+			}
+		}}, d.CheckBox{AssignTo: &sound, Text: "Звук появления / потери узла", OnCheckedChanged: func() {
 			if sound != nil {
 				c.SetPreferences(sound.Checked(), int(interval.Value()))
 			}
@@ -424,6 +419,12 @@ func runClient(config Config) error {
 	sectionCombo.SetCurrentIndex(0)
 	setActions()
 	refresh()
+	for _, event := range c.Events("") {
+		if event.Action == "ошибка журнала" {
+			status.SetText("Обнаружены повреждённые записи журнала; подробности на вкладке Журнал.")
+			break
+		}
+	}
 
 	workers.Add(1)
 	go func() {
@@ -528,11 +529,12 @@ func runServer(config Config) error {
 	return nil
 }
 
-func showExpanded(owner walk.Form, state *model.State) {
+func showExpanded(owner walk.Form, state *model.State) error {
 	var dialog *walk.Dialog
 	var screen *walk.CustomWidget
-	settings := d.Dialog{AssignTo: &dialog, Title: "Complex · Расширенный учебный экран", Size: d.Size{Width: 1100, Height: 800}, MinSize: d.Size{Width: 800, Height: 600}, Layout: d.VBox{}, Children: []d.Widget{d.Label{Text: "Синтетический учебный кадр. Реальный экран не снимается."}, d.CustomWidget{AssignTo: &screen, PaintMode: d.PaintBuffered, InvalidatesOnResize: true, MinSize: d.Size{Height: 450}, Paint: func(canvas *walk.Canvas, bounds walk.Rectangle) error {
+	settings := d.Dialog{AssignTo: &dialog, Title: "Complex · Учебный экран: " + state.Name, Size: d.Size{Width: 1100, Height: 800}, MinSize: d.Size{Width: 800, Height: 600}, Layout: d.VBox{}, Children: []d.Widget{d.Label{Text: "Синтетический учебный кадр. Реальный экран не снимается."}, d.CustomWidget{AssignTo: &screen, PaintMode: d.PaintBuffered, InvalidatesOnResize: true, MinSize: d.Size{Height: 450}, Paint: func(canvas *walk.Canvas, bounds walk.Rectangle) error {
 		return paintScreen(canvas, screen.ClientBounds(), screen.Font(), state)
 	}}, d.PushButton{Text: "Закрыть просмотр", OnClicked: func() { dialog.Accept() }}}}
-	_, _ = settings.Run(owner)
+	_, err := settings.Run(owner)
+	return err
 }

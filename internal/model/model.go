@@ -161,6 +161,12 @@ func (e *Engine) Execute(ctx context.Context, r Request) Response {
 	} else if strings.Contains(f.Mode, "L") {
 		out.Notice = "Синтетические данные / выделенная учебная область"
 	}
+	for _, value := range []string{r.Args.Name, r.Args.Path, r.Args.To, r.Args.Text, r.Args.Value} {
+		if strings.IndexByte(value, 0) >= 0 {
+			out.Error = "нулевой символ в параметрах запрещён"
+			return out
+		}
+	}
 	switch r.Operation {
 	case "N01":
 		if e.laboratory {

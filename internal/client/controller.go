@@ -8,6 +8,7 @@ import (
 	"context"
 	"encoding/json"
 	"errors"
+	"fmt"
 	"io"
 	"net"
 	"net/netip"
@@ -41,13 +42,14 @@ type Event struct {
 
 // Controller владеет реестром и журналом администратора.
 type Controller struct {
-	box        *sandbox.Box
-	mu         sync.Mutex
-	nodes      []Node
-	events     []Event
-	directory  string
-	Sound      bool
-	IntervalMS int
+	preferencesChanged chan struct{}
+	box                *sandbox.Box
+	mu                 sync.Mutex
+	nodes              []Node
+	events             []Event
+	directory          string
+	Sound              bool
+	IntervalMS         int
 }
 
 // New читает ранее сохранённые настройки и ограниченный журнал.
@@ -55,7 +57,7 @@ func New(directory string) (*Controller, error) {
 	if err := os.MkdirAll(directory, 0700); err != nil {
 		return nil, err
 	}
-	c := &Controller{directory: directory, IntervalMS: 1000}
+	c := &Controller{directory: directory, IntervalMS: 1000, preferencesChanged: make(chan struct{}, 1)}
 	settings, err := os.Open(filepath.Join(directory, "settings.json"))
 	var b []byte
 	if err == nil {
@@ -92,19 +94,35 @@ func New(directory string) (*Controller, error) {
 	f, err := os.Open(filepath.Join(directory, "events.jsonl"))
 	if err == nil {
 		defer f.Close()
+		info, err := f.Stat()
+		if err != nil {
+			return nil, err
+		}
+		if info.Size() > 2*1024*1024 {
+			return nil, errors.New("журнал превышает 2 МиБ")
+		}
+		malformed := 0
 		sc := bufio.NewScanner(f)
 		sc.Buffer(make([]byte, 4096), 65536)
 		for sc.Scan() {
 			var e Event
-			if json.Unmarshal(sc.Bytes(), &e) == nil {
+			if json.Unmarshal(sc.Bytes(), &e) == nil && !e.Time.IsZero() && e.Node != "" && e.Action != "" && e.Result != "" && len(e.Node) <= 80 && len(e.Action) <= 64 && len(e.Result) <= 128 && strings.IndexByte(e.Node+e.Action+e.Result, 0) < 0 {
 				c.events = append(c.events, e)
 				if len(c.events) > 500 {
 					c.events = c.events[1:]
 				}
+			} else {
+				malformed++
 			}
 		}
 		if err = sc.Err(); err != nil {
 			return nil, err
+		}
+		if malformed > 0 {
+			c.events = append(c.events, Event{time.Now().UTC(), "Client", "ошибка журнала", fmt.Sprintf("Пропущено повреждённых записей: %d", malformed)})
+			if len(c.events) > 500 {
+				c.events = c.events[1:]
+			}
 		}
 	} else if !os.IsNotExist(err) {
 		return nil, err
@@ -128,7 +146,7 @@ func (c *Controller) Register(n Node) error {
 			return err
 		}
 	}
-	if len(n.Name) < 1 || len(n.Name) > 80 || len(n.TokenFile) > 1024 {
+	if strings.TrimSpace(n.Name) == "" || len(n.Name) > 80 || n.TokenFile == "" || len(n.TokenFile) > 1024 || strings.IndexByte(n.Name, 0) >= 0 || strings.IndexByte(n.TokenFile, 0) >= 0 {
 		return errors.New("неправильный профиль")
 	}
 	c.mu.Lock()
@@ -143,6 +161,9 @@ func (c *Controller) Register(n Node) error {
 	}
 	n.State = nil
 	n.Online = false
+	n.LastError = ""
+	n.LatencyMS = 0
+	n.Updated = time.Time{}
 	c.nodes = append(c.nodes, n)
 	return nil
 }
@@ -252,6 +273,10 @@ func (c *Controller) Action(ctx context.Context, address, op string, args model.
 	}
 	c.mu.Lock()
 	defer c.mu.Unlock()
+	if errors.Is(ctx.Err(), context.Canceled) {
+		recordErr := c.record(Event{time.Now().UTC(), target.Name, op, "отменено, результат не получен"})
+		return out, errors.Join(context.Canceled, recordErr)
+	}
 	if err == nil && out.OK && op == "F20" {
 		content, ok := out.Data.(string)
 		if !ok || content != sandbox.Content {
@@ -350,8 +375,8 @@ func (c *Controller) Poll(ctx context.Context, interval time.Duration, update fu
 	if interval < 100*time.Millisecond || interval > time.Minute {
 		return errors.New("интервал 100–60000 мс")
 	}
-	ticker := time.NewTicker(interval)
-	defer ticker.Stop()
+	enabled, _ := c.Preferences()
+	c.SetPreferences(enabled, int(interval.Milliseconds()))
 	for {
 		if err := c.Scan(ctx, "", "", nil); err != nil {
 			return err
@@ -359,12 +384,11 @@ func (c *Controller) Poll(ctx context.Context, interval time.Duration, update fu
 		if update != nil {
 			update()
 		}
-		select {
-		case <-ctx.Done():
-			return ctx.Err()
-		case <-ticker.C:
+		if err := c.WaitInterval(ctx); err != nil {
+			return err
 		}
 	}
+
 }
 
 // SetPreferences сериализует изменения настроек вместе с сохранением.
@@ -372,8 +396,12 @@ func (c *Controller) SetPreferences(sound bool, interval int) {
 	c.mu.Lock()
 	defer c.mu.Unlock()
 	c.Sound = sound
-	if interval >= 100 && interval <= 60000 {
+	if interval >= 100 && interval <= 60000 && interval != c.IntervalMS {
 		c.IntervalMS = interval
+		select {
+		case c.preferencesChanged <- struct{}{}:
+		default:
+		}
 	}
 }
 
@@ -392,4 +420,22 @@ func (c *Controller) Close() error {
 		return c.box.Close()
 	}
 	return nil
+}
+
+// WaitInterval пересчитывает уже запущенное ожидание после изменения настроек; отмена немедленная.
+func (c *Controller) WaitInterval(ctx context.Context) error {
+	_, ms := c.Preferences()
+	timer := time.NewTimer(time.Duration(ms) * time.Millisecond)
+	defer timer.Stop()
+	for {
+		select {
+		case <-ctx.Done():
+			return ctx.Err()
+		case <-timer.C:
+			return nil
+		case <-c.preferencesChanged:
+			_, ms = c.Preferences()
+			timer.Reset(time.Duration(ms) * time.Millisecond)
+		}
+	}
 }
