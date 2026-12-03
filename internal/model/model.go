@@ -1,0 +1,178 @@
+package model
+
+import (
+	"context"
+	_ "embed"
+	"encoding/json"
+	"errors"
+	"net"
+	"os"
+	"runtime"
+	"sync"
+	"time"
+)
+
+// Feature связывает стабильный ID с видимой границей реализации.
+type Feature struct {
+	ID       string `json:"id"`
+	Name     string `json:"name"`
+	Mode     string `json:"mode"`
+	Expected string `json:"expected"`
+}
+
+//go:embed catalog.json
+var catalogData []byte
+
+// Catalog возвращает независимый каталог для UI и проверок матрицы.
+func Catalog() []Feature {
+	var out []Feature
+	if err := json.Unmarshal(catalogData, &out); err != nil {
+		panic(err)
+	}
+	return out
+}
+
+// Lookup находит только явно утверждённые операции.
+func Lookup(id string) (Feature, bool) {
+	for _, f := range Catalog() {
+		if f.ID == id {
+			return f, true
+		}
+	}
+	return Feature{}, false
+}
+
+// Args содержит фиксированные параметры безопасных операций; команды ОС здесь отсутствуют.
+type Args struct {
+	Name    string `json:"name,omitempty"`
+	Path    string `json:"path,omitempty"`
+	To      string `json:"to,omitempty"`
+	Text    string `json:"text,omitempty"`
+	Value   string `json:"value,omitempty"`
+	Enabled *bool  `json:"enabled,omitempty"`
+}
+
+// Request — единственный тип запроса версии 1.
+type Request struct {
+	Version   int    `json:"version"`
+	ID        string `json:"id"`
+	Token     string `json:"token"`
+	Operation string `json:"operation"`
+	Args      Args   `json:"args"`
+}
+
+// Response никогда не отражает токен или неограниченный входной текст.
+type Response struct {
+	Version int    `json:"version"`
+	ID      string `json:"id"`
+	OK      bool   `json:"ok"`
+	Error   string `json:"error,omitempty"`
+	Mode    string `json:"mode,omitempty"`
+	Notice  string `json:"notice,omitempty"`
+	State   *State `json:"state,omitempty"`
+	Data    any    `json:"data,omitempty"`
+}
+
+// State описывает исключительно учебную станцию; реальная ОС не изменяется.
+type State struct {
+	Name            string
+	Address         string
+	Source          string
+	Updated         time.Time
+	Message         string
+	Power           string
+	Monitor         bool
+	Keyboard        bool
+	Mouse           bool
+	Tray            bool
+	Taskbar         bool
+	Desktop         bool
+	StartMenu       bool
+	Locked          bool
+	Cursor          bool
+	AntiManager     bool
+	Peripheral      bool
+	Hotkeys         bool
+	Width           int
+	Height          int
+	RefreshHz       int
+	FrameIntervalMS int
+	Observing       bool
+	Frame           uint64
+	Load            []int
+	PersistentLoad  bool
+	Session         bool
+	Shares          map[string]string
+	OpenFiles       map[string]string
+	Processes       map[string]string
+}
+
+// Engine владеет состоянием одного агента. Snapshot всегда возвращает копию.
+type Engine struct {
+	mu    sync.Mutex
+	state State
+}
+
+// New создаёт независимый экземпляр модели.
+func New(name string) *Engine { e := &Engine{}; e.reset(name); return e }
+func (e *Engine) reset(name string) {
+	e.state = State{Name: name, Address: "127.0.0.1", Source: "Синтетический профиль", Updated: time.Now().UTC(), Power: "включён", Monitor: true, Tray: true, Taskbar: true, Desktop: true, Session: true, Width: 1280, Height: 720, RefreshHz: 60, FrameIntervalMS: 1000, Shares: map[string]string{"Образцы": "samples"}, OpenFiles: map[string]string{"demo-1": "samples/пример.txt"}, Processes: map[string]string{}}
+}
+func (e *Engine) snapshot() State {
+	b, _ := json.Marshal(e.state)
+	var s State
+	_ = json.Unmarshal(b, &s)
+	return s
+}
+
+// Snapshot безопасен при одновременном опросе из GUI и транспорта.
+func (e *Engine) Snapshot() State { e.mu.Lock(); defer e.mu.Unlock(); return e.snapshot() }
+
+// Execute не выполняет произвольных команд и отклоняет не реализованные ID.
+func (e *Engine) Execute(ctx context.Context, r Request) Response {
+	if err := ctx.Err(); err != nil {
+		return Response{Version: 1, ID: r.ID, Error: "отменено"}
+	}
+	e.mu.Lock()
+	defer e.mu.Unlock()
+	out := Response{Version: 1, ID: r.ID}
+	f, ok := Lookup(r.Operation)
+	if !ok {
+		out.Error = "неизвестная операция"
+		return out
+	}
+	out.Mode = f.Mode
+	switch r.Operation {
+	case "N01":
+		name, err := os.Hostname()
+		if err != nil {
+			out.Error = "имя узла недоступно"
+			return out
+		}
+		out.Data = map[string]any{"name": name, "address": "127.0.0.1", "os": runtime.GOOS, "arch": runtime.GOARCH, "source": "локальная read-only диагностика"}
+	case "N07", "N12":
+	case "X04":
+		e.reset(e.state.Name)
+	default:
+		out.Error = "операция ещё не реализована"
+		return out
+	}
+	e.state.Updated = time.Now().UTC()
+	s := e.snapshot()
+	out.State = &s
+	out.OK = true
+	return out
+}
+
+// ValidateAddress допускает числовой IPv4 loopback; имена не могут сменить адрес после DNS.
+func ValidateAddress(address string) error {
+	host, port, err := net.SplitHostPort(address)
+	if err != nil || port == "" {
+		return errors.New("нужен IPv4:порт")
+	}
+	ip := net.ParseIP(host)
+	if ip == nil || !ip.IsLoopback() || ip.To4() == nil {
+		return errors.New("разрешён только IPv4 loopback")
+	}
+	return nil
+}

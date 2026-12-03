@@ -9,11 +9,15 @@
       "docs/legacy/Admin-Unit1.cpp.txt"
     ],
     "original_evidence": "client_source",
-    "implementation": "",
-    "tests": [],
-    "status": "not_started",
-    "evidence": "",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "implementation": "internal/model/model.go",
+    "tests": [
+      "internal/client/controller_test.go",
+      "internal/transport/transport_test.go",
+      "tests/integration/process_test.go"
+    ],
+    "status": "implemented",
+    "evidence": "docs/m2_validation.md",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. GUI ещё не связан.",
     "differs_from_original": true,
     "two_vm": false
   },
@@ -27,11 +31,15 @@
       "docs/legacy/Admin-Unit1.cpp.txt"
     ],
     "original_evidence": "client_source",
-    "implementation": "",
-    "tests": [],
-    "status": "not_started",
-    "evidence": "",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "implementation": "internal/client/controller.go",
+    "tests": [
+      "internal/client/controller_test.go",
+      "internal/transport/transport_test.go",
+      "tests/integration/process_test.go"
+    ],
+    "status": "implemented",
+    "evidence": "docs/m2_validation.md",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. GUI ещё не связан.",
     "differs_from_original": true,
     "two_vm": false
   },
@@ -45,11 +53,15 @@
       "docs/legacy/Admin-Unit1.cpp.txt"
     ],
     "original_evidence": "client_source",
-    "implementation": "",
-    "tests": [],
-    "status": "not_started",
-    "evidence": "",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "implementation": "internal/client/controller.go",
+    "tests": [
+      "internal/client/controller_test.go",
+      "internal/transport/transport_test.go",
+      "tests/integration/process_test.go"
+    ],
+    "status": "implemented",
+    "evidence": "docs/m2_validation.md",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. GUI ещё не связан.",
     "differs_from_original": true,
     "two_vm": false
   },
@@ -63,11 +75,15 @@
       "docs/legacy/Admin-Unit1.cpp.txt"
     ],
     "original_evidence": "client_source",
-    "implementation": "",
-    "tests": [],
-    "status": "not_started",
-    "evidence": "",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "implementation": "internal/client/controller.go",
+    "tests": [
+      "internal/client/controller_test.go",
+      "internal/transport/transport_test.go",
+      "tests/integration/process_test.go"
+    ],
+    "status": "implemented",
+    "evidence": "docs/m2_validation.md",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. GUI ещё не связан.",
     "differs_from_original": true,
     "two_vm": false
   },
@@ -81,11 +97,15 @@
       "docs/legacy/Admin-Unit1.cpp.txt"
     ],
     "original_evidence": "client_source",
-    "implementation": "",
-    "tests": [],
-    "status": "not_started",
-    "evidence": "",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "implementation": "internal/client/controller.go",
+    "tests": [
+      "internal/client/controller_test.go",
+      "internal/transport/transport_test.go",
+      "tests/integration/process_test.go"
+    ],
+    "status": "implemented",
+    "evidence": "docs/m2_validation.md",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. GUI ещё не связан.",
     "differs_from_original": true,
     "two_vm": false
   },
@@ -99,11 +119,15 @@
       "docs/legacy/Admin-Unit1.cpp.txt"
     ],
     "original_evidence": "client_source",
-    "implementation": "",
-    "tests": [],
-    "status": "not_started",
-    "evidence": "",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "implementation": "internal/client/controller.go",
+    "tests": [
+      "internal/client/controller_test.go",
+      "internal/transport/transport_test.go",
+      "tests/integration/process_test.go"
+    ],
+    "status": "implemented",
+    "evidence": "docs/m2_validation.md",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. GUI ещё не связан.",
     "differs_from_original": true,
     "two_vm": false
   },
@@ -117,11 +141,15 @@
       "docs/legacy/Admin-Unit1.cpp.txt"
     ],
     "original_evidence": "client_source",
-    "implementation": "",
-    "tests": [],
-    "status": "not_started",
-    "evidence": "",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "implementation": "internal/client/controller.go",
+    "tests": [
+      "internal/client/controller_test.go",
+      "internal/transport/transport_test.go",
+      "tests/integration/process_test.go"
+    ],
+    "status": "implemented",
+    "evidence": "docs/m2_validation.md",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. GUI ещё не связан.",
     "differs_from_original": true,
     "two_vm": false
   },
@@ -135,11 +163,15 @@
       "docs/legacy/Admin-Unit1.cpp.txt"
     ],
     "original_evidence": "client_source",
-    "implementation": "",
-    "tests": [],
-    "status": "not_started",
-    "evidence": "",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "implementation": "internal/client/controller.go",
+    "tests": [
+      "internal/client/controller_test.go",
+      "internal/transport/transport_test.go",
+      "tests/integration/process_test.go"
+    ],
+    "status": "implemented",
+    "evidence": "docs/m2_validation.md",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. GUI ещё не связан.",
     "differs_from_original": true,
     "two_vm": false
   },
@@ -153,11 +185,15 @@
       "docs/legacy/Admin-Unit1.cpp.txt"
     ],
     "original_evidence": "client_source",
-    "implementation": "",
-    "tests": [],
-    "status": "not_started",
-    "evidence": "",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "implementation": "internal/client/controller.go",
+    "tests": [
+      "internal/client/controller_test.go",
+      "internal/transport/transport_test.go",
+      "tests/integration/process_test.go"
+    ],
+    "status": "implemented",
+    "evidence": "docs/m2_validation.md",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. GUI ещё не связан.",
     "differs_from_original": true,
     "two_vm": false
   },
@@ -171,11 +207,15 @@
       "docs/legacy/Admin-Unit1.cpp.txt"
     ],
     "original_evidence": "client_source",
-    "implementation": "",
-    "tests": [],
-    "status": "not_started",
-    "evidence": "",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "implementation": "internal/client/controller.go",
+    "tests": [
+      "internal/client/controller_test.go",
+      "internal/transport/transport_test.go",
+      "tests/integration/process_test.go"
+    ],
+    "status": "implemented",
+    "evidence": "docs/m2_validation.md",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. GUI ещё не связан.",
     "differs_from_original": true,
     "two_vm": false
   },
@@ -189,11 +229,15 @@
       "docs/legacy/Admin-Unit1.cpp.txt"
     ],
     "original_evidence": "client_source",
-    "implementation": "",
-    "tests": [],
-    "status": "not_started",
-    "evidence": "",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "implementation": "internal/client/controller.go",
+    "tests": [
+      "internal/client/controller_test.go",
+      "internal/transport/transport_test.go",
+      "tests/integration/process_test.go"
+    ],
+    "status": "implemented",
+    "evidence": "docs/m2_validation.md",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. GUI ещё не связан.",
     "differs_from_original": true,
     "two_vm": false
   },
@@ -207,11 +251,15 @@
       "docs/legacy/Admin-Unit1.cpp.txt"
     ],
     "original_evidence": "client_source",
-    "implementation": "",
-    "tests": [],
-    "status": "not_started",
-    "evidence": "",
-    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют.",
+    "implementation": "internal/client/controller.go",
+    "tests": [
+      "internal/client/controller_test.go",
+      "internal/transport/transport_test.go",
+      "tests/integration/process_test.go"
+    ],
+    "status": "implemented",
+    "evidence": "docs/m2_validation.md",
+    "limitation": "Исполнение оригинальным агентом не подтверждено: исходники отсутствуют. GUI ещё не связан.",
     "differs_from_original": true,
     "two_vm": false
   },

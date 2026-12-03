@@ -1,12 +1,14 @@
 package main
 
 import (
-	"complex/internal/ui"
+	"complex/internal/app"
 	"log"
+	"os"
 )
 
 func main() {
-	if err := ui.Run("Client"); err != nil {
-		log.Fatal(err)
+	if err := app.Run("Client", os.Args[1:], os.Stdout); err != nil {
+		log.Print(err)
+		os.Exit(1)
 	}
 }
