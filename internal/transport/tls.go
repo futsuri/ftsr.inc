@@ -23,7 +23,7 @@ type Laboratory struct {
 
 // ValidateLaboratoryAddress разрешает только числовой loopback или частный IPv4 лаборатории.
 func ValidateLaboratoryAddress(address string) error {
-	host, _, err := net.SplitHostPort(address)
+	host, port, err := net.SplitHostPort(address)
 	if err != nil {
 		return err
 	}
@@ -31,7 +31,7 @@ func ValidateLaboratoryAddress(address string) error {
 	if ip == nil || ip.To4() == nil || (!ip.IsLoopback() && !ip.IsPrivate()) {
 		return errors.New("нужен частный IPv4 лаборатории")
 	}
-	return nil
+	return model.ValidatePort(port)
 }
 
 // TLSConfig требует CA-проверку, TLS 1.3 и совпадение заранее зарегистрированного сертификата.

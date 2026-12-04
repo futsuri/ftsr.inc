@@ -10,6 +10,7 @@ import (
 	"net"
 	"os"
 	"runtime"
+	"strconv"
 	"strings"
 	"sync"
 	"time"
@@ -210,17 +211,28 @@ func (e *Engine) Execute(ctx context.Context, r Request) Response {
 	return out
 }
 
+// ErrInvalidPort обозначает порт вне числового диапазона TCP.
+var ErrInvalidPort = errors.New("порт должен быть числом от 0 до 65535")
+
+// ValidatePort проверяет десятичный порт. Ноль оставлен для динамической привязки слушателя.
+func ValidatePort(port string) error {
+	if _, err := strconv.ParseUint(port, 10, 16); err != nil {
+		return ErrInvalidPort
+	}
+	return nil
+}
+
 // ValidateAddress допускает числовой IPv4 loopback; имена не могут сменить адрес после DNS.
 func ValidateAddress(address string) error {
 	host, port, err := net.SplitHostPort(address)
-	if err != nil || port == "" {
+	if err != nil {
 		return errors.New("нужен IPv4:порт")
 	}
 	ip := net.ParseIP(host)
 	if ip == nil || !ip.IsLoopback() || ip.To4() == nil {
 		return errors.New("разрешён только IPv4 loopback")
 	}
-	return nil
+	return ValidatePort(port)
 }
 
 // Attach назначает принадлежащие экземпляру ресурсы до начала обслуживания.

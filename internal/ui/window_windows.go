@@ -420,8 +420,8 @@ func runClient(config Config) error {
 	setActions()
 	refresh()
 	for _, event := range c.Events("") {
-		if event.Action == "ошибка журнала" {
-			status.SetText("Обнаружены повреждённые записи журнала; подробности на вкладке Журнал.")
+		if event.Action == "ошибка журнала" || event.Action == "ошибка настроек" {
+			status.SetText("Пропущены некорректные записи; подробности на вкладке Журнал.")
 			break
 		}
 	}

@@ -6,6 +6,7 @@ import (
 	"complex/internal/transport"
 	"context"
 	"encoding/json"
+	"errors"
 	"net"
 	"os"
 	"path/filepath"
@@ -123,6 +124,48 @@ func TestRegistryPersistenceDiscovery(t *testing.T) {
 	}
 	if c.Nodes()[0].Online || len(c.Events("потерян")) != 1 {
 		t.Fatal("offline transition")
+	}
+}
+
+func TestRegistryRejectsInvalidPortsAndRecoversLegacySettings(t *testing.T) {
+	directory := t.TempDir()
+	path := filepath.Join(directory, "settings.json")
+	settings := []byte(`{"Nodes":[
+		{"Name":"Valid","Address":"127.0.0.1:65535","TokenFile":"valid.txt"},
+		{"Name":"Legacy","Address":"127.0.0.1:99999","TokenFile":"legacy.txt"}
+	],"Sound":true,"IntervalMS":2375}`)
+	if err := os.WriteFile(path, settings, 0600); err != nil {
+		t.Fatal(err)
+	}
+	c, err := New(directory)
+	if err != nil {
+		t.Fatal(err)
+	}
+	defer c.Close()
+	if nodes := c.Nodes(); len(nodes) != 1 || nodes[0].Address != "127.0.0.1:65535" {
+		t.Fatalf("loaded registry: %+v", nodes)
+	}
+	if sound, interval := c.Preferences(); !sound || interval != 2375 {
+		t.Fatalf("loaded preferences: %v, %d", sound, interval)
+	}
+	if events := c.Events("ошибка настроек"); len(events) != 1 || !strings.Contains(events[0].Result, "неверным портом") {
+		t.Fatalf("missing recovery event: %+v", events)
+	}
+	saved, err := os.ReadFile(path)
+	if err != nil || string(saved) != string(settings) {
+		t.Fatalf("loading rewrote settings: %v", err)
+	}
+	for _, port := range []string{"99999", "http", "-1", ""} {
+		local := Node{Name: "Local", Address: "127.0.0.1:" + port, TokenFile: "test.txt"}
+		lab := Node{Name: "Lab", Address: "192.168.56.11:" + port, TokenFile: "test.txt", Laboratory: &transport.Laboratory{}}
+		for _, node := range []Node{local, lab} {
+			if err := c.Register(node); !errors.Is(err, model.ErrInvalidPort) {
+				t.Errorf("Register(%q) = %v, want invalid port", node.Address, err)
+			}
+		}
+	}
+	if len(c.Nodes()) != 1 {
+		t.Fatal("invalid node modified registry")
 	}
 }
 

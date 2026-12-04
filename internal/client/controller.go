@@ -58,6 +58,7 @@ func New(directory string) (*Controller, error) {
 		return nil, err
 	}
 	c := &Controller{directory: directory, IntervalMS: 1000, preferencesChanged: make(chan struct{}, 1)}
+	invalidPorts := 0
 	settings, err := os.Open(filepath.Join(directory, "settings.json"))
 	var b []byte
 	if err == nil {
@@ -80,7 +81,9 @@ func New(directory string) (*Controller, error) {
 			return nil, err
 		}
 		for _, n := range conf.Nodes {
-			if err = c.Register(n); err != nil {
+			if err := c.Register(n); errors.Is(err, model.ErrInvalidPort) {
+				invalidPorts++
+			} else if err != nil {
 				return nil, err
 			}
 		}
@@ -126,6 +129,12 @@ func New(directory string) (*Controller, error) {
 		}
 	} else if !os.IsNotExist(err) {
 		return nil, err
+	}
+	if invalidPorts > 0 {
+		c.events = append(c.events, Event{time.Now().UTC(), "Client", "ошибка настроек", fmt.Sprintf("Пропущено узлов с неверным портом: %d", invalidPorts)})
+		if len(c.events) > 500 {
+			c.events = c.events[1:]
+		}
 	}
 	box, err := sandbox.New(directory)
 	if err != nil {
