@@ -1,5 +1,5 @@
 {
-  "build_id": "2686303c4708d245",
+  "build_id": "cf69df81ff76e982",
   "requirements": 72,
   "modes": {
     "R": 9,
@@ -19,17 +19,33 @@
     {
       "package": "complex/internal/sandbox",
       "test": "TestSymlinkBoundary"
+    },
+    {
+      "package": "complex/internal/ui",
+      "test": "TestServerWindowAcceptance",
+      "separate_result": "docs/evidence/ftsr-server-120.txt"
     }
   ],
   "junction_verified": true,
   "write_fault_injection_verified": true,
-  "passed_test_events": 121,
+  "passed_test_events": 127,
   "notification_policy_verified": true,
   "live_interval_verified": true,
   "cancel_keeps_availability_verified": true,
   "journal_recovery_verified": true,
   "live_network_monitoring_verified": true,
   "virtual_aspect_ratios_verified": true,
-  "native_windows_report": "docs/evidence/win10_windows.json",
-  "interactive_ui_partial_report": "docs/evidence/win10_interactive.md"
+  "native_windows_report": "docs/evidence/ftsr-release-120.json",
+  "interactive_ui_partial_report": "docs/evidence/ftsr_win10.md",
+  "raster_dpi": [
+    96,
+    120,
+    144,
+    168,
+    192
+  ],
+  "native_dpi": [
+    96,
+    120
+  ]
 }

@@ -1,0 +1,4 @@
+=== RUN   TestServerWindowAcceptance
+    acceptance_windows_test.go:178: window DPI=96; message, connection, accessible controls, reset and stop verified
+--- PASS: TestServerWindowAcceptance (1.52s)
+PASS

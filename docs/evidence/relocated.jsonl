@@ -1,24 +1,24 @@
-{"Time":"2026-12-04T21:41:43.4334022+03:00","Action":"start","Package":"complex/tests/integration"}
-{"Time":"2026-12-04T21:41:43.4618901+03:00","Action":"run","Package":"complex/tests/integration","Test":"TestSeparateProcesses"}
-{"Time":"2026-12-04T21:41:43.4618901+03:00","Action":"output","Package":"complex/tests/integration","Test":"TestSeparateProcesses","Output":"=== RUN   TestSeparateProcesses\n"}
-{"Time":"2026-12-04T21:41:43.9769727+03:00","Action":"run","Package":"complex/tests/integration","Test":"TestSeparateProcesses/F18"}
-{"Time":"2026-12-04T21:41:43.9769727+03:00","Action":"output","Package":"complex/tests/integration","Test":"TestSeparateProcesses/F18","Output":"=== RUN   TestSeparateProcesses/F18\n"}
-{"Time":"2026-12-04T21:41:43.9847999+03:00","Action":"output","Package":"complex/tests/integration","Test":"TestSeparateProcesses/F18","Output":"--- PASS: TestSeparateProcesses/F18 (0.01s)\n"}
-{"Time":"2026-12-04T21:41:43.9847999+03:00","Action":"pass","Package":"complex/tests/integration","Test":"TestSeparateProcesses/F18","Elapsed":0.01}
-{"Time":"2026-12-04T21:41:43.9850718+03:00","Action":"run","Package":"complex/tests/integration","Test":"TestSeparateProcesses/F16"}
-{"Time":"2026-12-04T21:41:43.9850718+03:00","Action":"output","Package":"complex/tests/integration","Test":"TestSeparateProcesses/F16","Output":"=== RUN   TestSeparateProcesses/F16\n"}
-{"Time":"2026-12-04T21:41:43.9928431+03:00","Action":"output","Package":"complex/tests/integration","Test":"TestSeparateProcesses/F16","Output":"--- PASS: TestSeparateProcesses/F16 (0.01s)\n"}
-{"Time":"2026-12-04T21:41:43.9930584+03:00","Action":"pass","Package":"complex/tests/integration","Test":"TestSeparateProcesses/F16","Elapsed":0.01}
-{"Time":"2026-12-04T21:41:43.9930584+03:00","Action":"run","Package":"complex/tests/integration","Test":"TestSeparateProcesses/F17"}
-{"Time":"2026-12-04T21:41:43.9930584+03:00","Action":"output","Package":"complex/tests/integration","Test":"TestSeparateProcesses/F17","Output":"=== RUN   TestSeparateProcesses/F17\n"}
-{"Time":"2026-12-04T21:41:44.0058888+03:00","Action":"output","Package":"complex/tests/integration","Test":"TestSeparateProcesses/F17","Output":"--- PASS: TestSeparateProcesses/F17 (0.01s)\n"}
-{"Time":"2026-12-04T21:41:44.0074264+03:00","Action":"pass","Package":"complex/tests/integration","Test":"TestSeparateProcesses/F17","Elapsed":0.01}
-{"Time":"2026-12-04T21:41:44.052771+03:00","Action":"run","Package":"complex/tests/integration","Test":"TestSeparateProcesses/TLSProcessFlags"}
-{"Time":"2026-12-04T21:41:44.052771+03:00","Action":"output","Package":"complex/tests/integration","Test":"TestSeparateProcesses/TLSProcessFlags","Output":"=== RUN   TestSeparateProcesses/TLSProcessFlags\n"}
-{"Time":"2026-12-04T21:41:45.415047+03:00","Action":"output","Package":"complex/tests/integration","Test":"TestSeparateProcesses/TLSProcessFlags","Output":"--- PASS: TestSeparateProcesses/TLSProcessFlags (1.36s)\n"}
-{"Time":"2026-12-04T21:41:45.415047+03:00","Action":"pass","Package":"complex/tests/integration","Test":"TestSeparateProcesses/TLSProcessFlags","Elapsed":1.36}
-{"Time":"2026-12-04T21:41:45.439255+03:00","Action":"output","Package":"complex/tests/integration","Test":"TestSeparateProcesses","Output":"--- PASS: TestSeparateProcesses (1.98s)\n"}
-{"Time":"2026-12-04T21:41:45.4394604+03:00","Action":"pass","Package":"complex/tests/integration","Test":"TestSeparateProcesses","Elapsed":1.98}
-{"Time":"2026-12-04T21:41:45.4394604+03:00","Action":"output","Package":"complex/tests/integration","Output":"PASS\n"}
-{"Time":"2026-12-04T21:41:45.4443987+03:00","Action":"output","Package":"complex/tests/integration","Output":"ok  \tcomplex/tests/integration\t2.011s\n"}
-{"Time":"2026-12-04T21:41:45.4466592+03:00","Action":"pass","Package":"complex/tests/integration","Elapsed":2.013}
+{"Time":"2026-12-04T22:07:31.0569266+03:00","Action":"start","Package":"complex/tests/integration"}
+{"Time":"2026-12-04T22:07:31.1182846+03:00","Action":"run","Package":"complex/tests/integration","Test":"TestSeparateProcesses"}
+{"Time":"2026-12-04T22:07:31.1185254+03:00","Action":"output","Package":"complex/tests/integration","Test":"TestSeparateProcesses","Output":"=== RUN   TestSeparateProcesses\n"}
+{"Time":"2026-12-04T22:07:31.5159004+03:00","Action":"run","Package":"complex/tests/integration","Test":"TestSeparateProcesses/F18"}
+{"Time":"2026-12-04T22:07:31.5159004+03:00","Action":"output","Package":"complex/tests/integration","Test":"TestSeparateProcesses/F18","Output":"=== RUN   TestSeparateProcesses/F18\n"}
+{"Time":"2026-12-04T22:07:31.541642+03:00","Action":"output","Package":"complex/tests/integration","Test":"TestSeparateProcesses/F18","Output":"--- PASS: TestSeparateProcesses/F18 (0.02s)\n"}
+{"Time":"2026-12-04T22:07:31.5422826+03:00","Action":"pass","Package":"complex/tests/integration","Test":"TestSeparateProcesses/F18","Elapsed":0.02}
+{"Time":"2026-12-04T22:07:31.5433788+03:00","Action":"run","Package":"complex/tests/integration","Test":"TestSeparateProcesses/F16"}
+{"Time":"2026-12-04T22:07:31.5433788+03:00","Action":"output","Package":"complex/tests/integration","Test":"TestSeparateProcesses/F16","Output":"=== RUN   TestSeparateProcesses/F16\n"}
+{"Time":"2026-12-04T22:07:31.5536616+03:00","Action":"output","Package":"complex/tests/integration","Test":"TestSeparateProcesses/F16","Output":"--- PASS: TestSeparateProcesses/F16 (0.01s)\n"}
+{"Time":"2026-12-04T22:07:31.5536616+03:00","Action":"pass","Package":"complex/tests/integration","Test":"TestSeparateProcesses/F16","Elapsed":0.01}
+{"Time":"2026-12-04T22:07:31.5536616+03:00","Action":"run","Package":"complex/tests/integration","Test":"TestSeparateProcesses/F17"}
+{"Time":"2026-12-04T22:07:31.5536616+03:00","Action":"output","Package":"complex/tests/integration","Test":"TestSeparateProcesses/F17","Output":"=== RUN   TestSeparateProcesses/F17\n"}
+{"Time":"2026-12-04T22:07:31.5577238+03:00","Action":"output","Package":"complex/tests/integration","Test":"TestSeparateProcesses/F17","Output":"--- PASS: TestSeparateProcesses/F17 (0.01s)\n"}
+{"Time":"2026-12-04T22:07:31.5577238+03:00","Action":"pass","Package":"complex/tests/integration","Test":"TestSeparateProcesses/F17","Elapsed":0.01}
+{"Time":"2026-12-04T22:07:31.6021738+03:00","Action":"run","Package":"complex/tests/integration","Test":"TestSeparateProcesses/TLSProcessFlags"}
+{"Time":"2026-12-04T22:07:31.6021738+03:00","Action":"output","Package":"complex/tests/integration","Test":"TestSeparateProcesses/TLSProcessFlags","Output":"=== RUN   TestSeparateProcesses/TLSProcessFlags\n"}
+{"Time":"2026-12-04T22:07:32.456393+03:00","Action":"output","Package":"complex/tests/integration","Test":"TestSeparateProcesses/TLSProcessFlags","Output":"--- PASS: TestSeparateProcesses/TLSProcessFlags (0.86s)\n"}
+{"Time":"2026-12-04T22:07:32.456393+03:00","Action":"pass","Package":"complex/tests/integration","Test":"TestSeparateProcesses/TLSProcessFlags","Elapsed":0.86}
+{"Time":"2026-12-04T22:07:32.4784916+03:00","Action":"output","Package":"complex/tests/integration","Test":"TestSeparateProcesses","Output":"--- PASS: TestSeparateProcesses (1.36s)\n"}
+{"Time":"2026-12-04T22:07:32.4784916+03:00","Action":"pass","Package":"complex/tests/integration","Test":"TestSeparateProcesses","Elapsed":1.36}
+{"Time":"2026-12-04T22:07:32.4784916+03:00","Action":"output","Package":"complex/tests/integration","Output":"PASS\n"}
+{"Time":"2026-12-04T22:07:32.4907612+03:00","Action":"output","Package":"complex/tests/integration","Output":"ok  \tcomplex/tests/integration\t1.434s\n"}
+{"Time":"2026-12-04T22:07:32.4907612+03:00","Action":"pass","Package":"complex/tests/integration","Elapsed":1.434}

@@ -1,0 +1,37 @@
+{
+  "result": "pass",
+  "date": "2026-12-04",
+  "os": "Windows 10 Home",
+  "display_version": "22H2",
+  "os_build": "19045",
+  "architecture": "X64",
+  "build_id": "cf69df81ff76e982",
+  "source_sha256": "cf69df81ff76e9822d153ce921cb7857701aa4149aa7a0ca619dc38c7ecdde5a",
+  "git_revision": "9b8491dac20df1e6bbe34f6a9d17996ee7d15601",
+  "source_dirty": false,
+  "checks": [
+    {
+      "scenario": "server",
+      "title": "ftsr.inc · Видимый учебный агент",
+      "session": 1,
+      "dpi": 120,
+      "result": "pass"
+    },
+    {
+      "scenario": "client-fresh",
+      "title": "ftsr.inc · Лаборатория станций",
+      "session": 1,
+      "dpi": 120,
+      "result": "pass"
+    },
+    {
+      "scenario": "client-saved-2375-legacy-port",
+      "title": "ftsr.inc · Лаборатория станций",
+      "session": 1,
+      "dpi": 120,
+      "result": "pass"
+    }
+  ],
+  "normal_exit_count": 3,
+  "scope": "Native main windows with fresh settings and a legacy invalid port. No interactive or visual assertions."
+}
