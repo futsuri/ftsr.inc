@@ -1,5 +1,5 @@
 {
-  "build_id": "7cf5d62957c0de76",
+  "build_id": "2686303c4708d245",
   "requirements": 72,
   "modes": {
     "R": 9,
@@ -23,11 +23,13 @@
   ],
   "junction_verified": true,
   "write_fault_injection_verified": true,
-  "passed_test_events": 120,
+  "passed_test_events": 121,
   "notification_policy_verified": true,
   "live_interval_verified": true,
   "cancel_keeps_availability_verified": true,
   "journal_recovery_verified": true,
   "live_network_monitoring_verified": true,
-  "virtual_aspect_ratios_verified": true
+  "virtual_aspect_ratios_verified": true,
+  "native_windows_report": "docs/evidence/win10_windows.json",
+  "interactive_ui_partial_report": "docs/evidence/win10_interactive.md"
 }

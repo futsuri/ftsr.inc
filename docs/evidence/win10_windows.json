@@ -1,0 +1,34 @@
+{
+  "result": "pass",
+  "date": "2026-12-04",
+  "os": "Windows 10 Home",
+  "display_version": "22H2",
+  "os_build": "19045",
+  "architecture": "X64",
+  "build_id": "2686303c4708d245",
+  "source_sha256": "2686303c4708d245f3f3b18727db04b96853685fb5738b2b545556d6b75b3b14",
+  "git_revision": "f4eaf823e7f8b856607d0c0d9a5c003b7f109a48",
+  "source_dirty": false,
+  "checks": [
+    {
+      "scenario": "server",
+      "title": "Complex · Видимый учебный агент",
+      "session": 1,
+      "result": "pass"
+    },
+    {
+      "scenario": "client-fresh",
+      "title": "Complex · Лаборатория станций",
+      "session": 1,
+      "result": "pass"
+    },
+    {
+      "scenario": "client-saved-2375-legacy-port",
+      "title": "Complex · Лаборатория станций",
+      "session": 1,
+      "result": "pass"
+    }
+  ],
+  "normal_exit_count": 3,
+  "scope": "Native main windows with fresh settings and a legacy invalid port. No interactive or visual assertions."
+}
