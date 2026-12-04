@@ -46,7 +46,13 @@ func (e *Engine) resources(r Request) (any, error) {
 		}
 		return map[string]string{"name": a.Name, "path": v, "source": "виртуальная публикация"}, nil
 	case "F05":
-		return []map[string]any{{"name": "DEMO-NET", "mac": "02:00:00:00:00:01", "rx_bytes": 1024 + e.state.Frame*64, "tx_bytes": 512 + e.state.Frame*32, "source": "синтетические счётчики", "updated": time.Now().UTC()}}, nil
+		if a.Enabled != nil {
+			e.state.Observing = *a.Enabled
+		}
+		if a.Enabled == nil || *a.Enabled {
+			e.sampleNetwork(time.Now())
+		}
+		return NetworkStats(e.state), nil
 	case "F07":
 		return []map[string]any{{"computer": "DEMO-01", "user": "УЧЕБНЫЙ", "resources": len(e.state.OpenFiles), "active_seconds": 30, "idle_seconds": 0}}, nil
 	case "F08":

@@ -141,7 +141,11 @@ func (e *Engine) Tick(now time.Time) {
 		s.Power = "включён"
 		e.rebootUntil = time.Time{}
 	}
-	if (s.Viewing || s.Observing || s.PersistentLoad) && now.Sub(e.lastFrame) >= time.Duration(s.FrameIntervalMS)*time.Millisecond {
+	if s.Observing && now.Sub(e.lastNetwork) >= time.Second {
+		e.sampleNetwork(now)
+		s.Updated = now.UTC()
+	}
+	if (s.Viewing || s.PersistentLoad) && now.Sub(e.lastFrame) >= time.Duration(s.FrameIntervalMS)*time.Millisecond {
 		e.lastFrame = now
 		s.Frame++
 		s.Updated = now.UTC()

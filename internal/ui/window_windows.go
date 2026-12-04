@@ -134,6 +134,9 @@ func runClient(config Config) error {
 		} else {
 			detail.SetText(fmt.Sprintf("%s · %s · %.1f мс\r\n", n.Name, n.Address, n.LatencyMS) + "Ошибка: " + n.LastError + "\r\n" + Summary(n.State))
 		}
+		if currentID() == "F05" && n != nil && n.State != nil {
+			tree.reset([]*ValueNode{ResultsTree(n.Name, model.NetworkStats(*n.State))})
+		}
 		if frame != nil {
 			frame.Invalidate()
 		}
@@ -441,7 +444,7 @@ func runClient(config Config) error {
 					if n.State == nil || !(n.State.Viewing || n.State.Observing || n.State.PersistentLoad) {
 						continue
 					}
-					if now.Sub(last[n.Address]) < time.Duration(n.State.FrameIntervalMS)*time.Millisecond {
+					if now.Sub(last[n.Address]) < monitorDelay(*n.State) {
 						continue
 					}
 					last[n.Address] = now

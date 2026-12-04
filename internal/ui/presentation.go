@@ -6,6 +6,7 @@ import (
 	"fmt"
 	"sort"
 	"strings"
+	"time"
 )
 
 // Field описывает только необходимые пользователю параметры действия.
@@ -41,6 +42,8 @@ func Spec(id string) ActionSpec {
 		s.Fields = append(s.Fields, Field{"enabled", "Режим", options[0], options})
 	}
 	switch id {
+	case "F05":
+		toggle("Обновить один раз", "Начать наблюдение", "Остановить наблюдение")
 	case "F02", "X03":
 		name("Образцы")
 	case "F03":
@@ -82,10 +85,10 @@ func Spec(id string) ActionSpec {
 func FormArgs(values map[string]string) model.Args {
 	a := model.Args{Name: values["name"], Path: values["path"], To: values["to"], Text: values["text"], Value: values["value"]}
 	switch values["enabled"] {
-	case "Включить", "Начать просмотр":
+	case "Включить", "Начать просмотр", "Начать наблюдение":
 		b := true
 		a.Enabled = &b
-	case "Выключить", "Остановить просмотр":
+	case "Выключить", "Остановить просмотр", "Остановить наблюдение":
 		b := false
 		a.Enabled = &b
 	}
@@ -97,7 +100,7 @@ func Summary(s *model.State) string {
 	if s == nil {
 		return "Выберите доступный узел и обновите сведения."
 	}
-	return fmt.Sprintf("%s · %s\r\nИсточник: %s\r\nОбновлено: %s\r\nПитание модели: %s · экран: %d×%d, %d Гц\r\nКадр %d · интервал %d мс · просмотр %t · наблюдение %t\r\nВиртуальные ограничения: клавиатура %t · мышь %t · курсор %t · горячие клавиши %t\r\nВиртуальные состояния: лоток привода открыт %t · периферия ограничена %t · антидиспетчер %t\r\nРесурсов: %d · открытых учебных файлов: %d · своих процессов: %d", s.Name, s.Address, s.Source, s.Updated.Local().Format("15:04:05"), s.Power, s.Width, s.Height, s.RefreshHz, s.Frame, s.FrameIntervalMS, s.Viewing, s.Observing, s.Keyboard, s.Mouse, s.Cursor, s.Hotkeys, s.CDTray, s.Peripheral, s.AntiManager, len(s.Shares), len(s.OpenFiles), len(s.Processes))
+	return fmt.Sprintf("%s · %s\r\nИсточник: %s\r\nОбновлено: %s\r\nПитание модели: %s · экран: %d×%d, %d Гц\r\nКадр %d · интервал %d мс · просмотр %s · наблюдение %s\r\nВиртуальные ограничения: клавиатура %s · мышь %s · курсор %s · горячие клавиши %s\r\nВиртуальные состояния: лоток привода открыт %s · периферия ограничена %s · антидиспетчер %s\r\nРесурсов: %d · открытых учебных файлов: %d · своих процессов: %d", s.Name, s.Address, s.Source, s.Updated.Local().Format("15:04:05"), s.Power, s.Width, s.Height, s.RefreshHz, s.Frame, s.FrameIntervalMS, flagText(s.Viewing), flagText(s.Observing), flagText(s.Keyboard), flagText(s.Mouse), flagText(s.Cursor), flagText(s.Hotkeys), flagText(s.CDTray), flagText(s.Peripheral), flagText(s.AntiManager), len(s.Shares), len(s.OpenFiles), len(s.Processes))
 }
 
 // ValueNode — независимое дерево результатов, не выполняющее файлового ввода-вывода.
@@ -106,7 +109,7 @@ type ValueNode struct {
 	Children []*ValueNode
 }
 
-var labels = map[string]string{"name": "Имя", "path": "Путь", "source": "Источник", "computer": "Компьютер", "user": "Учебный пользователь", "resources": "Ресурсы", "active_seconds": "Активность, с", "idle_seconds": "Бездействие, с", "rx_bytes": "Получено, байт", "tx_bytes": "Отправлено, байт", "updated": "Обновлено", "width_mm": "Ширина, мм", "height_mm": "Высота, мм", "ram_bytes": "Память, байт", "cpu": "Учебных ядер CPU", "arch": "Архитектура", "os": "ОС", "delivery": "Доставка", "event": "Событие", "result": "Результат", "frame": "Кадр", "width": "Ширина, px", "height": "Высота, px", "Directory": "Каталог", "Path": "Путь", "Size": "Размер, байт"}
+var labels = map[string]string{"address": "Адрес", "mac": "MAC-адрес", "name": "Имя", "path": "Путь", "source": "Источник", "computer": "Компьютер", "user": "Учебный пользователь", "resources": "Ресурсы", "active_seconds": "Активность, с", "idle_seconds": "Бездействие, с", "rx_bytes": "Получено, байт", "tx_bytes": "Отправлено, байт", "updated": "Обновлено", "width_mm": "Ширина, мм", "height_mm": "Высота, мм", "ram_bytes": "Память, байт", "cpu": "Учебных ядер CPU", "arch": "Архитектура", "os": "ОС", "delivery": "Доставка", "event": "Событие", "result": "Результат", "frame": "Кадр", "width": "Ширина, px", "height": "Высота, px", "Directory": "Каталог", "Path": "Путь", "Size": "Размер, байт"}
 
 // ResultsTree сохраняет Unicode, структуру и пустые состояния.
 func ResultsTree(title string, value any) *ValueNode {
@@ -146,8 +149,10 @@ func makeValueNode(title string, value any) *ValueNode {
 		if len(v) == 0 {
 			n.Text += " · пусто"
 		}
+	case bool:
+		n.Text += ": " + flagText(v)
 	case nil:
-		n.Text += " · действие выполнено"
+		n.Text += " · нет дополнительных данных"
 	default:
 		n.Text += ": " + fmt.Sprint(v)
 	}
@@ -196,4 +201,25 @@ func FileResults(title string, value any) *ValueNode {
 		root.Text += " · пусто"
 	}
 	return root
+}
+
+func flagText(value bool) string {
+	if value {
+		return "да"
+	}
+	return "нет"
+}
+
+func monitorDelay(s model.State) time.Duration {
+	delay := time.Duration(s.FrameIntervalMS) * time.Millisecond
+	if delay < 100*time.Millisecond {
+		delay = 100 * time.Millisecond
+	}
+	if !s.Viewing && !s.PersistentLoad {
+		delay = time.Second
+	}
+	if s.Observing && delay > time.Second {
+		delay = time.Second
+	}
+	return delay
 }

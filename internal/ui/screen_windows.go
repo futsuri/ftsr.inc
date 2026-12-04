@@ -7,6 +7,9 @@ import (
 )
 
 func paintScreen(canvas *walk.Canvas, bounds walk.Rectangle, font *walk.Font, s *model.State) error {
+	if bounds.Width <= 0 || bounds.Height <= 0 {
+		return nil
+	}
 	dark := walk.RGB(17, 29, 48)
 	blue := walk.RGB(25, 57, 81)
 	mint := walk.RGB(48, 198, 167)
@@ -14,6 +17,10 @@ func paintScreen(canvas *walk.Canvas, bounds walk.Rectangle, font *walk.Font, s 
 	if s == nil {
 		return canvas.GradientFillRectangle(dark, blue, walk.Vertical, bounds)
 	}
+	if err := canvas.GradientFillRectangle(dark, dark, walk.Vertical, bounds); err != nil {
+		return err
+	}
+	bounds = screenBounds(bounds, s.Width, s.Height)
 	if !s.Monitor {
 		if err := canvas.GradientFillRectangle(dark, dark, walk.Vertical, bounds); err != nil {
 			return err
@@ -37,7 +44,8 @@ func paintScreen(canvas *walk.Canvas, bounds walk.Rectangle, font *walk.Font, s 
 	}
 	if s.Desktop {
 		for i, text := range []string{"Образцы", "Учебная сеть", "Сообщения"} {
-			r := walk.Rectangle{X: bounds.X + 24 + i*135, Y: bounds.Y + 56, Width: 120, Height: 52}
+			iconWidth := min(120, max(36, (bounds.Width-48)/3-12))
+			r := walk.Rectangle{X: bounds.X + 24 + i*(iconWidth+12), Y: bounds.Y + 56, Width: iconWidth, Height: min(52, max(20, (bounds.Height-70)/2))}
 			if err := fill(walk.RGB(39, 77, 101), r); err != nil {
 				return err
 			}
@@ -60,7 +68,7 @@ func paintScreen(canvas *walk.Canvas, bounds walk.Rectangle, font *walk.Font, s 
 		}
 	}
 	if s.StartMenu {
-		r := walk.Rectangle{X: bounds.X + 16, Y: bounds.Y + 120, Width: 200, Height: 80}
+		r := walk.Rectangle{X: bounds.X + 16, Y: bounds.Y + min(120, bounds.Height/3), Width: min(200, max(32, bounds.Width-32)), Height: min(80, max(20, bounds.Height-70))}
 		if err := fill(walk.RGB(40, 84, 108), r); err != nil {
 			return err
 		}
@@ -90,4 +98,15 @@ func paintScreen(canvas *walk.Canvas, bounds walk.Rectangle, font *walk.Font, s 
 		text = "Виртуальный сеанс завершён · реальная сессия не меняется"
 	}
 	return canvas.DrawText(text, font, white, walk.Rectangle{X: bounds.X + 16, Y: bounds.Y + bounds.Height - 70, Width: bounds.Width - 32, Height: 24}, walk.TextLeft)
+}
+
+// screenBounds сохраняет пропорции виртуального режима без изменения физического дисплея.
+func screenBounds(outer walk.Rectangle, width, height int) walk.Rectangle {
+	if width <= 0 || height <= 0 || outer.Width <= 0 || outer.Height <= 0 {
+		return outer
+	}
+	scale := min(float64(outer.Width)/float64(width), float64(outer.Height)/float64(height))
+	w := max(1, int(float64(width)*scale))
+	h := max(1, int(float64(height)*scale))
+	return walk.Rectangle{X: outer.X + (outer.Width-w)/2, Y: outer.Y + (outer.Height-h)/2, Width: w, Height: h}
 }

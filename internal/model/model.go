@@ -78,6 +78,9 @@ type Response struct {
 
 // State описывает исключительно учебную станцию; реальная ОС не изменяется.
 type State struct {
+	NetworkRX       uint64
+	NetworkTX       uint64
+	NetworkUpdated  time.Time
 	Expanded        bool
 	Viewing         bool
 	CDTray          bool
@@ -121,6 +124,7 @@ type Engine struct {
 	box         *sandbox.Box
 	helper      *helper.Process
 	lastFrame   time.Time
+	lastNetwork time.Time
 	rebootUntil time.Time
 }
 
@@ -128,6 +132,7 @@ type Engine struct {
 func New(name string) *Engine { e := &Engine{}; e.reset(name); return e }
 func (e *Engine) reset(name string) {
 	e.state = State{Name: name, Address: "127.0.0.1", Source: "Синтетический профиль", Updated: time.Now().UTC(), Power: "включён", Monitor: true, Tray: true, Taskbar: true, Desktop: true, Session: true, Width: 1280, Height: 720, RefreshHz: 60, FrameIntervalMS: 1000, Shares: map[string]string{"Образцы": "samples"}, OpenFiles: map[string]string{"demo-1": "samples/пример.txt"}, Processes: map[string]string{}}
+	e.resetNetwork()
 }
 func (e *Engine) snapshot() State {
 	b, _ := json.Marshal(e.state)
