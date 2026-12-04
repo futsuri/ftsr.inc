@@ -119,7 +119,7 @@ func TestServerWindowAcceptance(t *testing.T) {
 				}
 			}
 			err := waitFor(func() error {
-				if view.address.Text() != "Адрес · "+address || view.token.Text() != tokenPath ||
+				if view.address.Text() != "Адрес · "+address || view.address.ClientBounds().Width < 180 || view.token.Text() != tokenPath ||
 					!view.token.ReadOnly() || !view.message.ReadOnly() || !view.detail.ReadOnly() ||
 					view.message.Text() != "Сообщений пока нет." || !strings.Contains(view.detail.Text(), "Учебный узел — Юникод") ||
 					view.frame.ClientBounds().Height < 120 || !view.reset.Visible() || !view.stop.Visible() {

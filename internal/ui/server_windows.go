@@ -13,7 +13,7 @@ type serverView struct {
 	window      *walk.MainWindow
 	panel       *walk.TabWidget
 	status      *walk.TextLabel
-	address     *walk.Label
+	address     *walk.TextLabel
 	token       *walk.LineEdit
 	message     *walk.TextEdit
 	detail      *walk.TextEdit
@@ -31,7 +31,8 @@ func newServerView(config Config, reset, stop func()) (*serverView, error) {
 		Children: []d.Widget{
 			brandHeader("Server · Локальный агент"),
 			d.Composite{Layout: d.VBox{Margins: d.Margins{Left: 14, Right: 14, Top: 7, Bottom: 7}, Spacing: 4}, Children: []d.Widget{
-				d.Label{AssignTo: &view.address, Text: "Адрес · " + config.Address, Font: d.Font{Family: "Segoe UI", PointSize: 10, Bold: true}},
+				d.TextLabel{AssignTo: &view.address, Text: "Адрес · " + config.Address, NoPrefix: true,
+					MinSize: d.Size{Width: 140}, Font: d.Font{Family: "Segoe UI", PointSize: 10, Bold: true}},
 				d.TextLabel{AssignTo: &view.status, Text: "Агент запущен", TextColor: muted, MinSize: d.Size{Width: 100}},
 			}},
 			d.TabWidget{AssignTo: &view.panel, Pages: []d.TabPage{
