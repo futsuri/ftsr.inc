@@ -353,6 +353,7 @@ func runClient(config Config) error {
 			})
 		}()
 	}
+	savedSound, savedInterval := c.Preferences()
 	header := d.Composite{Background: d.SolidColorBrush{Color: walk.RGB(17, 29, 48)}, Layout: d.HBox{Margins: d.Margins{Left: 20, Top: 16, Right: 20, Bottom: 16}}, Children: []d.Widget{d.Label{Text: "COMPLEX", TextColor: walk.RGB(48, 198, 167), Font: d.Font{Family: "Segoe UI", PointSize: 22, Bold: true}}, d.Label{Text: "Лаборатория станций / Client", TextColor: walk.RGB(232, 241, 247)}, d.HSpacer{}, d.Label{Text: "ЯВНОЕ ДОВЕРИЕ · УЧЕБНЫЕ ДАННЫЕ", TextColor: walk.RGB(232, 241, 247)}}}
 	left := d.ScrollView{Layout: d.VBox{Spacing: 10}, MinSize: d.Size{Width: 340}, Children: []d.Widget{
 		d.Label{Text: "Станции", Font: d.Font{PointSize: 14, Bold: true}},
@@ -374,22 +375,18 @@ func runClient(config Config) error {
 				refresh()
 			}
 		}}}},
-		d.GroupBox{Title: "Поиск по учебному реестру", Layout: d.VBox{}, Children: []d.Widget{d.ComboBox{AssignTo: &discoveryMode, Model: []string{"Широковещательная модель: зарегистрированные узлы", "Поиск в учебном диапазоне IPv4"}, CurrentIndex: 0}, d.Label{Text: "Фильтр IPv4. Реальная сеть не перебирается."}, d.LineEdit{AssignTo: &startAddress, Text: "127.0.0.1"}, d.LineEdit{AssignTo: &endAddress, Text: "127.255.255.254"}, d.CheckBox{AssignTo: &periodic, Text: "Периодический поиск"}, d.NumberEdit{AssignTo: &interval, MinValue: 100, MaxValue: 60000, Value: 1000, Suffix: " мс", OnValueChanged: func() {
-			if interval != nil && sound != nil {
+		d.GroupBox{Title: "Поиск по учебному реестру", Layout: d.VBox{}, Children: []d.Widget{d.ComboBox{AssignTo: &discoveryMode, Model: []string{"Широковещательная модель: зарегистрированные узлы", "Поиск в учебном диапазоне IPv4"}, CurrentIndex: 0}, d.Label{Text: "Фильтр IPv4. Реальная сеть не перебирается."}, d.LineEdit{AssignTo: &startAddress, Text: "127.0.0.1"}, d.LineEdit{AssignTo: &endAddress, Text: "127.255.255.254"}, d.CheckBox{AssignTo: &periodic, Text: "Периодический поиск"},
+			// Walk ожидает float64 в свойствах NumberEdit, даже если поле отображает целые числа.
+			d.NumberEdit{AssignTo: &interval, MinValue: 100, MaxValue: 60000, Value: float64(savedInterval), Suffix: " мс"},
+			d.CheckBox{AssignTo: &sound, Text: "Звук появления / потери узла", Checked: savedSound},
+			d.ProgressBar{AssignTo: &progress}, d.PushButton{AssignTo: &scanButton, Text: "Начать поиск", OnClicked: startScan}, d.PushButton{Text: "Сохранить настройки", OnClicked: func() {
 				c.SetPreferences(sound.Checked(), int(interval.Value()))
-			}
-		}}, d.CheckBox{AssignTo: &sound, Text: "Звук появления / потери узла", OnCheckedChanged: func() {
-			if sound != nil {
-				c.SetPreferences(sound.Checked(), int(interval.Value()))
-			}
-		}}, d.ProgressBar{AssignTo: &progress}, d.PushButton{AssignTo: &scanButton, Text: "Начать поиск", OnClicked: startScan}, d.PushButton{Text: "Сохранить настройки", OnClicked: func() {
-			c.SetPreferences(sound.Checked(), int(interval.Value()))
-			if err := c.Save(); err != nil {
-				status.SetText(err.Error())
-			} else {
-				status.SetText("Настройки сохранены без содержимого токенов")
-			}
-		}}}},
+				if err := c.Save(); err != nil {
+					status.SetText(err.Error())
+				} else {
+					status.SetText("Настройки сохранены без содержимого токенов")
+				}
+			}}}},
 	}}
 	tabs := d.TabWidget{Pages: []d.TabPage{
 		{Title: "Результаты", Layout: d.VBox{}, Children: []d.Widget{d.TableView{Model: results, AlternatingRowBG: true, MinSize: d.Size{Height: 110}, Columns: []d.TableViewColumn{{Title: "Узел", Width: 140}, {Title: "Результат / граница реализации", Width: 600}, {Title: "Режим", Width: 60}}}, d.TreeView{Model: tree, MinSize: d.Size{Height: 130}, StretchFactor: 2}}},
@@ -416,9 +413,9 @@ func runClient(config Config) error {
 		}
 	})
 	nodes.changed = updateAvailability
-	savedSound, savedInterval := c.Preferences()
-	sound.SetChecked(savedSound)
-	interval.SetValue(float64(savedInterval))
+	updatePreferences := func() { c.SetPreferences(sound.Checked(), int(interval.Value())) }
+	interval.ValueChanged().Attach(updatePreferences)
+	sound.CheckedChanged().Attach(updatePreferences)
 	sectionCombo.SetCurrentIndex(0)
 	setActions()
 	refresh()
