@@ -47,9 +47,10 @@ func runClient(config Config) error {
 	var w *walk.MainWindow
 	var nodesView *walk.TableView
 	var sectionCombo, actionCombo *walk.ComboBox
-	var notice, status *walk.Label
+	var notice, status *walk.TextLabel
 	var detail *walk.TextEdit
 	var execute, scanButton *walk.PushButton
+	var targetCount *walk.Label
 	var frame *walk.CustomWidget
 	var profileName, profileAddress, profileToken, startAddress, endAddress, filter *walk.LineEdit
 	var discoveryMode *walk.ComboBox
@@ -65,7 +66,7 @@ func runClient(config Config) error {
 	for _, key := range []string{"name", "path", "to", "text", "value", "enabled"} {
 		row := &formRow{}
 		fields[key] = row
-		widgets := []d.Widget{d.Label{AssignTo: &row.label, MinSize: d.Size{Width: 170}}}
+		widgets := []d.Widget{d.Label{AssignTo: &row.label, MinSize: d.Size{Width: 136}}}
 		if key == "value" || key == "enabled" {
 			widgets = append(widgets, d.ComboBox{AssignTo: &row.combo, Editable: key == "value", StretchFactor: 1})
 		} else {
@@ -118,6 +119,7 @@ func runClient(config Config) error {
 			return
 		}
 		targets := nodes.targets(nodesView.CurrentIndex())
+		targetCount.SetText(fmt.Sprintf("Выбрано станций: %d", len(targets)))
 		enabled := !busy && len(targets) > 0 && currentID() != ""
 		for _, n := range targets {
 			enabled = enabled && n.Online
@@ -354,32 +356,34 @@ func runClient(config Config) error {
 		}()
 	}
 	savedSound, savedInterval := c.Preferences()
-	header := d.Composite{Background: d.SolidColorBrush{Color: walk.RGB(17, 29, 48)}, Layout: d.HBox{Margins: d.Margins{Left: 20, Top: 16, Right: 20, Bottom: 16}}, Children: []d.Widget{d.Label{Text: "COMPLEX", TextColor: walk.RGB(48, 198, 167), Font: d.Font{Family: "Segoe UI", PointSize: 22, Bold: true}}, d.Label{Text: "Лаборатория станций / Client", TextColor: walk.RGB(232, 241, 247)}, d.HSpacer{}, d.Label{Text: "ЯВНОЕ ДОВЕРИЕ · УЧЕБНЫЕ ДАННЫЕ", TextColor: walk.RGB(232, 241, 247)}}}
-	left := d.ScrollView{Layout: d.VBox{Spacing: 10}, MinSize: d.Size{Width: 340}, Children: []d.Widget{
-		d.Label{Text: "Станции", Font: d.Font{PointSize: 14, Bold: true}},
-		d.TableView{AssignTo: &nodesView, Model: nodes, CheckBoxes: true, AlternatingRowBG: true, MinSize: d.Size{Height: 170}, OnCurrentIndexChanged: showDetail, Columns: []d.TableViewColumn{{Title: "Узел", Width: 130}, {Title: "Адрес", Width: 140}, {Title: "Связь", Width: 90}, {Title: "Отклик", Width: 80}}},
-		d.Label{Text: "Отметьте несколько узлов для группового действия."},
-		d.GroupBox{Title: "Зарегистрировать локальный узел", Layout: d.VBox{}, Children: []d.Widget{d.LineEdit{AssignTo: &profileName, Text: "Учебный узел", CueBanner: "Имя учебного узла", MaxLength: 80}, d.LineEdit{AssignTo: &profileAddress, CueBanner: "127.0.0.1:порт", MaxLength: 80}, d.LineEdit{AssignTo: &profileToken, CueBanner: "Путь к файлу токена Server", MaxLength: 1024}, d.PushButton{Text: "Добавить доверенный узел", OnClicked: func() {
-			if _, err := transport.ReadToken(profileToken.Text()); err != nil {
-				status.SetText("Файл доверия: " + err.Error())
-				return
-			}
-			err := c.Register(client.Node{Name: profileName.Text(), Address: profileAddress.Text(), TokenFile: profileToken.Text()})
-			if err == nil {
-				err = c.Save()
-			}
-			if err != nil {
-				status.SetText(err.Error())
-			} else {
-				status.SetText("Узел зарегистрирован. Выполните поиск.")
-				refresh()
-			}
-		}}}},
+	registration := d.GroupBox{Title: "Зарегистрировать локальный узел", Layout: d.VBox{}, Children: []d.Widget{d.LineEdit{AssignTo: &profileName, Text: "Учебный узел", CueBanner: "Имя учебного узла", MaxLength: 80}, d.LineEdit{AssignTo: &profileAddress, CueBanner: "127.0.0.1:порт", MaxLength: 80}, d.LineEdit{AssignTo: &profileToken, CueBanner: "Путь к файлу токена Server", MaxLength: 1024}, d.PushButton{Text: "Добавить доверенный узел", OnClicked: func() {
+		if _, err := transport.ReadToken(profileToken.Text()); err != nil {
+			status.SetText("Файл доверия: " + err.Error())
+			return
+		}
+		err := c.Register(client.Node{Name: profileName.Text(), Address: profileAddress.Text(), TokenFile: profileToken.Text()})
+		if err == nil {
+			err = c.Save()
+		}
+		if err != nil {
+			status.SetText(err.Error())
+		} else {
+			status.SetText("Узел зарегистрирован. Выполните поиск.")
+			refresh()
+		}
+	}}}}
+	left := d.ScrollView{Layout: d.VBox{Spacing: 10}, Children: []d.Widget{
+		d.Composite{Layout: d.HBox{MarginsZero: true}, Children: []d.Widget{
+			d.PushButton{AssignTo: &scanButton, Text: "Начать поиск", OnClicked: startScan},
+			d.ProgressBar{AssignTo: &progress, StretchFactor: 1},
+		}},
+		d.TableView{AssignTo: &nodesView, Model: nodes, CheckBoxes: true, AlternatingRowBG: true, LastColumnStretched: true, MinSize: d.Size{Height: 140}, OnCurrentIndexChanged: showDetail, Columns: []d.TableViewColumn{{Title: "Узел", Width: 132}, {Title: "Адрес", Width: 110}, {Title: "Связь", Width: 80}, {Title: "Отклик", Width: 65}}},
+		d.TextLabel{Text: "Отметьте несколько узлов для группового действия.", MinSize: d.Size{Width: 100}, TextColor: muted},
 		d.GroupBox{Title: "Поиск по учебному реестру", Layout: d.VBox{}, Children: []d.Widget{d.ComboBox{AssignTo: &discoveryMode, Model: []string{"Широковещательная модель: зарегистрированные узлы", "Поиск в учебном диапазоне IPv4"}, CurrentIndex: 0}, d.Label{Text: "Фильтр IPv4. Реальная сеть не перебирается."}, d.LineEdit{AssignTo: &startAddress, Text: "127.0.0.1"}, d.LineEdit{AssignTo: &endAddress, Text: "127.255.255.254"}, d.CheckBox{AssignTo: &periodic, Text: "Периодический поиск"},
 			// Walk ожидает float64 в свойствах NumberEdit, даже если поле отображает целые числа.
 			d.NumberEdit{AssignTo: &interval, MinValue: 100, MaxValue: 60000, Value: float64(savedInterval), Suffix: " мс"},
 			d.CheckBox{AssignTo: &sound, Text: "Звук появления / потери узла", Checked: savedSound},
-			d.ProgressBar{AssignTo: &progress}, d.PushButton{AssignTo: &scanButton, Text: "Начать поиск", OnClicked: startScan}, d.PushButton{Text: "Сохранить настройки", OnClicked: func() {
+			d.PushButton{Text: "Сохранить настройки", OnClicked: func() {
 				c.SetPreferences(sound.Checked(), int(interval.Value()))
 				if err := c.Save(); err != nil {
 					status.SetText(err.Error())
@@ -396,16 +400,34 @@ func runClient(config Config) error {
 			if n := currentNode(); n != nil {
 				s = n.State
 			}
-			return paintScreen(canvas, frame.ClientBounds(), frame.Font(), s)
+			return paintPreview(canvas, frame, s)
 		}}}},
 		{Title: "Журнал", Layout: d.VBox{}, Children: []d.Widget{d.LineEdit{AssignTo: &filter, CueBanner: "Фильтр событий", OnTextChanged: refreshJournal}, d.TableView{Model: journal, AlternatingRowBG: true, Columns: []d.TableViewColumn{{Title: "Время", Width: 115}, {Title: "Узел", Width: 130}, {Title: "Действие", Width: 140}, {Title: "Результат", Width: 160}}}}},
 	}}
-	right := d.ScrollView{Layout: d.VBox{Spacing: 10}, Children: []d.Widget{d.ComboBox{AssignTo: &sectionCombo, Model: sectionNames, OnCurrentIndexChanged: setActions}, d.ComboBox{AssignTo: &actionCombo, OnCurrentIndexChanged: updateForm}, d.Label{AssignTo: &notice, TextColor: walk.RGB(130, 78, 10), ToolTipText: "R — реальная безопасная операция, L — синтетические данные, D/U — явно обозначенная имитация"}, d.Composite{Layout: d.VBox{MarginsZero: true}, Children: fieldWidgets}, d.PushButton{AssignTo: &execute, Text: "Выполнить для выбранных узлов", Enabled: false, OnClicked: perform}, tabs}}
-	configWindow := d.MainWindow{AssignTo: &w, Title: "Complex · Лаборатория станций", Size: d.Size{Width: 1280, Height: 900}, MinSize: d.Size{Width: 720, Height: 480}, Font: d.Font{Family: "Segoe UI", PointSize: 10}, Layout: d.VBox{MarginsZero: true, Spacing: 0}, Children: []d.Widget{header, d.HSplitter{Children: []d.Widget{left, right}}, d.Label{AssignTo: &status, Text: "Добавьте доверенный узел или загрузите сохранённые настройки.", MinSize: d.Size{Height: 30}}}}
+	right := d.ScrollView{Layout: d.VBox{Spacing: 10}, Children: []d.Widget{d.Label{AssignTo: &targetCount, Text: "Выбрано станций: 0", TextColor: muted}, d.ComboBox{AssignTo: &sectionCombo, Model: sectionNames, OnCurrentIndexChanged: setActions}, d.ComboBox{AssignTo: &actionCombo, OnCurrentIndexChanged: updateForm}, d.TextLabel{AssignTo: &notice, MinSize: d.Size{Width: 100}, TextColor: muted}, d.Composite{Layout: d.VBox{MarginsZero: true}, Children: fieldWidgets}, d.PushButton{AssignTo: &execute, Text: "Выполнить для выбранных узлов", Enabled: false, OnClicked: perform}, tabs}}
+	configWindow := d.MainWindow{
+		AssignTo: &w, Title: brand + " · Лаборатория станций", Size: d.Size{Width: 880, Height: 680},
+		MinSize: d.Size{Width: 420, Height: 310}, Font: uiFont, Background: surface,
+		Layout: d.VBox{MarginsZero: true, Spacing: 0},
+		Children: []d.Widget{
+			brandHeader("Client · Лаборатория станций"),
+			d.TabWidget{Pages: []d.TabPage{
+				{Title: "Станции", Layout: d.VBox{MarginsZero: true}, Children: []d.Widget{left}},
+				{Title: "Действия", Layout: d.VBox{MarginsZero: true}, Children: []d.Widget{right}},
+				{Title: "Доверие", Layout: d.VBox{}, Children: []d.Widget{registration, d.VSpacer{}}},
+			}},
+			d.Composite{Layout: d.VBox{Margins: d.Margins{Left: 14, Right: 14, Top: 7, Bottom: 7}}, Children: []d.Widget{
+				d.TextLabel{AssignTo: &status, MinSize: d.Size{Width: 100}, TextColor: muted, Text: "Начните поиск или добавьте узел на вкладке «Доверие»."},
+			}},
+		},
+	}
 	if err := configWindow.Create(); err != nil {
 		return err
 	}
 	defer w.Dispose()
+	if err := fitWindow(w); err != nil {
+		return err
+	}
 	w.Closing().Attach(func(canceled *bool, reason walk.CloseReason) {
 		cancel()
 		if scanCancel != nil {
@@ -460,80 +482,11 @@ func runClient(config Config) error {
 	return nil
 }
 
-func runServer(config Config) error {
-	ctx, cancel := context.WithCancel(config.Context)
-	defer cancel()
-	var w *walk.MainWindow
-	var status *walk.Label
-	var message, detail *walk.TextEdit
-	var frame *walk.CustomWidget
-	snapshot := config.Engine.Snapshot()
-	update := func() {
-		snapshot = config.Engine.Snapshot()
-		message.SetText(snapshot.Message)
-		detail.SetText(Summary(&snapshot))
-		frame.Invalidate()
-	}
-	settings := d.MainWindow{AssignTo: &w, Title: "Complex · Видимый учебный агент", Size: d.Size{Width: 1000, Height: 780}, MinSize: d.Size{Width: 640, Height: 480}, Font: d.Font{Family: "Segoe UI", PointSize: 10}, Layout: d.VBox{Margins: d.Margins{Left: 20, Right: 20, Top: 16, Bottom: 16}, Spacing: 12}, Children: []d.Widget{
-		d.Label{Text: "COMPLEX / SERVER", TextColor: walk.RGB(15, 107, 94), Font: d.Font{PointSize: 20, Bold: true}},
-		d.Label{AssignTo: &status, Text: "Видимый агент · " + config.Address}, d.Label{Text: "Файл локального доверия: " + config.TokenFile},
-		d.Label{Text: "Учебная имитация. Ввод, монитор, питание и реальные данные ОС не изменяются.", TextColor: walk.RGB(130, 78, 10)},
-		d.CustomWidget{AssignTo: &frame, MinSize: d.Size{Height: 230}, StretchFactor: 2, PaintMode: d.PaintBuffered, InvalidatesOnResize: true, Paint: func(canvas *walk.Canvas, bounds walk.Rectangle) error {
-			return paintScreen(canvas, frame.ClientBounds(), frame.Font(), &snapshot)
-		}},
-		d.GroupBox{Title: "Доставленное сообщение", Layout: d.VBox{}, Children: []d.Widget{d.TextEdit{AssignTo: &message, ReadOnly: true, VScroll: true, MinSize: d.Size{Height: 60}}}},
-		d.TextEdit{AssignTo: &detail, ReadOnly: true, VScroll: true, MinSize: d.Size{Height: 110}},
-		d.Composite{Layout: d.HBox{MarginsZero: true}, Children: []d.Widget{d.PushButton{Text: "Сбросить учебное состояние", OnClicked: func() {
-			go func() {
-				out := config.Engine.Execute(ctx, model.Request{Operation: "X04"})
-				if ctx.Err() == nil {
-					w.Synchronize(func() {
-						if ctx.Err() != nil {
-							return
-						}
-						if !out.OK {
-							status.SetText(out.Error)
-						} else {
-							status.SetText("Учебное состояние сброшено · " + config.Address)
-						}
-						update()
-					})
-				}
-			}()
-		}}, d.HSpacer{}, d.PushButton{Text: "Остановить агент", OnClicked: func() { w.Close() }}}},
-	}}
-	settings.Children = []d.Widget{d.ScrollView{Layout: d.VBox{Spacing: 12}, Children: settings.Children}}
-	if err := settings.Create(); err != nil {
-		return err
-	}
-	defer w.Dispose()
-	w.Closing().Attach(func(canceled *bool, reason walk.CloseReason) { cancel() })
-	update()
-	go func() {
-		ticker := time.NewTicker(250 * time.Millisecond)
-		defer ticker.Stop()
-		for {
-			select {
-			case <-ctx.Done():
-				return
-			case <-ticker.C:
-				w.Synchronize(func() {
-					if ctx.Err() == nil && !w.IsDisposed() {
-						update()
-					}
-				})
-			}
-		}
-	}()
-	w.Run()
-	return nil
-}
-
 func showExpanded(owner walk.Form, state *model.State) error {
 	var dialog *walk.Dialog
 	var screen *walk.CustomWidget
-	settings := d.Dialog{AssignTo: &dialog, Title: "Complex · Учебный экран: " + state.Name, Size: d.Size{Width: 1100, Height: 800}, MinSize: d.Size{Width: 800, Height: 600}, Layout: d.VBox{}, Children: []d.Widget{d.Label{Text: "Синтетический учебный кадр. Реальный экран не снимается."}, d.CustomWidget{AssignTo: &screen, PaintMode: d.PaintBuffered, InvalidatesOnResize: true, MinSize: d.Size{Height: 450}, Paint: func(canvas *walk.Canvas, bounds walk.Rectangle) error {
-		return paintScreen(canvas, screen.ClientBounds(), screen.Font(), state)
+	settings := d.Dialog{AssignTo: &dialog, Title: brand + " · Учебный экран", Size: d.Size{Width: 820, Height: 600}, MinSize: d.Size{Width: 360, Height: 260}, Layout: d.VBox{}, Children: []d.Widget{d.TextLabel{Text: "Синтетический кадр · " + state.Name, NoPrefix: true, MinSize: d.Size{Width: 100}}, d.CustomWidget{AssignTo: &screen, PaintMode: d.PaintBuffered, InvalidatesOnResize: true, MinSize: d.Size{Height: 140}, Paint: func(canvas *walk.Canvas, bounds walk.Rectangle) error {
+		return paintPreview(canvas, screen, state)
 	}}, d.PushButton{Text: "Закрыть просмотр", OnClicked: func() { dialog.Accept() }}}}
 	_, err := settings.Run(owner)
 	return err

@@ -1,4 +1,4 @@
-# Проверки Complex
+# Проверки ftsr.inc
 
 Точная версия Go: 1.25.6 windows/amd64. CGO=0; один GUI-стек Walk. Версии модулей закреплены go.mod/go.sum. Кэш и результаты находятся в игнорируемом build/; build/go.mod изолирует кэш от обхода ./.... Скрипты запускаются из любой папки, сами переходят в корень проекта.
 
@@ -7,7 +7,7 @@
 - scripts/build.ps1 -Configuration Debug: go mod download, go build -trimpath с отключёнными оптимизациями, явный идентификатор исходников и manifest.
 - scripts/build.ps1 -Configuration Release: go build -trimpath -ldflags с -s -w -H windowsgui. Компиляция во временный файл, замена собственного результата только после успеха.
 - scripts/test.ps1: gofmt -l собственных файлов, go vet ./..., go test -json -count=1 -timeout=90s ./.... Любая ошибка даёт ненулевой exit code. reports/tests.jsonl и validation.json сохраняют результаты и source_sha256.
-- scripts/package.ps1: требует совпадения исходников с успешно проверенными сборкой и отчётом, переносит Release в отдельную папку, повторно запускает реальную процессную интеграцию и сверяет --version, добавляет лицензии, SHA256SUMS и документацию, формирует ../Complex-Release.zip.
+- scripts/package.ps1: требует совпадения исходников с успешно проверенными сборкой и отчётом, переносит Release в отдельную папку, повторно запускает реальную процессную интеграцию и сверяет --version, добавляет лицензии, SHA256SUMS и документацию, формирует ../ftsr.inc-Release.zip.
 
 ## Область доказательств
 

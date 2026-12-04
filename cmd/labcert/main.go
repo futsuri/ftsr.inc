@@ -36,7 +36,7 @@ func generate(directory, serverIP, clientIP string) error {
 		return err
 	}
 	now := time.Now()
-	caTemplate := &x509.Certificate{SerialNumber: big.NewInt(1), Subject: pkix.Name{CommonName: "Complex isolated laboratory"}, NotBefore: now.Add(-time.Minute), NotAfter: now.AddDate(0, 0, 7), IsCA: true, BasicConstraintsValid: true, KeyUsage: x509.KeyUsageCertSign | x509.KeyUsageDigitalSignature}
+	caTemplate := &x509.Certificate{SerialNumber: big.NewInt(1), Subject: pkix.Name{CommonName: "ftsr.inc isolated laboratory"}, NotBefore: now.Add(-time.Minute), NotAfter: now.AddDate(0, 0, 7), IsCA: true, BasicConstraintsValid: true, KeyUsage: x509.KeyUsageCertSign | x509.KeyUsageDigitalSignature}
 	caDER, err := x509.CreateCertificate(rand.Reader, caTemplate, caTemplate, &key.PublicKey, key)
 	if err != nil {
 		return err
@@ -70,7 +70,7 @@ func generate(directory, serverIP, clientIP string) error {
 		if err != nil {
 			return err
 		}
-		template := &x509.Certificate{SerialNumber: big.NewInt(int64(i + 2)), Subject: pkix.Name{CommonName: "Complex " + role}, NotBefore: now.Add(-time.Minute), NotAfter: now.AddDate(0, 0, 7), IPAddresses: []net.IP{net.ParseIP(ip)}, KeyUsage: x509.KeyUsageDigitalSignature, ExtKeyUsage: []x509.ExtKeyUsage{x509.ExtKeyUsageServerAuth, x509.ExtKeyUsageClientAuth}}
+		template := &x509.Certificate{SerialNumber: big.NewInt(int64(i + 2)), Subject: pkix.Name{CommonName: "ftsr.inc " + role}, NotBefore: now.Add(-time.Minute), NotAfter: now.AddDate(0, 0, 7), IPAddresses: []net.IP{net.ParseIP(ip)}, KeyUsage: x509.KeyUsageDigitalSignature, ExtKeyUsage: []x509.ExtKeyUsage{x509.ExtKeyUsageServerAuth, x509.ExtKeyUsageClientAuth}}
 		der, err := x509.CreateCertificate(rand.Reader, template, ca, &leafKey.PublicKey, key)
 		if err != nil {
 			return err

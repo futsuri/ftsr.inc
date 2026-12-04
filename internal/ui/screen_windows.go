@@ -6,98 +6,125 @@ import (
 	"github.com/lxn/walk"
 )
 
+// paintPreview использует DPI самого виджета, в том числе при отличии DPI холста буферизации.
+func paintPreview(canvas *walk.Canvas, widget *walk.CustomWidget, state *model.State) error {
+	bounds := widget.ClientBounds()
+	dpi := widget.DPI()
+	if dpi == canvas.DPI() {
+		return paintScreen(canvas, bounds, widget.Font(), state)
+	}
+	size := widget.ClientBoundsPixels().Size()
+	if size.Width <= 0 || size.Height <= 0 {
+		return nil
+	}
+	bitmap, err := walk.NewBitmapForDPI(size, dpi)
+	if err != nil {
+		return err
+	}
+	defer bitmap.Dispose()
+	buffer, err := walk.NewCanvasFromImage(bitmap)
+	if err != nil {
+		return err
+	}
+	err = paintScreen(buffer, bounds, widget.Font(), state)
+	buffer.Dispose()
+	if err != nil {
+		return err
+	}
+	return canvas.DrawImagePixels(bitmap, walk.Point{})
+}
+
 func paintScreen(canvas *walk.Canvas, bounds walk.Rectangle, font *walk.Font, s *model.State) error {
 	if bounds.Width <= 0 || bounds.Height <= 0 {
 		return nil
 	}
-	dark := walk.RGB(17, 29, 48)
-	blue := walk.RGB(25, 57, 81)
-	mint := walk.RGB(48, 198, 167)
-	white := walk.RGB(232, 241, 247)
 	if s == nil {
-		return canvas.GradientFillRectangle(dark, blue, walk.Vertical, bounds)
+		return canvas.GradientFillRectangle(ink, ocean, walk.Vertical, bounds)
 	}
-	if err := canvas.GradientFillRectangle(dark, dark, walk.Vertical, bounds); err != nil {
+	if err := canvas.GradientFillRectangle(ink, ink, walk.Vertical, bounds); err != nil {
 		return err
 	}
 	bounds = screenBounds(bounds, s.Width, s.Height)
 	if !s.Monitor {
-		if err := canvas.GradientFillRectangle(dark, dark, walk.Vertical, bounds); err != nil {
-			return err
-		}
-		return canvas.DrawText("УЧЕБНЫЙ ЭКРАН · монитор модели выключен", font, white, bounds, walk.TextCenter|walk.TextVCenter)
+		return canvas.DrawText("Монитор модели выключен", font, snow, bounds, walk.TextCenter|walk.TextVCenter|walk.TextSingleLine|walk.TextEndEllipsis)
 	}
-	if err := canvas.GradientFillRectangle(dark, blue, walk.Vertical, bounds); err != nil {
+	if err := canvas.GradientFillRectangle(ocean, ink, walk.Vertical, bounds); err != nil {
 		return err
 	}
 	fill := func(color walk.Color, rect walk.Rectangle) error {
-		brush, err := walk.NewSolidColorBrush(color)
-		if err != nil {
-			return err
-		}
-		defer brush.Dispose()
-		return canvas.FillRectangle(brush, rect)
+		return canvas.GradientFillRectangle(color, color, walk.Vertical, rect)
 	}
-	heading := walk.Rectangle{X: bounds.X + 16, Y: bounds.Y + 12, Width: bounds.Width - 32, Height: 28}
-	if err := canvas.DrawText("УЧЕБНЫЙ ЭКРАН · только синтетические данные", font, mint, heading, walk.TextLeft); err != nil {
+	if bounds.Width < 80 || bounds.Height < 48 {
+		return nil
+	}
+	pad := min(16, bounds.Width/12)
+	heading := walk.Rectangle{X: bounds.X + pad, Y: bounds.Y + 8, Width: bounds.Width - 2*pad, Height: 22}
+	line := walk.TextSingleLine | walk.TextEndEllipsis | walk.TextVCenter
+	if err := canvas.DrawText("СИНТЕТИЧЕСКИЙ ЭКРАН", font, mint, heading, line); err != nil {
 		return err
 	}
-	if s.Desktop {
+	tileY := bounds.Y + 38
+	if s.Desktop && bounds.Height >= 112 && bounds.Width >= 188 {
+		const gap = 6
+		width := (bounds.Width - 2*pad - 2*gap) / 3
 		for i, text := range []string{"Образцы", "Учебная сеть", "Сообщения"} {
-			iconWidth := min(120, max(36, (bounds.Width-48)/3-12))
-			r := walk.Rectangle{X: bounds.X + 24 + i*(iconWidth+12), Y: bounds.Y + 56, Width: iconWidth, Height: min(52, max(20, (bounds.Height-70)/2))}
-			if err := fill(walk.RGB(39, 77, 101), r); err != nil {
+			r := walk.Rectangle{X: bounds.X + pad + i*(width+gap), Y: tileY, Width: width, Height: min(44, bounds.Height-82)}
+			if err := fill(walk.RGB(40, 77, 97), r); err != nil {
 				return err
 			}
-			if err := canvas.DrawText(text, font, white, r, walk.TextCenter|walk.TextVCenter); err != nil {
+			if err := canvas.DrawText(text, font, snow, r, walk.TextCenter|line); err != nil {
 				return err
 			}
 		}
 	}
-	if s.Taskbar {
-		r := walk.Rectangle{X: bounds.X, Y: bounds.Y + bounds.Height - 32, Width: bounds.Width, Height: 32}
-		if err := fill(dark, r); err != nil {
+	bottom := bounds.Y + bounds.Height
+	if s.Taskbar && bounds.Height >= 84 {
+		r := walk.Rectangle{X: bounds.X, Y: bottom - 25, Width: bounds.Width, Height: 25}
+		if err := fill(ink, r); err != nil {
 			return err
 		}
-		label := "COMPLEX"
+		label := brand
 		if s.Tray {
 			label += "     ·     Учебный трей"
 		}
-		if err := canvas.DrawText(label, font, mint, r, walk.TextCenter|walk.TextVCenter); err != nil {
+		if err := canvas.DrawText(label, font, mint, r, walk.TextCenter|line); err != nil {
 			return err
 		}
+		bottom -= 25
 	}
-	if s.StartMenu {
-		r := walk.Rectangle{X: bounds.X + 16, Y: bounds.Y + min(120, bounds.Height/3), Width: min(200, max(32, bounds.Width-32)), Height: min(80, max(20, bounds.Height-70))}
+	if s.StartMenu && bounds.Height >= 100 {
+		r := walk.Rectangle{X: bounds.X + pad, Y: bounds.Y + bounds.Height/3, Width: min(190, bounds.Width-2*pad), Height: min(52, bounds.Height/3)}
 		if err := fill(walk.RGB(40, 84, 108), r); err != nil {
 			return err
 		}
-		if err := canvas.DrawText("МАКЕТ МЕНЮ ПУСК", font, white, r, walk.TextCenter|walk.TextVCenter); err != nil {
+		if err := canvas.DrawText("МАКЕТ МЕНЮ ПУСК", font, snow, r, walk.TextCenter|line); err != nil {
 			return err
 		}
 	}
-	if len(s.Load) > 1 {
+	if len(s.Load) > 1 && bounds.Height >= 120 {
 		pen, err := walk.NewCosmeticPen(walk.PenSolid, mint)
 		if err != nil {
 			return err
 		}
 		defer pen.Dispose()
+		point := func(i int) walk.Point {
+			return walk.Point{X: bounds.X + pad + i*(bounds.Width-2*pad)/(len(s.Load)-1), Y: bottom - 24 - max(0, min(100, s.Load[i]))*(bounds.Height/4)/100}
+		}
 		for i := 1; i < len(s.Load); i++ {
-			from := walk.Point{X: bounds.X + 20 + (i-1)*(bounds.Width-40)/40, Y: bounds.Y + bounds.Height - 50 - s.Load[i-1]}
-			to := walk.Point{X: bounds.X + 20 + i*(bounds.Width-40)/40, Y: bounds.Y + bounds.Height - 50 - s.Load[i]}
+			from, to := point(i-1), point(i)
 			if err = canvas.DrawLine(pen, from, to); err != nil {
 				return err
 			}
 		}
 	}
-	text := fmt.Sprintf("%d×%d · %d Гц · кадр %d · питание модели: %s", s.Width, s.Height, s.RefreshHz, s.Frame, s.Power)
+	text := fmt.Sprintf("%d×%d · %d Гц · кадр %d · %s", s.Width, s.Height, s.RefreshHz, s.Frame, s.Power)
 	if s.Locked {
 		text = "УЧЕБНАЯ БЛОКИРОВКА · локальный сброс всегда доступен"
 	}
 	if !s.Session {
 		text = "Виртуальный сеанс завершён · реальная сессия не меняется"
 	}
-	return canvas.DrawText(text, font, white, walk.Rectangle{X: bounds.X + 16, Y: bounds.Y + bounds.Height - 70, Width: bounds.Width - 32, Height: 24}, walk.TextLeft)
+	return canvas.DrawText(text, font, snow, walk.Rectangle{X: bounds.X + pad, Y: bottom - 23, Width: bounds.Width - 2*pad, Height: 22}, line)
 }
 
 // screenBounds сохраняет пропорции виртуального режима без изменения физического дисплея.

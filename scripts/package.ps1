@@ -24,6 +24,6 @@ try { & go test -json -count=1 -timeout=90s -run TestSeparateProcesses ./tests/i
 Copy-Item -LiteralPath 'reports/relocated.jsonl' -Destination (Join-Path $Stage 'docs/evidence/relocated.jsonl')
 $Checksums = foreach ($File in (Get-ChildItem -LiteralPath $Stage -Recurse -File | Sort-Object FullName)) { $Relative = [IO.Path]::GetRelativePath($Stage,$File.FullName); "$((Get-FileHash -LiteralPath $File.FullName -Algorithm SHA256).Hash.ToLowerInvariant())  $Relative" }
 $Checksums | Set-Content -LiteralPath (Join-Path $Stage 'SHA256SUMS.txt') -Encoding utf8
-$Archive = Join-Path (Split-Path $ProjectRoot -Parent) 'Complex-Release.zip'
+$Archive = Join-Path (Split-Path $ProjectRoot -Parent) 'ftsr.inc-Release.zip'
 Compress-Archive -Path (Join-Path $Stage '*') -DestinationPath $Archive -Force
 Write-Output "Verified relocated Release package: $Archive"

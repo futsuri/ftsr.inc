@@ -25,7 +25,7 @@ func (e *Engine) demonstrate(r Request) (any, error) {
 			s.Viewing = *a.Enabled
 		}
 		s.Frame++
-		return map[string]any{"frame": s.Frame, "source": "синтетический экран Complex", "width": s.Width, "height": s.Height}, nil
+		return map[string]any{"frame": s.Frame, "source": "синтетический экран ftsr.inc", "width": s.Width, "height": s.Height}, nil
 	case "F10":
 		s.Monitor = false
 	case "X01":
