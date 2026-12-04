@@ -13,6 +13,7 @@
 | Зависимости | go mod verify: all modules verified; evidence/module-verify.txt |
 | Два Server и отдельный Client | Реальные процессы, отдельные порты/токены/каталоги, группы, повторы, изоляция сообщений, передача файла и свой помощник; tests/integration |
 | TLS отдельных Client/Server | Взаимные сертификаты и точный pin, отказ чужому pin, запрет N01, виртуальный F18 в лаборатории; TestSeparateProcesses/TLSProcessFlags |
+| Повторное соединение после остановки | Два штатных запуска/останова Server на том же адресе с прежним токеном, четыре успешных N12 отдельного Client, два явных offline-отказа; evidence/reconnect_probe.ps1 и reconnect.json. Только headless CLI, без GUI/M7 |
 | Файловые отказы и junction | Настоящий junction отвергнут, внешний файл сохранён; disk-full/access-denied/short-write/close-error инъекцией — дескриптор закрыт, частичный файл удалён; TestJunctionBoundary, TestWriteFailuresCleanup |
 | Матрица | Все 72 ID, ссылки на реальные тесты, прошедшие результаты, строки источников и build_id; tests/traceability |
 | Перенесённый Release | Пройдено: Release EXE перенесены в отдельную папку, затем ещё раз в временную папку теста; проверены --version, два Server, Client, TLS и передача файла; evidence/relocated.jsonl |
