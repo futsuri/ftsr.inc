@@ -1,8 +1,8 @@
 {
   "source_sha256": "7cf5d62957c0de76588dca16b379465ba2c8d6bc912b418debcae7a0af4bea66",
   "build_id": "7cf5d62957c0de76",
-  "git_revision": "4d66c65eb4f79568c55b49c6e46fe40307e9e273",
-  "source_dirty": true,
+  "git_revision": "8ed87fb0f7710552dbd0c3a2c8ec17728bc6d71b",
+  "source_dirty": false,
   "go_version": "go1.25.6",
   "target": "windows/amd64",
   "gui": "Walk",

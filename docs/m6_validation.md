@@ -1,8 +1,8 @@
 # Проверка M6
 
-Последний проверенный коммит исходников: 017aa1ea65bd52624aa877ff584ffb84dc66d2d8. Отдельный локальный checkout обновлён fast-forward, без переноса сборочных результатов или кэша из основного репозитория. Его Debug/Release, gofmt, go vet и go test прошли с exit 0; source_dirty=false.
+Последний проверенный коммит исходников: 8ed87fb0f7710552dbd0c3a2c8ec17728bc6d71b. Отдельный локальный checkout обновлён fast-forward, без переноса сборочных результатов; ранее прогретый локальный кэш Go сохранён. Его Debug/Release, gofmt, go vet и go test прошли с exit 0; source_dirty=false.
 
-build_id 339dd84854a8dcdd, source_sha256 339dd84854a8dcdd0ac90f6ba0ae4357a5823ba1a4cad4f155bcdb7f81ef891c. Код и скрипты используют канонические LF-переводы строк. Доказательства: evidence/clean_checkout.json, validation.json, tests.jsonl.
+build_id 7cf5d62957c0de76, source_sha256 7cf5d62957c0de76588dca16b379465ba2c8d6bc912b418debcae7a0af4bea66. Код и скрипты используют канонические LF-переводы строк. Доказательства: evidence/clean_checkout.json, validation.json, tests.jsonl.
 
 Дополнительный аудит проверил настоящий NTFS junction в собственных тестовых папках без изменения прав/политик. Через него отвергнуты чтение, запись, удаление, переименование и обход; внешний файл не затронут даже очисткой. Ошибки disk-full/access-denied/short-write/close-error проверены инъекцией: файл закрыт и частичный результат удалён, последующая загрузка работает. TestSymlinkBoundary всё ещё skipped из-за права создания отдельного symlink. Подробности — m6_extension.md.
 
